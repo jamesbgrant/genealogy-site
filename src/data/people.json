@@ -31,7 +31,7 @@
     "first_name": "Mary Jane",
     "last_name": "Boyle",
     "married_name": "Grant",
-    "date_of_birth": "29th March 1878",
+    "date_of_birth": "1879",
     "place_of_birth": "St. Joseph's, Belfast City, Down and Connor, Antrim, Ireland, Prince's Dock, Belfast",
     "baptism": "",
     "living": "Deceased",
@@ -41,7 +41,7 @@
     "place_of_burial": "Kilsyth",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Birth year changed to 1879 (11 Dec 2026): the site previously had 29th March 1878; the FamilySearch tree (via her son James, GMPV-97H) gives 1879.",
     "mother": 2,
     "father": 3,
     "spouse": 76,
@@ -49,7 +49,13 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "mary-jane-boyle-99"
+    "slug": "mary-jane-boyle-99",
+    "sources": [
+      {
+        "label": "FamilySearch tree, James Grant 1901-1942 (GMPV-97H), gives mother Mary Jane Boyle as 1879-1955 (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
   },
   {
     "id": 31,
@@ -1006,11 +1012,11 @@
     "living": "Deceased",
     "date_of_death": "6th November 1942",
     "place_of_death": "Bedlay Colliery",
-    "cause_of_death": "",
+    "cause_of_death": "Killed underground in a roof fall at Bedlay Colliery (family knowledge, James Grant)",
     "place_of_burial": "Lanarkshire, Airdrie(Saint Joseph) Cemetery, Scotland",
     "occupation": "Miner",
     "death_informant": "",
-    "notes": "",
+    "notes": "Died at Bedlay Colliery, Annathill, aged 41. Gravestone at Airdrie (St Joseph's) Cemetery. No death certificate seen yet; the cause of death is from family knowledge (James Grant).",
     "mother": 99,
     "father": 76,
     "spouse": 133,
@@ -1018,7 +1024,17 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "james-grant-79"
+    "slug": "james-grant-79",
+    "sources": [
+      {
+        "label": "Scotland BillionGraves cemetery index (Findmypast): James Grant, died 6 Nov 1942, Airdrie (Saint Joseph) Cemetery (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      },
+      {
+        "label": "FamilySearch tree, James Grant 1901-1942, GMPV-97H (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
   },
   {
     "id": 76,
@@ -1263,8 +1279,8 @@
     "first_name": "Mary",
     "last_name": "Hunter",
     "married_name": "McCairney",
-    "date_of_birth": 1882,
-    "place_of_birth": "",
+    "date_of_birth": "About 1882-83",
+    "place_of_birth": "Glasgow, Lanarkshire, Scotland",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -1273,15 +1289,32 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
+    "notes": "In the 1911 census (aged 28, born Glasgow, married 9 years, 4 children all living) she was at 20 Parkfoot Street, Kilsyth, with her husband Felix, daughters Mary, Sarah, Kate and Annie, and her brother Patrick Hunter. Her mother Mary Hunter (née McMahon) died in Kilsyth in 1920; Felix registered the death as son-in-law.",
+    "mother": 258,
+    "father": 257,
     "spouse": 137,
     "spouse_2": "One spouse only",
     "marriage_date": 1902,
     "outlier": "No",
     "photo": "",
-    "slug": "mary-hunter-109"
+    "slug": "mary-hunter-109",
+    "residences": [
+      {
+        "year": "1911",
+        "address": "20 Parkfoot Street, Kilsyth",
+        "source": "1911 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1911 census, Kilsyth (483/1/3, p.3), 20 Parkfoot Street: Felix McCairney household (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      },
+      {
+        "label": "Death of Mary Hunter (née McMahon), 31 Jan 1920, Kilsyth (483/17) (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
   },
   {
     "id": 117,
@@ -1631,7 +1664,7 @@
     "place_of_burial": "Lanarkshire, Airdrie(Saint Joseph) Cemetery, Scotland",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Full name on her birth certificate: Annie McDonald McCairney. Born at 1.30 am at 62 Newtown Street, Kilsyth. In 1911, aged 1, she lived with her parents and sisters at 20 Parkfoot Street, Kilsyth.",
     "mother": 109,
     "father": 137,
     "spouse": 79,
@@ -1639,7 +1672,31 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "annie-mccairney-133"
+    "slug": "annie-mccairney-133",
+    "also_known_as": "Annie McDonald McCairney",
+    "birth_registration": "Kilsyth parish, Stirlingshire (483), 1909, entry 233",
+    "residences": [
+      {
+        "year": "1909",
+        "address": "62 Newtown Street, Kilsyth",
+        "source": "Birth certificate"
+      },
+      {
+        "year": "1911",
+        "address": "20 Parkfoot Street, Kilsyth",
+        "source": "1911 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Abbreviated birth certificate, Annie McDonald McCairney, 19 Aug 1909, Kilsyth (483/233) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      },
+      {
+        "label": "1911 census, Kilsyth (483/1/3, p.3), 20 Parkfoot Street: Felix McCairney household (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
   },
   {
     "id": 137,
@@ -1657,7 +1714,7 @@
     "place_of_burial": "",
     "occupation": "Miner (Coal)",
     "death_informant": "",
-    "notes": "",
+    "notes": "The 1911 census gives his birthplace as Kilsyth, Stirlingshire (the site has Campsie). Coal miner for about 59 years: he received a National Coal Board certificate for long and meritorious service (59 years), signed by Lord Hyndley, NCB chairman 1946-1951. He registered his mother-in-law Mary Hunter's death in 1920.",
     "mother": 194,
     "father": 139,
     "spouse": 109,
@@ -1665,7 +1722,33 @@
     "marriage_date": 1902,
     "outlier": "No",
     "photo": "",
-    "slug": "felix-mccairney-137"
+    "slug": "felix-mccairney-137",
+    "residences": [
+      {
+        "year": "1911",
+        "address": "20 Parkfoot Street, Kilsyth",
+        "source": "1911 census"
+      },
+      {
+        "year": "1920",
+        "address": "75 Ardgowan Place, Cowie (reading uncertain)",
+        "source": "Mother-in-law's death register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1911 census, Kilsyth (483/1/3, p.3), 20 Parkfoot Street: Felix McCairney household (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      },
+      {
+        "label": "National Coal Board certificate for long and meritorious service, Felix McCairney, 59 years (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      },
+      {
+        "label": "Death of Mary Hunter (née McMahon), 31 Jan 1920, Kilsyth (483/17) (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
   },
   {
     "id": 169,
@@ -5153,7 +5236,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "In the 1911 census as Kate, aged 2, born Kilsyth, at 20 Parkfoot Street, Kilsyth, with her parents.",
     "mother": 109,
     "father": 137,
     "spouse": "",
@@ -5161,7 +5244,20 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "catherine-mccairney-135"
+    "slug": "catherine-mccairney-135",
+    "residences": [
+      {
+        "year": "1911",
+        "address": "20 Parkfoot Street, Kilsyth",
+        "source": "1911 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1911 census, Kilsyth (483/1/3, p.3), 20 Parkfoot Street: Felix McCairney household (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
   },
   {
     "id": 141,
@@ -5179,7 +5275,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "In the 1911 census as Mary, aged 8, born Kilsyth, at 20 Parkfoot Street, Kilsyth, with her parents.",
     "mother": 109,
     "father": 137,
     "spouse": "",
@@ -5187,7 +5283,20 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "mary-mccairney-141"
+    "slug": "mary-mccairney-141",
+    "residences": [
+      {
+        "year": "1911",
+        "address": "20 Parkfoot Street, Kilsyth",
+        "source": "1911 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1911 census, Kilsyth (483/1/3, p.3), 20 Parkfoot Street: Felix McCairney household (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
   },
   {
     "id": 143,
@@ -5205,7 +5314,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "In the 1911 census as Sarah, aged 6, born Kilsyth, at 20 Parkfoot Street, Kilsyth, with her parents.",
     "mother": 109,
     "father": 137,
     "spouse": "",
@@ -5213,7 +5322,20 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "sarah-mccairney-143"
+    "slug": "sarah-mccairney-143",
+    "residences": [
+      {
+        "year": "1911",
+        "address": "20 Parkfoot Street, Kilsyth",
+        "source": "1911 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1911 census, Kilsyth (483/1/3, p.3), 20 Parkfoot Street: Felix McCairney household (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
   },
   {
     "id": 134,
@@ -8443,6 +8565,123 @@
       {
         "label": "Ancestry Ireland baptism index search, father Felix Grant: Mary Grant 1838, Down (possible) (Felix Grant and Mary Rush folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      }
+    ]
+  },
+  {
+    "id": 257,
+    "gender": "M",
+    "first_name": "William",
+    "last_name": "Hunter",
+    "married_name": "",
+    "date_of_birth": "About 1842",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "Before 1920",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Mason's labourer (1866); Stone mason (1920)",
+    "death_informant": "",
+    "notes": "Father of Mary Hunter (McCairney). In 1866 a bachelor, aged 24, of 16 Inverkip Street, Greenock; signed with his mark. His parents were James Hunter, labourer, and Catherine McManus (deceased by 1866). His wife was his widow by 1920.",
+    "mother": "",
+    "father": "",
+    "spouse": 258,
+    "spouse_2": "One spouse only",
+    "marriage_date": "26th July 1866",
+    "outlier": "No",
+    "photo": "",
+    "slug": "william-hunter-257",
+    "marriage_place": "Patrick Street (RC chapel), Greenock, Renfrewshire, after banns, Roman Catholic",
+    "marriage_officiant": "William Gordon, RC clergyman",
+    "marriage_witnesses": "J. Hegarty; Mary Dillon",
+    "marriage_registration": "West Parish of Greenock (564/3), 1866, entry 189, registered 27 Jul 1866",
+    "sources": [
+      {
+        "label": "Marriage of William Hunter and Mary Ann McMahon, 26 Jul 1866, West Parish of Greenock (564/3 189) (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
+  },
+  {
+    "id": 258,
+    "gender": "F",
+    "first_name": "Mary Ann",
+    "last_name": "McMahon",
+    "married_name": "Hunter",
+    "date_of_birth": "About 1841-42",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "31st January 1920",
+    "place_of_death": "43 Kingston Rows, Kilsyth, Stirlingshire",
+    "cause_of_death": "Senility; injury to head (certified by Annie Mitchell MB ChB)",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "Felix McCairney, son-in-law, 75 Ardgowan Place, Cowie (reading uncertain)",
+    "notes": "Mother of Mary Hunter (McCairney). In 1866 a spinster, aged 25, of 12 Ann Street, Greenock; signed with her mark. Her parents were John McMahon, farmer, and Rose Murray (both deceased by 1866). Widow of William Hunter, stone mason, at her death aged 78.",
+    "mother": "",
+    "father": "",
+    "spouse": 257,
+    "spouse_2": "One spouse only",
+    "marriage_date": "26th July 1866",
+    "outlier": "No",
+    "photo": "",
+    "slug": "mary-ann-mcmahon-258",
+    "time_of_death": "19:50",
+    "death_registration": "Kilsyth (483), 1920, entry 17, registered 2 Feb 1920",
+    "marriage_place": "Patrick Street (RC chapel), Greenock, Renfrewshire, after banns, Roman Catholic",
+    "marriage_officiant": "William Gordon, RC clergyman",
+    "marriage_witnesses": "J. Hegarty; Mary Dillon",
+    "marriage_registration": "West Parish of Greenock (564/3), 1866, entry 189, registered 27 Jul 1866",
+    "sources": [
+      {
+        "label": "Marriage of William Hunter and Mary Ann McMahon, 26 Jul 1866, West Parish of Greenock (564/3 189) (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      },
+      {
+        "label": "Death of Mary Hunter (née McMahon), 31 Jan 1920, Kilsyth (483/17) (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      }
+    ]
+  },
+  {
+    "id": 259,
+    "gender": "M",
+    "first_name": "Patrick",
+    "last_name": "Hunter",
+    "married_name": "",
+    "date_of_birth": "About 1880-81",
+    "place_of_birth": "Glasgow, Lanarkshire, Scotland",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Coal miner (putter) (1911)",
+    "death_informant": "",
+    "notes": "In the 1911 census, aged 30 and single, he lived with his sister Mary and her husband Felix McCairney at 20 Parkfoot Street, Kilsyth.",
+    "mother": 258,
+    "father": 257,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "No",
+    "photo": "",
+    "slug": "patrick-hunter-259",
+    "residences": [
+      {
+        "year": "1911",
+        "address": "20 Parkfoot Street, Kilsyth",
+        "source": "1911 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1911 census, Kilsyth (483/1/3, p.3), 20 Parkfoot Street: Felix McCairney household (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
       }
     ]
   }
