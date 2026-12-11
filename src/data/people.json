@@ -92,6 +92,10 @@
       {
         "label": "Marriage of Patrick Byrne and Esther Riely, 4 Aug 1856, Ballymore Eustace RC parish (Findmypast transcription; NLI microfilm 06481/07) (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Valuation Office house book, Dunlavin Lower town, Jan 1853, houses of Thomas and Patrick Byrne (possible) (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
     ],
     "marriage_place": "RC chapel, Ballymore Eustace (Naas Union, Co Kildare)",
@@ -101,6 +105,11 @@
     "death_registration": "Dunlavin district, Baltinglass union, Co Wicklow, 1879, entry 309, registered 7 Jan 1880 (informant Catherine Byrne, her mark, present at death)",
     "religion": "Roman Catholic",
     "residences": [
+      {
+        "year": "1853",
+        "address": "A house in Dunlavin Lower town, Co Wicklow (possible; a Thomas Byrne also held a house there)",
+        "source": "Valuation Office house book, Jan 1853"
+      },
       {
         "year": "1864",
         "address": "Tober (\"Tubber\"), Co Wicklow",
@@ -165,7 +174,7 @@
     "father": 20,
     "spouse": 78,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "11 July 1953",
     "outlier": "No",
     "photo": "",
     "slug": "helen-theresa-byrne-17",
@@ -176,8 +185,13 @@
       {
         "label": "Birth of Helen Theresa Byrne, 8 Jul 1930, 38 Cumbernauld Road, Muirhead (extract, Eastern District of Cadder)",
         "url": ""
+      },
+      {
+        "label": "Marriage 11 July 1953, Eastern District of Cadder, from son James's 1960 birth extract (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
-    ]
+    ],
+    "marriage_place": "Eastern District of Cadder, Lanarkshire"
   },
   {
     "id": 23,
@@ -478,7 +492,7 @@
     "place_of_burial": "",
     "occupation": "Farmer",
     "death_informant": "",
-    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5). The church register of the same marriage names Patrick's parents as Thomas and Bridget, of Tubber (Tober). Possibly the Thomas Byrne whose death was registered in Baltinglass district in January to March 1866, aged 74 (civil death index, 1866 quarter 1, vol. 2 p. 377; no image online, so the townland is not confirmed). This fits the farm at Tober passing to Patrick between January 1864 and April 1866.",
+    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5). The church register of the same marriage names Patrick's parents as Thomas and Bridget, of Tubber (Tober). Possibly the Thomas Byrne whose death was registered in Baltinglass district in January to March 1866, aged 74 (civil death index, 1866 quarter 1, vol. 2 p. 377; no image online, so the townland is not confirmed). This fits the farm at Tober passing to Patrick between January 1864 and April 1866. Probably the Thomas Byrne who held a house and about 10½ acres at Sandyhills, Tober parish, from Charles P. Leslie in Griffith's Valuation (printed 1854, map ref. 10). He is the only Thomas Byrne in Tober parish there, and the family was still at Sandyhills in 1911 and 1920.",
     "mother": "",
     "father": "",
     "spouse": 15,
@@ -499,6 +513,17 @@
       {
         "label": "Death index, Thomas Byrne, 1866, Baltinglass, aged 74, vol. 2 p. 377 (possible) (Thomas Byrne and Wife folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTesUAAAAAAS7wUy7SN-VomxtUlm2Ecus?e=zcHdAi"
+      },
+      {
+        "label": "Griffith's Valuation, Tober parish, Sandyhills, map ref. 10, printed 1854 (probable) (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ],
+    "residences": [
+      {
+        "year": "1854",
+        "address": "Sandyhills, Tober parish, Co Wicklow (house and land, about 10½ acres; probable)",
+        "source": "Griffith's Valuation"
       }
     ]
   },
@@ -1030,10 +1055,17 @@
     "father": 79,
     "spouse": 17,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "11 July 1953",
     "outlier": "No",
     "photo": "",
-    "slug": "james-grant-78"
+    "slug": "james-grant-78",
+    "marriage_place": "Eastern District of Cadder, Lanarkshire",
+    "sources": [
+      {
+        "label": "Marriage 11 July 1953, Eastern District of Cadder, from son James's 1960 birth extract (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ]
   },
   {
     "id": 77,
@@ -2923,7 +2955,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Married Peter Byrne about 1897-1898 (13 years by 1911); 7 children born and all living in 1911. Possibly born Mary Anne Dowling in 1876, daughter of Anthony Dowling and Jane Lawler, according to Danielle Meadows' Ancestry tree; not yet confirmed by a record.",
+    "notes": "Married Peter Byrne about 1897-1898 (13 years by 1911); 7 children born and all living in 1911. Possibly born Mary Anne Dowling in 1876, daughter of Anthony Dowling and Jane Lawler, according to Danielle Meadows' Ancestry tree; another screenshot of the same tree names her mother as Anna White, so the mother's name is uncertain. Neither is yet confirmed by a record.",
     "mother": "",
     "father": "",
     "spouse": 32,
@@ -2951,6 +2983,10 @@
       {
         "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Danielle Meadows' Ancestry tree, screenshot naming Anthony Dowling and Anna White (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
     ]
   },
@@ -7615,7 +7651,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Son of Patrick Byrne and Catherine Nugent, per family notes and Danielle Meadows' Ancestry tree. Danielle's tree also has a William born 15 August 1871 at Tober, which may be a misreading of the same birth. The James Byrne, 37, farmer, at house 3 Sandyhills in 1911 (wife Bridget, born Co Cavan, married 1 year) lived next door to Catherine and may be him; his age is a couple of years off.",
+    "notes": "Son of Patrick Byrne and Catherine Nugent, per family notes and Danielle Meadows' Ancestry tree. Danielle's tree also has a William born 15 August 1871 at Tober, which may be a misreading of the same birth. The James Byrne, 34 (possibly 37; the figure is hard to read), farmer, at house 3 Sandyhills in 1911 (wife Bridget, born Co Cavan, married 1 year) lived next door to Catherine and may be him; his age is a couple of years off.",
     "mother": 185,
     "father": 31,
     "spouse": "",
@@ -7628,6 +7664,10 @@
       {
         "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "1911 Census of Ireland, household of James Byrne, house 3 (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
     ]
   },
