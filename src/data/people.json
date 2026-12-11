@@ -1095,7 +1095,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Possibly the James Grant, born 1837 in Down, in the UK Merchant Navy seamen's records for 1853-1857 (BT 112-116; FamilySearch index). Not confirmed.",
     "mother": 202,
     "father": 75,
     "spouse": 130,
@@ -1107,6 +1107,10 @@
     "sources": [
       {
         "label": "Baptism of James Grant, 11 Dec 1837, Kilcoo (Letalian), son of Felix Grant and Mary Rush, sponsors Peter Taken and Ellen Grant (Ancestry Ireland/UHF baptism index; NLI Kilcoo register 05476/08 p.49) (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      },
+      {
+        "label": "UK Merchant Navy Seamen Records, James Grant, b. 1837 Down, 1853-1857 (possible) (FamilySearch) (Felix Grant and Mary Rush folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
       }
     ]
@@ -1199,13 +1203,13 @@
     "place_of_birth": "",
     "baptism": "",
     "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
+    "date_of_death": "Possibly 1867, 1870 or 1875",
+    "place_of_death": "Possibly Kilkeel or Newry registration district, Co Down, Ireland",
     "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Lived at Letalian townland, Kilcoo parish, Co Down, where his sons Laurence (1835), Edward (1836) and James (1837) were baptised. Griffith's Valuation (Kilcoo parish, c.1863) lists Felix Grant at Letalian lot 3: house, office and land, about 5½ acres, leased from Catherine O'Connor. Possible deaths (civil index only, no certificates seen): Kilkeel district 1867, aged 86 (vol. 1 p. 483); Newry district 1870, aged 75 (vol. 6 p. 593); Newry district 1875, aged 65 (vol. 1 p. 798). Letalian was in Kilkeel district. Possibly the Felix Grant of Edenmore who took the Catholic qualification oath at Rathfriland sessions in 1796, or that man's son; not proven. He is not the Felix Grant, a bachelor, who married Mary (or Margaret) Grant at Newry RC parish on 7 May 1852: by then this Felix had been having children with Mary Rush since 1834.",
     "mother": "",
     "father": "",
     "spouse": 202,
@@ -1213,7 +1217,28 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "felix-grant-75"
+    "slug": "felix-grant-75",
+    "residences": [
+      {
+        "year": "c.1863",
+        "address": "Letalian lot 3, Kilcoo parish, Co Down (house, office and land, about 5½ acres)",
+        "source": "Griffith's Valuation"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Griffith's Valuation, Kilcoo parish, Letalian, lot 3, c.1863 (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      },
+      {
+        "label": "Civil death indexes (possible): Felix Grant, Kilkeel 1867 aged 86; Newry 1870 aged 75; Newry 1875 aged 65 (Findmypast/FamilySearch) (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      },
+      {
+        "label": "Catholic Qualification Rolls index, Felix Grant of Edenmore, Rathfriland, 1796 (possible relative) (Findmypast) (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      }
+    ]
   },
   {
     "id": 109,
@@ -2039,7 +2064,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Mother of Laurence (1835), Edward (1836) and James (1837), all baptised at Kilcoo. No baptism or death found yet; the Mary Rush records checked so far (Dublin 1803, Moate 1868, Omagh 1874, Belfast 1890) don't fit. A Daniel Rush held land in Letalian in Griffith's Valuation, and Rose Rush and Ellen Rush were baptism sponsors at Kilcoo in 1834-35: possibly her family.",
     "mother": "",
     "father": "",
     "spouse": 75,
@@ -4296,25 +4321,29 @@
     "date_of_birth": "23rd June 1836",
     "place_of_birth": "Letalian, Kilcoo parish, Co Down, Ireland",
     "baptism": "23/6/1836, Kilcoo RC parish, Robert Walls, Catherine Taken",
-    "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
-    "cause_of_death": "",
-    "place_of_burial": "",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "",
+    "living": "Deceased",
+    "date_of_death": "22nd May 1904",
+    "place_of_death": "Westport, Connecticut, USA",
+    "cause_of_death": "Carcinoma of the stomach",
+    "place_of_burial": "Catholic cemetery, Westport, Connecticut, USA",
+    "occupation": "Farmer",
+    "death_informant": "Mrs Edward Grant (his wife), Saugatuck",
+    "notes": "Emigrated to the United States. His Connecticut death certificate names his parents as Felix Grant and Mary Rush, both born in Ireland. It gives his birth as 1840 (aged 64), but his baptism shows 23 June 1836.",
     "mother": 202,
     "father": 75,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
-    "outlier": "Yes",
+    "outlier": "No",
     "photo": "",
     "slug": "edward-grant-69",
     "sources": [
       {
         "label": "Baptism of Edward Grant, 23 Jun 1836, Kilcoo (Letalian), son of Felix Grant and Mary Rush, sponsors Robert Walls and Catherine Taken (Ancestry Ireland/UHF baptism index; NLI Kilcoo register 05476/08) (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      },
+      {
+        "label": "Death certificate of Edward Grant, 22 May 1904, Westport, Connecticut (Felix Grant and Mary Rush folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
       }
     ]
@@ -4326,24 +4355,34 @@
     "last_name": "Grant",
     "married_name": "",
     "date_of_birth": "3rd March 1835",
-    "place_of_birth": "Kilcoo, Kilkeel",
-    "baptism": "3/3/1835, Thomas Devlin, Catherine McEvoy",
+    "place_of_birth": "Kilcoo parish, Co Down, Ireland (family living at Letalian)",
+    "baptism": "3/3/1835, Kilcoo RC parish, Thomas Devlin, Catherine McEvoy",
     "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
+    "date_of_death": "Possibly January to March 1909",
+    "place_of_death": "Possibly Downpatrick registration district, Co Down, Ireland",
     "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Possibly the Laurence Grant whose death was registered in Downpatrick district in January to March 1909, aged 74 (civil index only, vol. 1 p. 419).",
     "mother": 202,
     "father": 75,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
-    "outlier": "Yes",
+    "outlier": "No",
     "photo": "",
-    "slug": "laurence-grant-92"
+    "slug": "laurence-grant-92",
+    "sources": [
+      {
+        "label": "Baptism of Laurence Grant, 3 Mar 1835, Kilcoo, son of Felix Grant and Mary Rush (Findmypast; NLI Kilcoo register 05476/08 p.22) (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      },
+      {
+        "label": "Death index, Laurence Grant, Downpatrick, Jan-Mar 1909, aged 74, vol. 1 p. 419 (possible) (FamilySearch) (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      }
+    ]
   },
   {
     "id": 80,
@@ -8317,6 +8356,70 @@
       {
         "label": "UK and Ireland, Find a Grave Index (via James Grant's Ancestry tree export) (Byrne folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ]
+  },
+  {
+    "id": 255,
+    "gender": "F",
+    "first_name": "Catherine",
+    "last_name": "Grant",
+    "married_name": "",
+    "date_of_birth": "1834 (possible)",
+    "place_of_birth": "Co Down, Ireland",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible child of Felix Grant and Mary Rush. The Ulster Historical Foundation (Ancestry Ireland) index lists a Catherine Grant, 1834, Co Down, father Felix; the mother and parish are not shown without buying the record, so the link is not proven.",
+    "mother": 202,
+    "father": 75,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "catherine-grant-255",
+    "sources": [
+      {
+        "label": "Ancestry Ireland baptism index search, father Felix Grant: Catherine Grant 1834, Down (possible) (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      }
+    ]
+  },
+  {
+    "id": 256,
+    "gender": "F",
+    "first_name": "Mary",
+    "last_name": "Grant",
+    "married_name": "",
+    "date_of_birth": "1838 (possible)",
+    "place_of_birth": "Co Down, Ireland",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible child of Felix Grant and Mary Rush. The Ulster Historical Foundation (Ancestry Ireland) index lists a Mary Grant, 1838, Co Down, father Felix; the mother and parish are not shown without buying the record, so the link is not proven.",
+    "mother": 202,
+    "father": 75,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "mary-grant-256",
+    "sources": [
+      {
+        "label": "Ancestry Ireland baptism index search, father Felix Grant: Mary Grant 1838, Down (possible) (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
       }
     ]
   }
