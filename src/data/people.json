@@ -1085,9 +1085,9 @@
     "first_name": "James",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": "1st November or December 1837",
-    "place_of_birth": "Kilcoo, Kilkeel, Ireland",
-    "baptism": "Peter Takew, Ellen Grant",
+    "date_of_birth": "11th December 1837",
+    "place_of_birth": "Letalian, Kilcoo parish, Co Down, Ireland",
+    "baptism": "11/12/1837, Kilcoo RC parish, Peter Taken, Ellen Grant",
     "living": "Unknown",
     "date_of_death": "",
     "place_of_death": "",
@@ -1103,7 +1103,13 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "james-grant-77"
+    "slug": "james-grant-77",
+    "sources": [
+      {
+        "label": "Baptism of James Grant, 11 Dec 1837, Kilcoo (Letalian), son of Felix Grant and Mary Rush, sponsors Peter Taken and Ellen Grant (Ancestry Ireland/UHF baptism index; NLI Kilcoo register 05476/08 p.49) (Felix Grant and Mary Rush folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      }
+    ]
   },
   {
     "id": 83,
