@@ -40,8 +40,14 @@ const name = displayName(person);
 const showMaidenName =
   person.married_name && person.last_name && person.married_name !== person.last_name;
 
-const lifeStatusRaw = String(person['life-status'] ?? '').trim();
-const isAlive = lifeStatusRaw.toLowerCase() === 'alive';
+// Optional fields may be missing, blank or numbers (bare years); normalise to trimmed text.
+const text = (v) => String(v ?? '').trim();
+const joinParts = (...parts) => parts.map(text).filter(Boolean).join(' · ');
+
+const deathDate = text(person.date_of_death);
+const livingRaw = text(person.living).toLowerCase();
+const isAlive = livingRaw === 'alive';
+const deathValue = deathDate || (livingRaw === 'deceased' ? 'Deceased' : '—');
 
 const genderTint = person.gender === 'F' ? 'rose' : person.gender === 'M' ? 'sepia' : 'sage';
 
@@ -57,16 +63,40 @@ const facts = [
   { label: 'Born', value: person.date_of_birth || '—', sub: person.place_of_birth || '' },
   {
     label: isAlive ? 'Status' : 'Died',
-    value: isAlive ? 'Living' : lifeStatusRaw || '—',
-    sub: person.place_of_death || '',
+    value: isAlive ? 'Living' : deathValue,
+    sub: isAlive ? '' : joinParts(person.place_of_death, person.time_of_death),
   },
   { label: 'Occupation', value: person.occupation || '—', sub: '' },
-  { label: 'Baptism', value: person.baptism || '—', sub: '' },
-  { label: 'Burial', value: person.place_of_burial || '—', sub: '' },
+  {
+    label: 'Baptism',
+    value: person.baptism || '—',
+    sub: joinParts(person.baptism_place, person.baptism_officiant),
+  },
+  {
+    label: 'Burial',
+    value: person.place_of_burial || '—',
+    sub: joinParts(person.burial_date, person.burial_plot),
+  },
   { label: 'Family', value: outlierLabel, sub: '' },
 ];
 
-const hasDetails = person.cause_of_death || deathInformantRaw || person.notes;
+// Optional; entries need at least an address or a year to be shown.
+const residences = (Array.isArray(person.residences) ? person.residences : []).filter(
+  (r) => r && (text(r.address) || text(r.year))
+);
+
+const extraFacts = [
+  { label: 'Also known as', value: text(person.also_known_as) },
+  { label: 'Religion', value: text(person.religion) },
+  { label: 'Married by', value: text(person.marriage_officiant) },
+  { label: 'Marriage witnesses', value: text(person.marriage_witnesses) },
+  { label: 'Birth registration', value: text(person.birth_registration) },
+  { label: 'Marriage registration', value: text(person.marriage_registration) },
+  { label: 'Death registration', value: text(person.death_registration) },
+].filter((f) => f.value);
+
+const hasDetails =
+  person.cause_of_death || deathInformantRaw || person.notes || extraFacts.length > 0 || residences.length > 0;
 
 // Optional field; tolerate missing or half-filled entries so an AI-Editor slip doesn't break the build.
 const sources = (Array.isArray(person.sources) ? person.sources : []).filter(
@@ -97,8 +127,8 @@ const sources = (Array.isArray(person.sources) ? person.sources : []).filter(
           <span class="profile-line">b. {person.date_of_birth || 'unknown'}</span>
           {isAlive ? (
             <span class="profile-line">Living</span>
-          ) : lifeStatusRaw ? (
-            <span class="profile-line">d. {lifeStatusRaw}</span>
+          ) : deathDate ? (
+            <span class="profile-line">d. {deathDate}</span>
           ) : null}
         </div>
         <div class="profile-text">
@@ -159,6 +189,7 @@ const sources = (Array.isArray(person.sources) ? person.sources : []).filter(
               <p class="fact-sub">Unknown</p>
             )}
             {person.marriage_date && <p class="fact-sub">m. {person.marriage_date}</p>}
+            {text(person.marriage_place) && <p class="fact-sub">{text(person.marriage_place)}</p>}
           </div>
           {showSpouse2 && (
             <div class="family-item">
@@ -200,7 +231,23 @@ const sources = (Array.isArray(person.sources) ? person.sources : []).filter(
               )}
             </p>
           )}
+          {extraFacts.map((f) => (
+            <p class="bio-para"><strong>{f.label}:</strong> {f.value}</p>
+          ))}
           {person.notes && <p class="bio-para">{person.notes}</p>}
+          {residences.length > 0 && (
+            <>
+              <p class="bio-para"><strong>Residences:</strong></p>
+              <ul class="sources-list">
+                {residences.map((r) => (
+                  <li>
+                    {joinParts(r.year, r.address)}
+                    {text(r.source) && <span class="fact-sub"> ({text(r.source)})</span>}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </div>
       </section>
     )}

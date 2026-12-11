@@ -33,7 +33,7 @@ const peopleCards = people
       years: lifeYears(p),
       maiden,
       sortKey: searchText(surname, p.first_name),
-      search: searchText(p.first_name, surname, maiden),
+      search: searchText(p.first_name, surname, maiden, p.also_known_as),
     };
   })
   .sort((a, b) => a.sortKey.localeCompare(b.sortKey));
