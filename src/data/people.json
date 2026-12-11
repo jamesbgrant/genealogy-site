@@ -31,17 +31,17 @@
     "first_name": "Mary Jane",
     "last_name": "Boyle",
     "married_name": "Grant",
-    "date_of_birth": "29th March 1879",
-    "place_of_birth": "St. Joseph's, Belfast City, Down and Connor, Antrim, Ireland, Prince's Dock, Belfast",
+    "date_of_birth": "Probably 1st August 1878",
+    "place_of_birth": "Probably Dungannon, Co Tyrone, Ireland",
     "baptism": "",
     "living": "Deceased",
-    "date_of_death": "26th April 1955",
-    "place_of_death": "Annathill",
-    "cause_of_death": "",
+    "date_of_death": "28th April 1955",
+    "place_of_death": "48 Annathill, Glenboig",
+    "cause_of_death": "Diabetes mellitus (death certificate)",
     "place_of_burial": "Kilsyth",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "Birth year changed to 1879 (11 Dec 2026), keeping 29 March: the site previously had 29th March 1878; the FamilySearch tree (via her son James, GMPV-97H) gives 1879.",
+    "occupation": "Weaver (1897)",
+    "death_informant": "James Grant, grandson, 85 Cumbernauld Road, Muirhead",
+    "notes": "Probably the Mary Jane Boyle born on 1 Aug 1878 at Dungannon, Co Tyrone, mother Catherine Boyle (FamilySearch index; GRONI U/1878/112/1012/11/269; the entry itself not yet seen). The 1921 census gives her birthplace as Tyrone, and her ages (32 in 1911, 44 in 1921, 76 in 1955) fit 1878. James Grant believes she, and her husband James, lived in Dungannon for a time before they married. The site earlier gave 29 March 1878, then 29 March 1879 (FamilySearch tree), born at St Joseph's, Belfast; the source of that is not known. Her death certificate names no father and gives her mother as Agnes Boyle (informant her grandson); this is probably a mistake, as her marriage names John and Catherine Boyle. She is 'Jane Grant, m.s. Boyle' in both of her son Felix's marriages. Married James Grant on 6 Nov 1897 at St Peter's RC, Belfast, by dispensation in banns. In 1911 she had had 8 children, 6 then living; the two who died young are not known. Died 28 April 1955 (the site previously had 26 April).",
     "mother": 2,
     "father": 3,
     "spouse": 76,
@@ -54,6 +54,47 @@
       {
         "label": "FamilySearch tree, James Grant 1901-1942 (GMPV-97H), gives mother Mary Jane Boyle as 1879-1955 (James Grant and Annie McCairney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      },
+      {
+        "label": "Birth index, Mary Jane Boyle, 1 Aug 1878, Dungannon, mother Catherine Boyle (FamilySearch, Ireland Births and Baptisms 1620-1881) (probable) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Marriage of James Grant and Mary Jane Boyle, 6 Nov 1897, St Peter's RC, Belfast No. 6 district, entry 69 (civil register copy; Belfast 1898 Q1 vol. 1 p.458) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Death of Mary Jane Grant, 28 Apr 1955, 48 Annathill, Glenboig; New Monkland (NRS 651 no. 125) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1911 census, 47 Annathill Terrace, New Monkland (651/56 p.18; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Family gravestone, Kilsyth cemetery (photo, 14 Aug 2016) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ],
+    "residences": [
+      {
+        "year": "1897",
+        "address": "7 Bread Street, Belfast",
+        "source": "Marriage"
+      },
+      {
+        "year": "1911",
+        "address": "47 Annathill Terrace, New Monkland",
+        "source": "1911 census"
+      },
+      {
+        "year": "1921-1955",
+        "address": "48 Annathill, Glenboig",
+        "source": "1921 census; death register"
       }
     ]
   },
@@ -980,25 +1021,35 @@
     "first_name": "Bernard",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": "May. 23 1922",
-    "place_of_birth": "",
+    "date_of_birth": "23rd May 1920",
+    "place_of_birth": "New Monkland, Lanarkshire",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "3rd October 1984",
     "place_of_death": "",
     "cause_of_death": "",
-    "place_of_burial": "",
+    "place_of_burial": "Kilsyth",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Birth date from the family gravestone ('Born 23-5-1920 Died 3-10-1984, beloved husband and father'); aged 1 year 1 month in the 1921 census. The site previously had 1922, and linked him by mistake to Jean Moore, wife of Bernard Grant #65.",
     "mother": 99,
     "father": 76,
-    "spouse": 179,
+    "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "bernard-grant-64"
+    "slug": "bernard-grant-64",
+    "sources": [
+      {
+        "label": "Family gravestone, Kilsyth cemetery (photo, 14 Aug 2016) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ]
   },
   {
     "id": 79,
@@ -1014,9 +1065,9 @@
     "place_of_death": "Bedlay Colliery",
     "cause_of_death": "Killed underground in a roof fall at Bedlay Colliery (family knowledge, James Grant)",
     "place_of_burial": "Lanarkshire, Airdrie(Saint Joseph) Cemetery, Scotland",
-    "occupation": "Miner",
+    "occupation": "Miner: coal miner brusher (1921)",
     "death_informant": "",
-    "notes": "Died at Bedlay Colliery, Annathill, aged 41. Gravestone at Airdrie (St Joseph's) Cemetery. No death certificate seen yet; the cause of death is from family knowledge (James Grant).",
+    "notes": "Died at Bedlay Colliery, Annathill, aged 41. Gravestone at Airdrie (St Joseph's) Cemetery. No death certificate seen yet; the cause of death is from family knowledge (James Grant). The 1911 and 1921 censuses give his birthplace as Kirkintilloch, Dunbartonshire; other information gives Condorrat. Aged 20 years 7 months in June 1921, so born about Nov 1900.",
     "mother": 99,
     "father": 76,
     "spouse": 133,
@@ -1033,6 +1084,14 @@
       {
         "label": "FamilySearch tree, James Grant 1901-1942, GMPV-97H (James Grant and Annie McCairney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      },
+      {
+        "label": "1911 census, 47 Annathill Terrace, New Monkland (651/56 p.18; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
       }
     ]
   },
@@ -1047,12 +1106,12 @@
     "baptism": "21/05/1875, Drumgath RC parish, Francis McComish, Ellen Lennon",
     "living": "Deceased",
     "date_of_death": "17th November 1952",
-    "place_of_death": "",
-    "cause_of_death": "",
-    "place_of_burial": "",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "Father James Grant, labourer, of Ballykeel; his mother registered the birth on 9 June 1875. Married Mary Jane Boyle on 6 Nov 1897 at St Peter's RC church, Belfast: he lived at 64 Moira Street, she at 7 Bread Street; his parents are given as James Grant and Margaret Lennon, hers as John and Catherine Boyle; witnesses Michael James Stephenson and Elizabeth Mallon.",
+    "place_of_death": "Royal Infirmary, Glasgow (home 48 Annathill, Glenboig)",
+    "cause_of_death": "Carcinoma of the sigmoid colon, bowel obstruction, operation, cardiac failure (death certificate)",
+    "place_of_burial": "Kilsyth",
+    "occupation": "Coal miner: hewer (1911, 1921), brusher (retired by 1952)",
+    "death_informant": "Felix Grant, son, 95 The Oval, Marnock, Glenboig",
+    "notes": "Father James Grant, labourer, of Ballykeel; his mother registered the birth on 9 June 1875. Married Mary Jane Boyle on 6 Nov 1897 at St Peter's RC church, Belfast: he lived at 64 Moira Street, she at 7 Bread Street; his parents are given as James Grant and Margaret Lennon, hers as John and Catherine Boyle; witnesses Michael James Stephenson and Elizabeth Mallon. James Grant believes he lived in Dungannon for a time before his marriage. On the civil marriage register his occupation is written 'Moillat' (unclear). A dispensation in banns was given by D. McCashin. His 1952 death certificate calls his father James Grant a coal merchant, although the Irish records call him a labourer.",
     "mother": 130,
     "father": 77,
     "spouse": 99,
@@ -1073,6 +1132,43 @@
       {
         "label": "Marriage of James Grant and Mary Jane Boyle, 6 Nov 1897, St Peter's RC, Belfast (Ulster Historical Foundation transcript) (James Grant and Margaret Lennon folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      },
+      {
+        "label": "Marriage of James Grant and Mary Jane Boyle, 6 Nov 1897, St Peter's RC, Belfast No. 6 district, entry 69 (civil register copy) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Death of James Grant, 17 Nov 1952, Royal Infirmary, Glasgow; Townhead district (NRS 644/6 no. 1142) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1911 census, 47 Annathill Terrace, New Monkland (651/56 p.18; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Family gravestone, Kilsyth cemetery (photo, 14 Aug 2016) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ],
+    "residences": [
+      {
+        "year": "1897",
+        "address": "64 Moira Street, Belfast",
+        "source": "Marriage"
+      },
+      {
+        "year": "1911",
+        "address": "47 Annathill Terrace, New Monkland",
+        "source": "1911 census"
+      },
+      {
+        "year": "1921-1952",
+        "address": "48 Annathill, Glenboig",
+        "source": "1921 census; death register"
       }
     ]
   },
@@ -3843,7 +3939,7 @@
     "last_name": "Grant",
     "married_name": "",
     "date_of_birth": 1904,
-    "place_of_birth": "Annathill",
+    "place_of_birth": "Cadder, Lanarkshire",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "1990",
@@ -3852,7 +3948,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Aged 7 in the 1911 census, born at Cadder; not in the family home in 1921.",
     "mother": 99,
     "father": 76,
     "spouse": "",
@@ -3860,7 +3956,13 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "catherine-grant-66"
+    "slug": "catherine-grant-66",
+    "sources": [
+      {
+        "label": "1911 census, 47 Annathill Terrace, New Monkland (651/56 p.18; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ]
   },
   {
     "id": 68,
@@ -3868,17 +3970,17 @@
     "first_name": "Edward",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": "",
-    "place_of_birth": "Annathill",
+    "date_of_birth": "About May 1918",
+    "place_of_birth": "New Monkland, Lanarkshire",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "28th March 1955",
     "place_of_death": "",
     "cause_of_death": "",
-    "place_of_burial": "",
+    "place_of_burial": "Kilsyth",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Aged 3 years 1 month in the 1921 census. Buried with his parents (family gravestone).",
     "mother": 99,
     "father": 76,
     "spouse": "",
@@ -3886,7 +3988,17 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "edward-grant-68"
+    "slug": "edward-grant-68",
+    "sources": [
+      {
+        "label": "Family gravestone, Kilsyth cemetery (photo, 14 Aug 2016) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ]
   },
   {
     "id": 72,
@@ -3894,25 +4006,69 @@
     "first_name": "Felix",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": 1899,
-    "place_of_birth": "Moodiesburn, North Lanarkshire, Scotland, United Kingdom",
+    "date_of_birth": "5th December 1898",
+    "place_of_birth": "Moodiesburn, Cadder parish, Lanarkshire, Scotland",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "21st October 1980",
+    "place_of_death": "Coatbridge, Lanarkshire, Scotland",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Coal miner: drawer (1921), hewer (1933)",
     "death_informant": "",
-    "notes": "",
+    "notes": "Birth and death dates from Elisabeth Willcox's Ancestry tree (death certificate not seen); aged 22 years 6 months in the 1921 census. Married (1) Theresa McGhee on 15 Jul 1927 at St Joseph's Chapel, Cardowan; he was a coal miner of 48 Annathill Terrace. Sailed alone from Greenock on the Andania on 16 Mar 1929, arriving at Halifax, Nova Scotia, on 24 Mar 1929, bound for Hamilton, Ontario (contact his brother-in-law Alex McGhee); Tess and their daughter Jane followed. Tess died in Hamilton on 15 Feb 1931. Felix came back to Scotland about 1932, and Jane was raised by the McGhees in Hamilton. Married (2) Margaret O'Shea (formerly Cannavan) on 1 Dec 1933 at St Joseph's Church, Glenboig; he was a widower and coal miner (hewer) of 48 Annathill; witness his brother Lawrence. Informant at his father's death in 1952, of 95 The Oval, Marnock, Glenboig. Last known address 42 The Oval, Glenboig (1959).",
     "mother": 99,
     "father": 76,
-    "spouse": "",
-    "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "spouse": 262,
+    "spouse_2": "Margaret O'Shea (formerly Cannavan), married 1 Dec 1933, St Joseph's Church, Glenboig",
+    "marriage_date": "15th July 1927 (St Joseph's Chapel, Cardowan)",
     "outlier": "Yes",
     "photo": "",
-    "slug": "felix-grant-72"
+    "slug": "felix-grant-72",
+    "residences": [
+      {
+        "year": "1911",
+        "address": "47 Annathill Terrace, New Monkland",
+        "source": "1911 census"
+      },
+      {
+        "year": "1921-1933",
+        "address": "48 Annathill, Glenboig",
+        "source": "1921 census; marriages"
+      },
+      {
+        "year": "1929-c.1932",
+        "address": "Hamilton, Ontario, Canada",
+        "source": "Passenger list; family tree"
+      },
+      {
+        "year": "1952",
+        "address": "95 The Oval, Marnock, Glenboig",
+        "source": "Father's death register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Marriage of Felix Grant and Theresa McGhee, 15 Jul 1927, St Joseph's Chapel, Cardowan; Shettleston district (NRS 644/19 no. 110) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Marriage of Felix Grant and Margaret O'Shea, 1 Dec 1933, St Joseph's Church, Glenboig; New Monkland (NRS 651 no. 238) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Elisabeth Willcox's Ancestry tree, Felix Grant (screenshots, 27 Dec 2024); Canadian Passenger Lists 1865-1935, Andania, arr. Halifax 24 Mar 1929 (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1911 census, 47 Annathill Terrace, New Monkland (651/56 p.18; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ]
   },
   {
     "id": 86,
@@ -3920,8 +4076,8 @@
     "first_name": "John",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": 1911,
-    "place_of_birth": "Annathill",
+    "date_of_birth": "About February 1911",
+    "place_of_birth": "New Monkland, Lanarkshire",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -3930,7 +4086,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Aged 2 months in the 1911 census.",
     "mother": 99,
     "father": 76,
     "spouse": "",
@@ -3938,7 +4094,17 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "john-grant-86"
+    "slug": "john-grant-86",
+    "sources": [
+      {
+        "label": "1911 census, 47 Annathill Terrace, New Monkland (651/56 p.18; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ]
   },
   {
     "id": 87,
@@ -3946,8 +4112,8 @@
     "first_name": "Joseph",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": 1907,
-    "place_of_birth": "Annathill",
+    "date_of_birth": "About March 1907",
+    "place_of_birth": "Cumbernauld, Dunbartonshire",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -3956,7 +4122,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Born at Cumbernauld per the 1911 and 1921 censuses (14 years 3 months in 1921).",
     "mother": 99,
     "father": 76,
     "spouse": "",
@@ -3964,7 +4130,17 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "joseph-grant-87"
+    "slug": "joseph-grant-87",
+    "sources": [
+      {
+        "label": "1911 census, 47 Annathill Terrace, New Monkland (651/56 p.18; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ]
   },
   {
     "id": 93,
@@ -3972,8 +4148,8 @@
     "first_name": "Lawrence",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": "",
-    "place_of_birth": "Annathill",
+    "date_of_birth": "30th March 1913",
+    "place_of_birth": "Airdrie, Lanarkshire",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -3982,7 +4158,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Birth date from Elisabeth Willcox's Ancestry tree; aged 8 years 3 months in 1921. Witness at his brother Felix's marriage in 1933, of 48 Annathill.",
     "mother": 99,
     "father": 76,
     "spouse": "",
@@ -3990,7 +4166,21 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "lawrence-grant-93"
+    "slug": "lawrence-grant-93",
+    "sources": [
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Elisabeth Willcox's Ancestry tree, Felix Grant (screenshots, 27 Dec 2024) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Marriage of Felix Grant and Margaret O'Shea, 1 Dec 1933, St Joseph's Church, Glenboig; New Monkland (NRS 651 no. 238) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ]
   },
   {
     "id": 96,
@@ -3998,8 +4188,8 @@
     "first_name": "Margaret",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": 1906,
-    "place_of_birth": "Annathill",
+    "date_of_birth": "About November 1905",
+    "place_of_birth": "Airdrie, Lanarkshire",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -4008,7 +4198,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Aged 5 in 1911 (born New Monkland) and 15 years 7 months in 1921 (born Airdrie), home duties.",
     "mother": 99,
     "father": 76,
     "spouse": "",
@@ -4016,7 +4206,17 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "margaret-grant-96"
+    "slug": "margaret-grant-96",
+    "sources": [
+      {
+        "label": "1911 census, 47 Annathill Terrace, New Monkland (651/56 p.18; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ]
   },
   {
     "id": 101,
@@ -4024,8 +4224,8 @@
     "first_name": "Owen",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": "",
-    "place_of_birth": "Annathill",
+    "date_of_birth": "About May 1914",
+    "place_of_birth": "New Monkland, Lanarkshire",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -4034,15 +4234,25 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Aged 7 years 1 month in 1921. His wife Agnes Sharp died on 30 Jun 1954 (family gravestone).",
     "mother": 99,
     "father": 76,
-    "spouse": "",
+    "spouse": 264,
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "owen-grant-101"
+    "slug": "owen-grant-101",
+    "sources": [
+      {
+        "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Family gravestone, Kilsyth cemetery (photo, 14 Aug 2016) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ]
   },
   {
     "id": 73,
@@ -8806,5 +9016,166 @@
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
       }
     ]
+  },
+  {
+    "id": 262,
+    "gender": "F",
+    "first_name": "Theresa",
+    "last_name": "McGhee",
+    "married_name": "Grant",
+    "date_of_birth": "About 1902-1903",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "15th February 1931",
+    "place_of_death": "Hamilton, Ontario, Canada",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Cook (domestic servant) (1927)",
+    "death_informant": "",
+    "notes": "Aged 25 at her marriage to Felix Grant, living at 64 East Gartferry Road, Chryston. Her parents were Bernard McGhee, coal miner, and Jane McGhee, maiden name McLeish (reading uncertain). Witness Henrietta Theresa McGhee. Went to Hamilton, Ontario, with her daughter Jane in 1929 to join Felix, and died there in 1931. Her grave marker reads 'Grant. In memory of Teresa McGee 1903-1931, beloved wife of Felix Grant'.",
+    "mother": "",
+    "father": "",
+    "spouse": 72,
+    "spouse_2": "One spouse only",
+    "marriage_date": "15th July 1927 (St Joseph's Chapel, Cardowan)",
+    "outlier": "Yes",
+    "photo": "",
+    "also_known_as": "Tess; Teresa McGee",
+    "residences": [
+      {
+        "year": "1927",
+        "address": "64 East Gartferry Road, Chryston",
+        "source": "Marriage register"
+      },
+      {
+        "year": "1929-1931",
+        "address": "Hamilton, Ontario, Canada",
+        "source": "Family tree"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Marriage of Felix Grant and Theresa McGhee, 15 Jul 1927, St Joseph's Chapel, Cardowan; Shettleston district (NRS 644/19 no. 110) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Elisabeth Willcox's Ancestry tree, Felix Grant (screenshots, 27 Dec 2024) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Grave marker, Teresa McGee 1903-1931 (photo) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ],
+    "slug": "theresa-mcghee-262"
+  },
+  {
+    "id": 263,
+    "gender": "F",
+    "first_name": "Margaret",
+    "last_name": "Cannavan",
+    "married_name": "Grant",
+    "date_of_birth": "About 1907",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Domestic servant (1933)",
+    "death_informant": "",
+    "notes": "Married Felix Grant as Margaret O'Shea (formerly Cannavan), aged 26, of 125 Annathill, Glenboig. Her mother Margaret Cannavan, brickfield worker, afterwards married (1) Michael O'Shea, fireclay miner, and (2) Thomas Kennedy, coal miner. Named as Felix's wife on his 1980 death certificate (per family tree), living at 6 McGregor Path, Glenboig.",
+    "mother": "",
+    "father": "",
+    "spouse": 72,
+    "spouse_2": "One spouse only",
+    "marriage_date": "1st December 1933 (St Joseph's Church, Glenboig)",
+    "outlier": "Yes",
+    "photo": "",
+    "also_known_as": "Margaret O'Shea",
+    "residences": [
+      {
+        "year": "1933",
+        "address": "125 Annathill, Glenboig",
+        "source": "Marriage register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Marriage of Felix Grant and Margaret O'Shea, 1 Dec 1933, St Joseph's Church, Glenboig; New Monkland (NRS 651 no. 238) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Elisabeth Willcox's Ancestry tree, Felix Grant (screenshots, 27 Dec 2024) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ],
+    "slug": "margaret-cannavan-263"
+  },
+  {
+    "id": 264,
+    "gender": "F",
+    "first_name": "Agnes",
+    "last_name": "Sharp",
+    "married_name": "Grant",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "30th June 1954",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "Kilsyth",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Wife of Owen Grant; named on the Grant family gravestone at Kilsyth.",
+    "mother": "",
+    "father": "",
+    "spouse": 101,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "sources": [
+      {
+        "label": "Family gravestone, Kilsyth cemetery (photo, 14 Aug 2016) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ],
+    "slug": "agnes-sharp-264"
+  },
+  {
+    "id": 265,
+    "gender": "F",
+    "first_name": "Jane",
+    "last_name": "Grant",
+    "married_name": "",
+    "date_of_birth": "About 1928",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Daughter of Felix Grant and Tess McGhee. Went to Hamilton, Ontario, with her mother in 1929, and after her mother's death in 1931 was raised by the McGhee family in Hamilton.",
+    "mother": 262,
+    "father": 72,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "sources": [
+      {
+        "label": "Elisabeth Willcox's Ancestry tree, Felix Grant (screenshots, 27 Dec 2024) (James Grant and Mary Jane Boyle folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      }
+    ],
+    "slug": "jane-grant-265"
   }
 ]
