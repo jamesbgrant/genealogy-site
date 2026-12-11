@@ -9,3 +9,9 @@ Reviewed the 17 loose files in James's Byrne OneDrive folder. Full notes: projec
 - #17/#78: marriage 11 July 1953, Eastern District of Cadder (from James's 1960 birth extract).
 - Discarded per James: Patrick Byrne/Rose Wisely 1787 marriage. Open: Rose #225's "Reilly" (from James's own Nov paste; the 1780 sponsor was a Rose Reilly), Eliza Byrne vs "Bonner".
 - James approved (later): #225 renamed Rose (maiden name unknown), slug rose-byrne-225; 'Reilly' was the 1780 godmother. #226 baptism 15 Apr 1780. Witness stays Eliza Byrne.
+
+## Peter Byrne / Mary Anne Dowling folder (approved items)
+- Family gravestone, St Kevin's Hollywood: Thomas 1789 (note on #34; possibly the Thomas hanged 1798), Anthony 1920 (#11), William 1942 (#37, register says 1941), Peter 1943 (#32), Patrick 1955 (#215, probable).
+- #32 born Tober (entry 339), 1901 Athgreany; #26/#215 1901 residence.
+- #240 Jane confirmed by 1925 marriage; new 249 James Moore (b. about 1898). #27 Mary = Mrs Delaney, d. 21 Jul 2002 (26 Jul probably funeral); new 250 Michael Delaney.
+- #13 Bridie left unchanged pending James's answer (James's own tree has a baby Bridget d. 29 May 1911). Bridie's letters: personal, not cited.
