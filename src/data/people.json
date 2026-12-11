@@ -448,7 +448,7 @@
     "place_of_death": "11 Lism Mills, Garnkirk, Lanarkshire, Scotland",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "Boiler Fireman",
+    "occupation": "Boiler Fireman; Engine Driver (1901)",
     "death_informant": "",
     "notes": "Recorded as Boiler Fireman (deceased) at his daughter Mary's 1928 marriage.",
     "mother": 57,
@@ -463,6 +463,23 @@
       {
         "label": "Marriage of James Byrne and Mary Cole, 28 Dec 1928, Shettleston district, County of Lanark (NRS statutory register 644/19, entry 2)",
         "url": ""
+      },
+      {
+        "label": "Marriage of James Cole and Helen Kenna, 31 Dec 1885, Shettleston (1886, 622/2 entry 3) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1901 Scotland census, Low Row, Garnkirk (household of James Cole) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ],
+    "marriage_place": "St Joseph's RC Church, Cardowan, Lanarkshire",
+    "marriage_registration": "Shettleston, 1886, entry 3 (622/2 3)",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       }
     ]
   },
@@ -1047,7 +1064,7 @@
     "place_of_burial": "St Peter's, Dalbeth Cemetery",
     "occupation": "Bleacher",
     "death_informant": "",
-    "notes": "Maiden name written Kenny on her daughter Mary's 1928 marriage and 1990 death records; the 1990 record calls her Helen Cole.",
+    "notes": "Maiden name written Kenny on her daughter Mary's 1928 marriage and 1990 death records; the 1990 record calls her Helen Cole. Baptised with the family living at Cornakinnegar; sponsors Ed. Malone and Rose Ma... (surname cut off in the image). Findmypast's burial index gives section 16 for lair 99; the deed says section 3A.",
     "mother": 131,
     "father": 118,
     "spouse": 45,
@@ -1071,6 +1088,52 @@
       {
         "label": "Death of Mary Byrne, 12 Jun 1990, Chryston district 561, entry 88",
         "url": ""
+      },
+      {
+        "label": "Baptism of Ellen Kinney, 5 Oct 1863, Shankill RC parish, Lurgan (NLI microfilm 05498/01) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Marriage of James Cole and Helen Kenna, 31 Dec 1885, Shettleston (1886, 622/2 entry 3) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Burial of Helen Cole, 22 Sep 1950, St Peter's Dalbeth, lair 99, division W (Findmypast, Scotland Roman Catholic Parish Burials) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1881 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1901 Scotland census, Low Row, Garnkirk (household of James Cole) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ],
+    "baptism_place": "Shankill RC parish, Lurgan, Co Armagh",
+    "marriage_place": "St Joseph's RC Church, Cardowan, Lanarkshire",
+    "marriage_registration": "Shettleston, 1886, entry 3 (622/2 3)",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "Crow Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1885",
+        "address": "In service with W. Loudon, Mossvale",
+        "source": "Poor relief record"
+      },
+      {
+        "year": "1897",
+        "address": "Low Row, Garnkirk",
+        "source": "Poor relief record"
+      },
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       }
     ]
   },
@@ -1080,25 +1143,47 @@
     "first_name": "James",
     "last_name": "Kinney",
     "married_name": "",
-    "date_of_birth": "",
+    "date_of_birth": "About 1818",
     "place_of_birth": "",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
-    "cause_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "17th January 1878",
+    "place_of_death": "Garnkirk, Cadder, Lanarkshire, Scotland",
+    "cause_of_death": "Chronic bronchitis",
     "place_of_burial": "",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
+    "occupation": "Brickwork Labourer",
+    "death_informant": "Helen Kenna, widow (her mark)",
+    "notes": "Aged 60 at death, married to Helen Malone. Death certified by a doctor at Chryston (name hard to read, possibly John Proctor).",
+    "mother": 229,
+    "father": 228,
     "spouse": 131,
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "james-kinney-118"
+    "slug": "james-kinney-118",
+    "time_of_death": "08:00",
+    "death_registration": "Cadder (Eastern district), County of Lanark, 1878, entry 3 (NRS 626/2 3), registered 17 Jan 1878 at Chryston",
+    "also_known_as": "James Kenna; James Kenny",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1859-1869",
+        "address": "Cornakinnegar, Shankill parish, Lurgan, Co Armagh",
+        "source": "Children's baptisms and births"
+      },
+      {
+        "year": "1878",
+        "address": "Garnkirk, Cadder",
+        "source": "Death register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Death of James Kenna, 17 Jan 1878, Cadder (Eastern district), County of Lanark (NRS statutory register 626/2, entry 3) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
   },
   {
     "id": 130,
@@ -1187,14 +1272,14 @@
     "date_of_birth": "",
     "place_of_birth": "Lurgan, Ireland",
     "baptism": "28th July 1836",
-    "living": "Unknown",
-    "date_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "2nd April 1909",
     "place_of_death": "",
-    "cause_of_death": "",
-    "place_of_burial": "",
-    "occupation": "Housekeeper",
+    "cause_of_death": "Bronchitis",
+    "place_of_burial": "St Peter's, Dalbeth Cemetery (common ground)",
+    "occupation": "Housekeeper; window washer (1885)",
     "death_informant": "",
-    "notes": "",
+    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk.",
     "mother": 151,
     "father": 132,
     "spouse": 118,
@@ -1202,7 +1287,44 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "ellen-malone-131"
+    "slug": "ellen-malone-131",
+    "also_known_as": "Helen Kinney; Helen Kenna; Ellen Kenny",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "Crow Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1885",
+        "address": "Crow Row, Muirhead",
+        "source": "Poor relief record"
+      },
+      {
+        "year": "1891",
+        "address": "Crow Row, Cadder",
+        "source": "1891 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Death of James Kenna, 17 Jan 1878, Cadder (Eastern district), County of Lanark (NRS statutory register 626/2, entry 3) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1881 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1891 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Cadder poor relief records, 1885-1909 (family research, Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
   },
   {
     "id": 132,
@@ -2581,14 +2703,20 @@
     "occupation": "",
     "death_informant": "",
     "notes": "",
-    "mother": "",
-    "father": "",
+    "mother": 117,
+    "father": 45,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "james-cole-46"
+    "slug": "james-cole-46",
+    "sources": [
+      {
+        "label": "1901 Scotland census, Low Row, Garnkirk (household of James Cole) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
   },
   {
     "id": 47,
@@ -3817,7 +3945,7 @@
     "gender": "F",
     "first_name": "Jane",
     "last_name": "Kinney",
-    "married_name": "",
+    "married_name": "Keenan",
     "date_of_birth": "4th January 1873",
     "place_of_birth": "Lurgan No 1, Arm, Ireland",
     "baptism": "",
@@ -3831,21 +3959,45 @@
     "notes": "",
     "mother": 131,
     "father": 118,
-    "spouse": "",
+    "spouse": 232,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "16 July 1897",
     "outlier": "Yes",
     "photo": "",
-    "slug": "jane-kinney-120"
+    "slug": "jane-kinney-120",
+    "marriage_place": "St Joseph's, Cardowan, Lanarkshire",
+    "marriage_witnesses": "Arthur Dunnachie; Mary Kinney",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "Crow Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Birth of Jane Kinney, 4 Jan 1873 (FamilySearch, Ireland Births and Baptisms 1620-1881, FHL film 255,875) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1881 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
   },
   {
     "id": 121,
     "gender": "F",
-    "first_name": "Kate",
+    "first_name": "Catherine",
     "last_name": "Kinney",
-    "married_name": "",
-    "date_of_birth": 1869,
-    "place_of_birth": "Ireland",
+    "married_name": "Robertson",
+    "date_of_birth": "27th February 1869",
+    "place_of_birth": "Cornakinnegar, Shankill, Lurgan, Co Armagh, Ireland",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -3854,41 +4006,108 @@
     "place_of_burial": "",
     "occupation": "Scholar",
     "death_informant": "",
-    "notes": "",
+    "notes": "Children: Andrew (about 1896), James (about 1898), John (about 1899), Helen (1901) and Catherine (22 May 1908, Heathfield). The \"Katie Robertson, 51 Heathfield Sq\" who witnessed Mary Cole's 1928 marriage was probably her daughter.",
     "mother": 131,
     "father": 118,
-    "spouse": "",
+    "spouse": 231,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "13 July 1894",
     "outlier": "Yes",
     "photo": "",
-    "slug": "kate-kinney-121"
+    "slug": "kate-kinney-121",
+    "also_known_as": "Cathleen Kenny; Kate Kinney",
+    "birth_registration": "Lurgan, 1869 (GRO Ireland; FamilySearch, FHL film 101,180, image 416)",
+    "marriage_place": "St Joseph's, Cardowan, Lanarkshire",
+    "marriage_witnesses": "John Keenan; Jane Kinney",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "Crow Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1885",
+        "address": "In service at Muirhead Inn (W. Jackson)",
+        "source": "Poor relief record"
+      },
+      {
+        "year": "1901",
+        "address": "Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Birth of Cathleen Kenny, 27 Feb 1869, Shankill, Lurgan (FamilySearch, Ireland Civil Registration 1845-1913) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1881 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
   },
   {
     "id": 122,
     "gender": "F",
     "first_name": "Mary",
     "last_name": "Kinney",
-    "married_name": "",
+    "married_name": "White",
     "date_of_birth": 1877,
     "place_of_birth": "Cadder, Lanarkshire, Scotland",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
+    "living": "Deceased",
+    "date_of_death": 1971,
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Aged 94 at death.",
     "mother": 131,
     "father": 118,
-    "spouse": "",
+    "spouse": 233,
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "mary-kinney-122"
+    "slug": "mary-kinney-122",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "Crow Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Crow Row, Cadder",
+        "source": "1891 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1891 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Family research (Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
   },
   {
     "id": 123,
@@ -3898,15 +4117,15 @@
     "married_name": "",
     "date_of_birth": 1862,
     "place_of_birth": "Ireland",
-    "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
-    "cause_of_death": "",
+    "baptism": "29th April 1861",
+    "living": "Deceased",
+    "date_of_death": "4th December 1897",
+    "place_of_death": "Co Armagh, Ireland",
+    "cause_of_death": "Acute bronchitis",
     "place_of_burial": "",
     "occupation": "Brickmaker",
     "death_informant": "",
-    "notes": "",
+    "notes": "Baptised with the family living at Cornakinnegar; sponsors Ed. Malone and Cath Magibbon. Aged 35 at death.",
     "mother": 131,
     "father": 118,
     "spouse": "",
@@ -3914,7 +4133,39 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "thomas-kinney-123"
+    "slug": "thomas-kinney-123",
+    "baptism_place": "Shankill RC parish, Lurgan, Co Armagh",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "Crow Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Crow Row, Cadder",
+        "source": "1891 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Family research (Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Baptism of Thomas Kinney, 29 Apr 1861, Shankill RC parish, Lurgan (NLI microfilm 05498/01; Findmypast transcript IRE/PRS/BAP/1973056) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1881 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1891 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
   },
   {
     "id": 116,
@@ -3924,23 +4175,58 @@
     "married_name": "",
     "date_of_birth": 1859,
     "place_of_birth": "Lurgan, Armagh, Northern Ireland",
-    "baptism": "",
+    "baptism": "28th March 1859",
     "living": "Unknown",
     "date_of_death": "",
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "Brickmaker",
+    "occupation": "Brickmaker; warehouse worker (1885)",
     "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
-    "spouse": "",
+    "notes": "Baptised with the family living at Cornakinnegar; sponsors Jas. Gallery and Mary Doyle. Married with three children by 1885. His son James died on 8 March 1889, aged 1, at 38 Rosemount Street, Garngad.",
+    "mother": 131,
+    "father": 118,
+    "spouse": 230,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "20 November 1882",
     "outlier": "Yes",
     "photo": "",
-    "slug": "charles-kinney-116"
+    "slug": "charles-kinney-116",
+    "baptism_place": "Shankill RC parish, Lurgan, Co Armagh",
+    "marriage_place": "St Mungo's Chapel, Glasgow",
+    "marriage_witnesses": "Thomas Kinney; Ellen Kinney",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "Crow Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1882-1885",
+        "address": "274 Garngadhill, Glasgow",
+        "source": "Marriage; poor relief record"
+      },
+      {
+        "year": "1889",
+        "address": "38 Rosemount Street, Garngad, Glasgow",
+        "source": "Son's death"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Baptism of Charles Kinney, 28 Mar 1859, Shankill RC parish, Lurgan (NLI microfilm 05498/01) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1881 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
   },
   {
     "id": 119,
@@ -6089,6 +6375,243 @@
       {
         "label": "1780 baptism, Ballymore Eustace parish register (NLI)",
         "url": "https://registers.nli.ie/pages/vtls000633341_012"
+      }
+    ]
+  },
+  {
+    "id": 227,
+    "gender": "M",
+    "first_name": "Edward",
+    "last_name": "Kinney",
+    "married_name": "",
+    "date_of_birth": "9th February 1866",
+    "place_of_birth": "Lurgan, Co Armagh, Ireland",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Not with the family in the 1881 census; may have died young.",
+    "mother": 131,
+    "father": 118,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "edward-kinney-227",
+    "sources": [
+      {
+        "label": "Birth of Edward Kinney, 9 Feb 1866, Lurgan (FamilySearch, Ireland Civil Registration) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
+  },
+  {
+    "id": 228,
+    "gender": "M",
+    "first_name": "Charles",
+    "last_name": "Kenna",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Shepherd",
+    "death_informant": "",
+    "notes": "Named as father of James Kenna (Kinney) on his 1878 death record, already deceased by then.",
+    "mother": "",
+    "father": "",
+    "spouse": 229,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "No",
+    "photo": "",
+    "slug": "charles-kenna-228",
+    "sources": [
+      {
+        "label": "Death of James Kenna, 17 Jan 1878, Cadder (Eastern district), County of Lanark (NRS statutory register 626/2, entry 3) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
+  },
+  {
+    "id": 229,
+    "gender": "F",
+    "first_name": "Mary",
+    "last_name": "",
+    "married_name": "Kenna",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Named as mother of James Kenna (Kinney) on his 1878 death record, already deceased; maiden surname not recorded.",
+    "mother": "",
+    "father": "",
+    "spouse": 228,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "No",
+    "photo": "",
+    "slug": "mary-kenna-229",
+    "sources": [
+      {
+        "label": "Death of James Kenna, 17 Jan 1878, Cadder (Eastern district), County of Lanark (NRS statutory register 626/2, entry 3) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
+  },
+  {
+    "id": 230,
+    "gender": "F",
+    "first_name": "Elizabeth",
+    "last_name": "McClelland",
+    "married_name": "Kinney",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Aged 26 at her marriage.",
+    "mother": "",
+    "father": "",
+    "spouse": 116,
+    "spouse_2": "One spouse only",
+    "marriage_date": "20 November 1882",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "elizabeth-mcclelland-230",
+    "marriage_place": "St Mungo's Chapel, Glasgow",
+    "marriage_witnesses": "Thomas Kinney; Ellen Kinney",
+    "sources": [
+      {
+        "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
+  },
+  {
+    "id": 231,
+    "gender": "M",
+    "first_name": "Andrew Ure",
+    "last_name": "Robertson",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Brick Labourer (1894); brickwork under-manager (1901, 1908)",
+    "death_informant": "",
+    "notes": "Aged 28 at his marriage; son of Andrew U. Robertson, brick labourer, Garnkirk, and Anne Gallagher.",
+    "mother": "",
+    "father": "",
+    "spouse": 121,
+    "spouse_2": "One spouse only",
+    "marriage_date": "13 July 1894",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "andrew-ure-robertson-231",
+    "marriage_place": "St Joseph's, Cardowan, Lanarkshire",
+    "marriage_witnesses": "John Keenan; Jane Kinney",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
+  },
+  {
+    "id": 232,
+    "gender": "M",
+    "first_name": "John",
+    "last_name": "Keenan",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Aged 28 at his marriage.",
+    "mother": "",
+    "father": "",
+    "spouse": 120,
+    "spouse_2": "One spouse only",
+    "marriage_date": "16 July 1897",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "john-keenan-232",
+    "marriage_place": "St Joseph's, Cardowan, Lanarkshire",
+    "marriage_witnesses": "Arthur Dunnachie; Mary Kinney",
+    "sources": [
+      {
+        "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
+  },
+  {
+    "id": 233,
+    "gender": "M",
+    "first_name": "Bernard",
+    "last_name": "White",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Colliery Deputy",
+    "death_informant": "",
+    "notes": "",
+    "mother": "",
+    "father": "",
+    "spouse": 122,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "bernard-white-233",
+    "sources": [
+      {
+        "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
       }
     ]
   }
