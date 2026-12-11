@@ -302,8 +302,14 @@
       {
         "label": "1911 Census of Ireland, Dunlavin Lower, Co Wicklow (household of William Byrne)",
         "url": ""
+      },
+      {
+        "label": "Bedlay Cemetery title deed, lair 356, section D/E, certificate 510 (in favour of Mrs Mary Byrne)",
+        "url": ""
       }
-    ]
+    ],
+    "burial_date": "June 1978 (lair deed reads \"24th June 1978\"; last digits hard to read)",
+    "burial_plot": "Lair 356, section D/E, title deed 510"
   },
   {
     "id": 37,
@@ -476,7 +482,7 @@
     "place_of_burial": "Bedlay Cemetery",
     "occupation": "Domestic Servant (1928)",
     "death_informant": "James Grant, Son-in-law",
-    "notes": "Widowed, aged 85 at death. Death certified by Dr Wendy Leeper. The Bedlay lair deed is in her name; it records a last interment of 24 June 1948, whose identity is not yet known.",
+    "notes": "Widowed, aged 85 at death. Death certified by Dr Wendy Leeper. The Bedlay lair deed is in her name; its handwritten \"date of last interment\" looks like 24 June 1948 but is most likely 1978 (her husband James Joseph, believed to be the first burial in the lair; the deed form carries a postcode, which suggests it was printed after 1948).",
     "mother": 117,
     "father": 45,
     "spouse": 20,
