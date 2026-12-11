@@ -468,17 +468,17 @@
     "first_name": "Thomas",
     "last_name": "Byrne",
     "married_name": "",
-    "date_of_birth": "",
+    "date_of_birth": "About 1792 (possible, from age at the 1866 death)",
     "place_of_birth": "",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "Possibly early 1866",
+    "place_of_death": "Possibly Baltinglass registration district, Co Wicklow, Ireland",
     "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "Farmer",
     "death_informant": "",
-    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5). The church register of the same marriage names Patrick's parents as Thomas and Bridget, of Tubber (Tober).",
+    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5). The church register of the same marriage names Patrick's parents as Thomas and Bridget, of Tubber (Tober). Possibly the Thomas Byrne whose death was registered in Baltinglass district in January to March 1866, aged 74 (civil death index, 1866 quarter 1, vol. 2 p. 377; no image online, so the townland is not confirmed). This fits the farm at Tober passing to Patrick between January 1864 and April 1866.",
     "mother": "",
     "father": "",
     "spouse": 15,
@@ -495,6 +495,10 @@
       {
         "label": "Marriage of Patritius Byrne and Catharina Nugent, 30 Jan 1864, Ballymore Eustace RC parish marriage register, entry 3 (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Death index, Thomas Byrne, 1866, Baltinglass, aged 74, vol. 2 p. 377 (possible) (Thomas Byrne and Wife folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTesUAAAAAAS7wUy7SN-VomxtUlm2Ecus?e=zcHdAi"
       }
     ]
   },
@@ -1953,15 +1957,21 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Not our family. From an 1845 marriage of Thomas Byrne and Margaret Rourke at St Nicholas Without, Dublin city, once thought to be Patrick's parents. The 1864 Ballymore Eustace register names Patrick's mother as Bridget, so this couple is unrelated.",
     "mother": "",
     "father": "",
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
-    "outlier": "No",
+    "outlier": "",
     "photo": "",
-    "slug": "margarit-rourke-201"
+    "slug": "margarit-rourke-201",
+    "sources": [
+      {
+        "label": "Marriage of Thomas Byrne and Margaret Rourke, about 2 Jun 1845, St Nicholas Without RC parish, Dublin (Thomas Byrne and Wife folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTesUAAAAAAS7wUy7SN-VomxtUlm2Ecus?e=zcHdAi"
+      }
+    ]
   },
   {
     "id": 202,
@@ -7145,7 +7155,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Son of Patrick and Rose (Reilly?) Byrne of Ballintubber, baptised in the Roman Catholic parish of Ballymore Eustace. Possibly the same man as Thomas Byrne, farmer, father of Patrick (b. 1823), who married at Ballymore Eustace in 1864; not yet proven.",
+    "notes": "Son of Patrick and Rose (Reilly?) Byrne of Ballintubber, baptised in the Roman Catholic parish of Ballymore Eustace. Possibly the same man as Thomas Byrne, farmer, father of Patrick (b. 1823), who married at Ballymore Eustace in 1864; not yet proven. The possible 1866 death of Thomas #34 gives an age of 74 (born about 1792), which does not fit a 1780 baptism; the link remains unproven.",
     "mother": 225,
     "father": "",
     "spouse": "",
