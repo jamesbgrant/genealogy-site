@@ -92,6 +92,10 @@
       {
         "label": "Marriage of Patrick Byrne and Esther Riely, 4 Aug 1856, Ballymore Eustace RC parish (Findmypast transcription; NLI microfilm 06481/07) (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Valuation Office house book, Dunlavin Lower town, Jan 1853, houses of Thomas and Patrick Byrne (possible) (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
     ],
     "marriage_place": "RC chapel, Ballymore Eustace (Naas Union, Co Kildare)",
@@ -101,6 +105,11 @@
     "death_registration": "Dunlavin district, Baltinglass union, Co Wicklow, 1879, entry 309, registered 7 Jan 1880 (informant Catherine Byrne, her mark, present at death)",
     "religion": "Roman Catholic",
     "residences": [
+      {
+        "year": "1853",
+        "address": "A house in Dunlavin Lower town, Co Wicklow (possible; a Thomas Byrne also held a house there)",
+        "source": "Valuation Office house book, Jan 1853"
+      },
       {
         "year": "1864",
         "address": "Tober (\"Tubber\"), Co Wicklow",
@@ -165,7 +174,7 @@
     "father": 20,
     "spouse": 78,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "11 July 1953",
     "outlier": "No",
     "photo": "",
     "slug": "helen-theresa-byrne-17",
@@ -176,8 +185,13 @@
       {
         "label": "Birth of Helen Theresa Byrne, 8 Jul 1930, 38 Cumbernauld Road, Muirhead (extract, Eastern District of Cadder)",
         "url": ""
+      },
+      {
+        "label": "Marriage 11 July 1953, Eastern District of Cadder, from son James's 1960 birth extract (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
-    ]
+    ],
+    "marriage_place": "Eastern District of Cadder, Lanarkshire"
   },
   {
     "id": 23,
@@ -350,7 +364,7 @@
     "married_name": "",
     "date_of_birth": "26 Apr 1866",
     "place_of_birth": "Tober, Baltinglass, Dunlavin, Co Wicklow, Ireland",
-    "baptism": "",
+    "baptism": "28 April 1866",
     "living": "Deceased",
     "date_of_death": "3rd July 1941",
     "place_of_death": "County Home, Rathdrum, Co Wicklow",
@@ -358,7 +372,7 @@
     "place_of_burial": "Hollywood Parish Cemetery, Hollywood, Co Wicklow",
     "occupation": "Fire clay miner (1893); Labourer (1899-1941); Farm Labourer",
     "death_informant": "Dr M St Roch, Occupier County Home",
-    "notes": "At his marriage in 1893 he was recorded as William Burns, a fire clay miner aged 24, living at Garnkirk, Cadder, and signed with his mark. His parents were given as Patrick Burns, farmer (deceased), and Catherine Burns (\"previously Brayne\", maiden surname Nugent). At his death in 1941 he was a widower, aged 77 (as recorded), a labourer from Dunlavin. Danielle Meadows' Ancestry tree gives his birth as 6 April and baptism as 8 April 1866; the civil register gives 26 April. A William Byrne of Deer Park was confirmed on 12 June 1883 (confirmation name Patrick or Joseph); this may be him. The 1944 Rathdown death of a William Byrne aged 79 is someone else.",
+    "notes": "At his marriage in 1893 he was recorded as William Burns, a fire clay miner aged 24, living at Garnkirk, Cadder, and signed with his mark. His parents were given as Patrick Burns, farmer (deceased), and Catherine Burns (\"previously Brayne\", maiden surname Nugent). At his death in 1941 he was a widower, aged 77 (as recorded), a labourer from Dunlavin. Danielle Meadows' Ancestry tree gives his birth as 6 April and baptism as 8 April 1866; the civil register gives his birth as 26 April, and James's timeline gives the baptism as 28 April 1866 (sponsors read as Thomas Mcdorenh(?) and Mairee Done(?)). A William Byrne of Deer Park was confirmed on 12 June 1883 (confirmation name Patrick or Joseph); this may be him. The 1944 Rathdown death of a William Byrne aged 79 is someone else. The family gravestone at Hollywood gives his year as 1942; his death register says 3 July 1941. He was admitted to the County Home, Rathdrum, on 13 October 1939, discharged on 14 June 1940, readmitted on 31 July 1940, and died there on 3 July 1941.",
     "mother": 185,
     "father": 31,
     "spouse": 169,
@@ -420,6 +434,14 @@
       {
         "label": "Find a Grave index: William Byrne, Hollywood Parish Cemetery, Co Wicklow (memorial 235107670) (William Byrne and Margaret McCusker folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Family gravestone, St Kevin's churchyard, Hollywood, Co Wicklow (photos) (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "James's Byrne timeline (Miscellaneous or Check, Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
     ],
     "death_registration": "Rathdrum district, Co Wicklow, 1941, entry 253, registered 21 Jul 1941",
@@ -478,7 +500,7 @@
     "place_of_burial": "",
     "occupation": "Farmer",
     "death_informant": "",
-    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5). The church register of the same marriage names Patrick's parents as Thomas and Bridget, of Tubber (Tober). Possibly the Thomas Byrne whose death was registered in Baltinglass district in January to March 1866, aged 74 (civil death index, 1866 quarter 1, vol. 2 p. 377; no image online, so the townland is not confirmed). This fits the farm at Tober passing to Patrick between January 1864 and April 1866.",
+    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5). The church register of the same marriage names Patrick's parents as Thomas and Bridget, of Tubber (Tober). Possibly the Thomas Byrne whose death was registered in Baltinglass district in January to March 1866, aged 74 (civil death index, 1866 quarter 1, vol. 2 p. 377; no image online, so the townland is not confirmed). This fits the farm at Tober passing to Patrick between January 1864 and April 1866. Probably the Thomas Byrne who held a house and about 10½ acres at Sandyhills, Tober parish, from Charles P. Leslie in Griffith's Valuation (printed 1854, map ref. 10). He is the only Thomas Byrne in Tober parish there, and the family was still at Sandyhills in 1911 and 1920. The family gravestone at Hollywood also names a Thomas Byrne, 1789. Who he was is not known; James thinks he may be the Thomas Byrne said to have been hanged in 1798 (a family tree gives a Thomas Byrne, 1762 to 20 June 1798, buried at St Mullins, Co Carlow). Not proven.",
     "mother": "",
     "father": "",
     "spouse": 15,
@@ -499,6 +521,21 @@
       {
         "label": "Death index, Thomas Byrne, 1866, Baltinglass, aged 74, vol. 2 p. 377 (possible) (Thomas Byrne and Wife folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTesUAAAAAAS7wUy7SN-VomxtUlm2Ecus?e=zcHdAi"
+      },
+      {
+        "label": "Griffith's Valuation, Tober parish, Sandyhills, map ref. 10, printed 1854 (probable) (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "Family gravestone, St Kevin's churchyard, Hollywood, Co Wicklow (photos) (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ],
+    "residences": [
+      {
+        "year": "1854",
+        "address": "Sandyhills, Tober parish, Co Wicklow (house and land, about 10½ acres; probable)",
+        "source": "Griffith's Valuation"
       }
     ]
   },
@@ -1030,10 +1067,17 @@
     "father": 79,
     "spouse": 17,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "11 July 1953",
     "outlier": "No",
     "photo": "",
-    "slug": "james-grant-78"
+    "slug": "james-grant-78",
+    "marriage_place": "Eastern District of Cadder, Lanarkshire",
+    "sources": [
+      {
+        "label": "Marriage 11 July 1953, Eastern District of Cadder, from son James's 1960 birth extract (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ]
   },
   {
     "id": 77,
@@ -2323,10 +2367,10 @@
     "date_of_death": "22nd January 1920",
     "place_of_death": "Sandyhill, Wicklow, Ireland",
     "cause_of_death": "",
-    "place_of_burial": "",
+    "place_of_burial": "St Kevin's churchyard, Hollywood, Co Wicklow (family gravestone)",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Named on the family gravestone at Hollywood (Anthony Byrne 1920).",
     "mother": 26,
     "father": 32,
     "spouse": "",
@@ -2334,7 +2378,13 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "anthony-byrne-11"
+    "slug": "anthony-byrne-11",
+    "sources": [
+      {
+        "label": "Family gravestone, St Kevin's churchyard, Hollywood, Co Wicklow (photos) (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ]
   },
   {
     "id": 13,
@@ -2343,16 +2393,16 @@
     "last_name": "Byrne",
     "married_name": "",
     "date_of_birth": "Mar. 7 1911",
-    "place_of_birth": "Sandyhill, Wicklow, Ireland",
+    "place_of_birth": "Sandyhills, Tober, Co Wicklow, Ireland",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "29th March 2019",
-    "place_of_death": "Sandyhill, Wicklow, Ireland",
+    "place_of_death": "Cedar House Nursing Home, 35 Mount Anville Park, Dublin 14",
     "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "A nun, known as Sister Bridie. A separate empty record for Bridget Byrne (former #14) was the same person and has been merged here.",
+    "notes": "A nun, known as Sister Bridie. A separate empty record for Bridget Byrne (former #14) was the same person and has been merged here. A member of the Society of the Sacred Heart (RSCJ); she donated her body to medical research. She is the Bridget aged 1 month in the 1911 census. An Ancestry tree that gives this Bridget a death on 29 May 1911 is wrong, and Danielle Meadows' tree, which has a Bridget born 1918, probably has the year wrong.",
     "mother": 26,
     "father": 32,
     "spouse": "",
@@ -2443,21 +2493,21 @@
     "gender": "F",
     "first_name": "Mary Anne",
     "last_name": "Byrne",
-    "married_name": "",
-    "date_of_birth": "About 1905",
+    "married_name": "Delaney",
+    "date_of_birth": "Possibly 17 April 1905 (family tree)",
     "place_of_birth": "Co Wicklow",
     "baptism": "",
     "living": "Deceased",
-    "date_of_death": "26th July 2002",
-    "place_of_death": "",
+    "date_of_death": "21st July 2002",
+    "place_of_death": "Thoran Road, Ballytore (Ballitore), Co Kildare (her home)",
     "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Known as Mrs Mary Delaney. Her memorial card (\"Mary Pitman Delaney, Thoran Road, Ballytore\") gives her death as 21 July 2002, aged 98. The date 26 July 2002 recorded earlier was probably her funeral.",
     "mother": 26,
     "father": 32,
-    "spouse": "",
+    "spouse": 250,
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
@@ -2467,6 +2517,14 @@
       {
         "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
         "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      },
+      {
+        "label": "Memorial card, Mary Delaney, died 21 July 2002 (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "James Grant's Ancestry tree export, Feb 2026 (source of this fact unknown) (Byrne Family Tree Downloads, Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
     ]
   },
@@ -2480,13 +2538,13 @@
     "place_of_birth": "",
     "baptism": "",
     "living": "Unknown",
-    "date_of_death": "",
+    "date_of_death": "Possibly 1955 (family gravestone)",
     "place_of_death": "",
     "cause_of_death": "",
-    "place_of_burial": "",
+    "place_of_burial": "Possibly St Kevin's churchyard, Hollywood, Co Wicklow (family gravestone)",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "The family gravestone at Hollywood names a Patrick Byrne, 1955; this is probably him.",
     "mother": 26,
     "father": 32,
     "spouse": "",
@@ -2503,6 +2561,21 @@
       {
         "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
         "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      },
+      {
+        "label": "1901 Census of Ireland, house 1, Athgreany, Hollywood, Co Wicklow (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "Family gravestone, St Kevin's churchyard, Hollywood, Co Wicklow (photos) (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ],
+    "residences": [
+      {
+        "year": "1901",
+        "address": "House 1, Athgreany, Hollywood, Co Wicklow",
+        "source": "1901 census"
       }
     ]
   },
@@ -2674,26 +2747,31 @@
     "last_name": "Byrne",
     "married_name": "",
     "date_of_birth": "17th May 1874",
-    "place_of_birth": "Dunlavin, Co Wicklow, Ireland",
+    "place_of_birth": "Tober, Co Wicklow, Ireland",
     "baptism": "",
     "living": "Deceased",
-    "date_of_death": "",
+    "date_of_death": "1943 (family gravestone)",
     "place_of_death": "",
     "cause_of_death": "",
-    "place_of_burial": "",
+    "place_of_burial": "St Kevin's churchyard, Hollywood, Co Wicklow (family gravestone)",
     "occupation": "Labourer (1901); General labourer (1911)",
     "death_informant": "",
-    "notes": "In 1901 he headed his own household (wife Mary Anne, son Patrick aged 9 months). In 1911 he and his family lived with his widowed mother Catherine Saunders at Sandyhills. He registered his mother's death in January 1920, signing by mark.",
+    "notes": "In 1901 he headed his own household at Athgreany, Hollywood (wife Mary Anne, son Patrick aged 9 months). In 1911 he and his family lived with his widowed mother Catherine Saunders at Sandyhills. He registered his mother's death in January 1920, signing by mark. The family gravestone at Hollywood gives his death year as 1943.",
     "mother": 185,
     "father": 31,
     "spouse": 26,
     "spouse_2": "One spouse only",
-    "marriage_date": "About 1897-1898",
+    "marriage_date": "Possibly June 1898, Baltinglass district (from a family tree, source unknown)",
     "outlier": "Yes",
     "photo": "",
     "slug": "peter-byrne-32",
     "baptism_place": "Dunlavin RC parish",
     "residences": [
+      {
+        "year": "1901",
+        "address": "House 1, Athgreany, Hollywood, Co Wicklow",
+        "source": "1901 census"
+      },
       {
         "year": "1911",
         "address": "House 2, Sandyhills, Tober DED, Co Wicklow",
@@ -2722,8 +2800,25 @@
       {
         "label": "Death of Catherine Saunders, 19 Jan 1920, Sandyhills, entry 475 (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Birth of Peter Byrne, 17 May 1874, Tober; Dunlavin district, entry 339 (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "1901 Census of Ireland, house 1, Athgreany, Hollywood, Co Wicklow (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "Family gravestone, St Kevin's churchyard, Hollywood, Co Wicklow (photos) (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "James Grant's Ancestry tree export, Feb 2026 (source of this fact unknown) (Byrne Family Tree Downloads, Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
-    ]
+    ],
+    "birth_registration": "Dunlavin district, Baltinglass union, 1874, entry 339, registered 27 May 1874 (informant his mother Catherine Byrne, her mark, of Tober)"
   },
   {
     "id": 9,
@@ -2923,16 +3018,21 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Married Peter Byrne about 1897-1898 (13 years by 1911); 7 children born and all living in 1911. Possibly born Mary Anne Dowling in 1876, daughter of Anthony Dowling and Jane Lawler, according to Danielle Meadows' Ancestry tree; not yet confirmed by a record.",
+    "notes": "Married Peter Byrne about 1897-1898 (13 years by 1911); 7 children born and all living in 1911. Possibly born Mary Anne Dowling in 1876, daughter of Anthony Dowling and Jane Lawler, according to Danielle Meadows' Ancestry tree; another screenshot of the same tree names her mother as Anna White, so the mother's name is uncertain. Neither is yet confirmed by a record.",
     "mother": "",
     "father": "",
     "spouse": 32,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "Possibly June 1898, Baltinglass district (from a family tree, source unknown)",
     "outlier": "Yes",
     "photo": "",
     "slug": "mary-anne-byrne-26",
     "residences": [
+      {
+        "year": "1901",
+        "address": "House 1, Athgreany, Hollywood, Co Wicklow",
+        "source": "1901 census"
+      },
       {
         "year": "1911",
         "address": "House 2, Sandyhills, Tober DED, Co Wicklow",
@@ -2951,6 +3051,18 @@
       {
         "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Danielle Meadows' Ancestry tree, screenshot naming Anthony Dowling and Anna White (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "1901 Census of Ireland, house 1, Athgreany, Hollywood, Co Wicklow (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "James Grant's Ancestry tree export, Feb 2026 (source of this fact unknown) (Byrne Family Tree Downloads, Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
     ]
   },
@@ -5977,7 +6089,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Born about 1858 in Ireland, after her parents' marriage at Fintona, Co Tyrone, in October 1857. She is not with the family in the 1881, 1891 or 1901 censuses.",
+    "notes": "Born about 1858 in Ireland, after her parents' marriage at Fintona, Co Tyrone, in October 1857. She is not with the family in the 1881, 1891 or 1901 censuses. Possibly the Mary Doran, born about 1861 in Ireland, wife of Felix Doran, living in Store Row, Cadder in 1891 and 1901 (the row where the McCuskers lived), with children Rosan, Daniel, James, John, Maggie and Jane; Ancestry links her to an 1871 Mary McCusker. Not proven.",
     "mother": 208,
     "father": 164,
     "spouse": "",
@@ -5985,7 +6097,13 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "mary-mccusker-170"
+    "slug": "mary-mccusker-170",
+    "sources": [
+      {
+        "label": "Scotland census 1891 and 1901, Mary Doran, Store Row, Cadder (Ancestry) (Miscellaneous or Check, Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ]
   },
   {
     "id": 171,
@@ -7117,7 +7235,7 @@
     "id": 225,
     "gender": "F",
     "first_name": "Rose",
-    "last_name": "Reilly",
+    "last_name": "Unknown",
     "married_name": "Byrne",
     "date_of_birth": "",
     "place_of_birth": "",
@@ -7129,7 +7247,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Wife of Patrick Byrne and mother of Thomas (bapt. 1780), Maria (bapt. 1784/85) and Christopher (bapt. 1787) in the Ballymore Eustace baptism register. Her maiden name Reilly is not yet confirmed.",
+    "notes": "Wife of Patrick Byrne and mother of Thomas (bapt. 15 April 1780, at Ballintubber), Maria (bapt. 1784/85) and Christopher (bapt. 1787) in the Ballymore Eustace baptism register, which names her only as Rose Byrne. Her maiden name is not known. She was earlier recorded here as Rose Reilly, but that name probably came from Thomas's godmother, Rose Reilly (or Kelly), on the 1780 entry.",
     "mother": "",
     "father": "",
     "spouse": "",
@@ -7137,7 +7255,13 @@
     "marriage_date": "",
     "outlier": "",
     "photo": "",
-    "slug": "rose-reilly-225"
+    "slug": "rose-byrne-225",
+    "sources": [
+      {
+        "label": "Baptism of Thomas, son of Patt and Rose Byrne, 15 April 1780, Ballymore Eustace register, NLI 06481/04 p. 12",
+        "url": "https://registers.nli.ie/pages/vtls000633341_012"
+      }
+    ]
   },
   {
     "id": 226,
@@ -7147,7 +7271,7 @@
     "married_name": "",
     "date_of_birth": 1780,
     "place_of_birth": "Ballintubber, Co Wicklow, Ireland",
-    "baptism": "April to May 1780, Ballymore Eustace",
+    "baptism": "15 April 1780, Ballymore Eustace",
     "living": "Unknown",
     "date_of_death": "",
     "place_of_death": "",
@@ -7155,7 +7279,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Son of Patrick and Rose (Reilly?) Byrne of Ballintubber, baptised in the Roman Catholic parish of Ballymore Eustace. Possibly the same man as Thomas Byrne, farmer, father of Patrick (b. 1823), who married at Ballymore Eustace in 1864; not yet proven. The possible 1866 death of Thomas #34 gives an age of 74 (born about 1792), which does not fit a 1780 baptism; the link remains unproven.",
+    "notes": "Son of Patrick (Patt) and Rose Byrne of Ballintubber; baptised 15 April 1780, godparents James Brady and Rose Reilly (or Kelly), in the Roman Catholic parish of Ballymore Eustace. Possibly the same man as Thomas Byrne, farmer, father of Patrick (b. 1823), who married at Ballymore Eustace in 1864; not yet proven. The possible 1866 death of Thomas #34 gives an age of 74 (born about 1792), which does not fit a 1780 baptism; the link remains unproven.",
     "mother": 225,
     "father": "",
     "spouse": "",
@@ -7615,7 +7739,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Son of Patrick Byrne and Catherine Nugent, per family notes and Danielle Meadows' Ancestry tree. Danielle's tree also has a William born 15 August 1871 at Tober, which may be a misreading of the same birth. The James Byrne, 37, farmer, at house 3 Sandyhills in 1911 (wife Bridget, born Co Cavan, married 1 year) lived next door to Catherine and may be him; his age is a couple of years off.",
+    "notes": "Son of Patrick Byrne and Catherine Nugent, per family notes and Danielle Meadows' Ancestry tree. Danielle's tree also has a William born 15 August 1871 at Tober, which may be a misreading of the same birth. The James Byrne, 34 (possibly 37; the figure is hard to read), farmer, at house 3 Sandyhills in 1911 (wife Bridget, born Co Cavan, married 1 year) lived next door to Catherine and may be him; his age is a couple of years off.",
     "mother": 185,
     "father": 31,
     "spouse": "",
@@ -7628,6 +7752,10 @@
       {
         "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "1911 Census of Ireland, household of James Byrne, house 3 (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
     ]
   },
@@ -7637,7 +7765,7 @@
     "first_name": "Jane",
     "last_name": "Byrne",
     "married_name": "Moore",
-    "date_of_birth": 1903,
+    "date_of_birth": "Possibly 24 November 1903 (family tree)",
     "place_of_birth": "",
     "baptism": "",
     "living": "Deceased",
@@ -7647,12 +7775,12 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Possible child of Peter Byrne and Mary Anne, per Danielle Meadows' Ancestry tree only, which gives her as Jane Byrne (1903-1931), wife of James Moore (1887-1959). Not on the 1911 census at Sandyhills, but Mary Anne then had 7 children living and only 6 were at home, so Jane may be the seventh. Not yet confirmed by a record.",
+    "notes": "Daughter of Peter Byrne and Mary Anne. Her 1925 marriage record gives her age as 22, living at Hollywood, father Peter Byrne, labourer. Not on the 1911 census at Sandyhills, though Mary Anne then had 7 children living and only 6 were at home. Her dates 1903-1931 come from Danielle Meadows' Ancestry tree.",
     "mother": 26,
     "father": 32,
-    "spouse": "",
+    "spouse": 249,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "27 April 1925",
     "outlier": "Yes",
     "photo": "",
     "slug": "jane-byrne-240",
@@ -7660,6 +7788,24 @@
       {
         "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Marriage of James Moore and Jane Byrne, 27 Apr 1925, RC church Hollywood; Dunlavin district, 1925, entry 3 (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "James Grant's Ancestry tree export, Feb 2026 (source of this fact unknown) (Byrne Family Tree Downloads, Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ],
+    "marriage_place": "Roman Catholic church, Hollywood, Co Wicklow",
+    "marriage_witnesses": "Michael Moore; Annie Byrne",
+    "marriage_registration": "Dunlavin district, Baltinglass union, Co Wicklow, 1925, entry 3, registered 2 May 1925",
+    "residences": [
+      {
+        "year": "1925",
+        "address": "Hollywood, Co Wicklow",
+        "source": "Marriage register"
       }
     ]
   },
@@ -7965,6 +8111,200 @@
       {
         "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      }
+    ]
+  },
+  {
+    "id": 249,
+    "gender": "M",
+    "first_name": "James",
+    "last_name": "Moore",
+    "married_name": "",
+    "date_of_birth": "About 1898",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Labourer (1925)",
+    "death_informant": "",
+    "notes": "Aged 27, a bachelor and labourer of Rathattan (reading uncertain), son of Samuel Moore, labourer, when he married Jane Byrne at Hollywood on 27 April 1925. Danielle Meadows' Ancestry tree gives him as 1887-1959, but his marriage age points to about 1898.",
+    "mother": "",
+    "father": "",
+    "spouse": 240,
+    "spouse_2": "One spouse only",
+    "marriage_date": "27 April 1925",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "james-moore-249",
+    "sources": [
+      {
+        "label": "Marriage of James Moore and Jane Byrne, 27 Apr 1925, RC church Hollywood; Dunlavin district, 1925, entry 3 (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ],
+    "marriage_place": "Roman Catholic church, Hollywood, Co Wicklow"
+  },
+  {
+    "id": 250,
+    "gender": "M",
+    "first_name": "Michael",
+    "last_name": "Delaney",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Husband of Mary Byrne (Mrs Mary Delaney), per Danielle Meadows' Ancestry tree.",
+    "mother": "",
+    "father": "",
+    "spouse": 27,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "michael-delaney-250",
+    "marriage_place": "",
+    "sources": [
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshots) (Peter Byrne and Mary Anne Dowling folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ]
+  },
+  {
+    "id": 251,
+    "gender": "M",
+    "first_name": "Thomas",
+    "last_name": "Byrne",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible child of Thomas and Bridget Byrne, and so a possible brother or sister of Patrick (b. about 1821-1823). From James Grant's Ancestry tree only; no record found yet.",
+    "mother": 15,
+    "father": 34,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "thomas-byrne-251",
+    "sources": [
+      {
+        "label": "James Grant's Ancestry tree export, Feb 2026 (source of this fact unknown) (Byrne Family Tree Downloads, Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ]
+  },
+  {
+    "id": 252,
+    "gender": "M",
+    "first_name": "Michael",
+    "last_name": "Byrne",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible child of Thomas and Bridget Byrne, and so a possible brother or sister of Patrick (b. about 1821-1823). From James Grant's Ancestry tree only; no record found yet.",
+    "mother": 15,
+    "father": 34,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "michael-byrne-252",
+    "sources": [
+      {
+        "label": "James Grant's Ancestry tree export, Feb 2026 (source of this fact unknown) (Byrne Family Tree Downloads, Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ]
+  },
+  {
+    "id": 253,
+    "gender": "F",
+    "first_name": "Elizabeth",
+    "last_name": "Byrne",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible child of Thomas and Bridget Byrne, and so a possible brother or sister of Patrick (b. about 1821-1823). From James Grant's Ancestry tree only; no record found yet.",
+    "mother": 15,
+    "father": 34,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "elizabeth-byrne-253",
+    "sources": [
+      {
+        "label": "James Grant's Ancestry tree export, Feb 2026 (source of this fact unknown) (Byrne Family Tree Downloads, Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      }
+    ]
+  },
+  {
+    "id": 254,
+    "gender": "M",
+    "first_name": "Thomas",
+    "last_name": "Byrne",
+    "married_name": "",
+    "date_of_birth": "1762",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "20 June 1798",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "St Mullins, Co Carlow, Ireland",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Flagged as a possible relative, not proven. Family tradition says a relative was hanged in 1798, and James thinks this may be him; the family gravestone at Hollywood also names a \"Thomas Byrne 1789\". His dates and burial come from the Find a Grave index via James Grant's Ancestry tree. No link to the Tober family has been found.",
+    "mother": "",
+    "father": "",
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "thomas-byrne-254",
+    "sources": [
+      {
+        "label": "UK and Ireland, Find a Grave Index (via James Grant's Ancestry tree export) (Byrne folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
       }
     ]
   }
