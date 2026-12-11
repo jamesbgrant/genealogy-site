@@ -538,7 +538,7 @@
     "place_of_death": "11 Lism Mills, Garnkirk, Lanarkshire, Scotland",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "Boiler Fireman; Engine Driver (1901)",
+    "occupation": "Brickwork labourer (1881); Engine Driver (1901); Boiler Fireman",
     "death_informant": "",
     "notes": "Recorded as Boiler Fireman (deceased) at his daughter Mary's 1928 marriage.",
     "mother": 57,
@@ -561,11 +561,20 @@
       {
         "label": "1901 Scotland census, Low Row, Garnkirk (household of James Cole) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
       }
     ],
     "marriage_place": "St Joseph's RC Church, Cardowan, Lanarkshire",
     "marriage_registration": "Shettleston, 1886, entry 3 (622/2 3)",
     "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      },
       {
         "year": "1901",
         "address": "Low Row, Garnkirk",
@@ -644,17 +653,17 @@
     "first_name": "Terence",
     "last_name": "Cole",
     "married_name": "",
-    "date_of_birth": "",
-    "place_of_birth": "",
+    "date_of_birth": "About 1821",
+    "place_of_birth": "Ireland",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Brickwork labourer (1881)",
     "death_informant": "",
-    "notes": "Of Garnkirk, by Glasgow; holder of lair 99 at St Peter's, Dalbeth from 20 November 1888.",
+    "notes": "Of Garnkirk, by Glasgow; holder of lair 99 at St Peter's, Dalbeth from 20 November 1888. In 1881 four Irish-born lodgers (boarders) lived in his household at 15 Low Row, all brickwork labourers: James Murphey (48, married), William Moloy (31, unmarried), Edward McCarteny (23, unmarried) and Francis McCarteny (41, widower).",
     "mother": "",
     "father": "",
     "spouse": 57,
@@ -667,6 +676,23 @@
       {
         "label": "St Peter's Dalbeth Cemetery title deed, lair 99, Western Division, section 3A, reg. no. 2871 (in favour of Terence Cole, Garnkirk, 1888)",
         "url": ""
+      },
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      }
+    ],
+    "also_known_as": "Terrance Cole",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1888",
+        "address": "Garnkirk",
+        "source": "Dalbeth lair 99 deed"
       }
     ]
   },
@@ -707,9 +733,9 @@
     "gender": "F",
     "first_name": "Ann",
     "last_name": "Ferns",
-    "married_name": "",
-    "date_of_birth": "",
-    "place_of_birth": "",
+    "married_name": "Cole",
+    "date_of_birth": "About 1834",
+    "place_of_birth": "Ireland",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -718,7 +744,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Maiden name Ferns is possible: it comes from an online family tree, believed authentic but not yet confirmed by a record. The 1881 census names her only as Ann Cole.",
     "mother": "",
     "father": "",
     "spouse": 52,
@@ -726,7 +752,24 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "ann-ferns-57"
+    "slug": "ann-ferns-57",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      },
+      {
+        "label": "Online family tree (maiden name Ferns, possible)",
+        "url": ""
+      }
+    ]
   },
   {
     "id": 104,
@@ -3277,25 +3320,38 @@
     "first_name": "Terrence",
     "last_name": "Cole",
     "married_name": "",
-    "date_of_birth": "",
-    "place_of_birth": "",
+    "date_of_birth": "About 1869",
+    "place_of_birth": "Cadder, Lanarkshire",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Scholar (1881)",
     "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
+    "notes": "Possibly the son Terrance, aged 12, in the 1881 census household of Terrance and Ann Cole; the identity of this record is not confirmed.",
+    "mother": 57,
+    "father": 52,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "terrence-cole-53"
+    "slug": "terrence-cole-53",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      }
+    ]
   },
   {
     "id": 55,
@@ -7626,6 +7682,279 @@
       {
         "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
+  },
+  {
+    "id": 242,
+    "gender": "M",
+    "first_name": "Joseph",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "About 1858",
+    "place_of_birth": "Cadder, Lanarkshire",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Brickmaker (1881)",
+    "death_informant": "",
+    "notes": "",
+    "mother": 57,
+    "father": 52,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "joseph-cole-242",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      }
+    ]
+  },
+  {
+    "id": 243,
+    "gender": "F",
+    "first_name": "Catherine",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "About 1860",
+    "place_of_birth": "Cadder, Lanarkshire",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Servant at home (1881)",
+    "death_informant": "",
+    "notes": "",
+    "mother": 57,
+    "father": 52,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "catherine-cole-243",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      }
+    ]
+  },
+  {
+    "id": 244,
+    "gender": "M",
+    "first_name": "Francis",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "About 1863",
+    "place_of_birth": "Cadder, Lanarkshire",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Brickwork labourer (1881)",
+    "death_informant": "",
+    "notes": "",
+    "mother": 57,
+    "father": 52,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "francis-cole-244",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      }
+    ]
+  },
+  {
+    "id": 245,
+    "gender": "F",
+    "first_name": "Elizabeth",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "About 1867",
+    "place_of_birth": "Cadder, Lanarkshire",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "",
+    "mother": 57,
+    "father": 52,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "elizabeth-cole-245",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      }
+    ]
+  },
+  {
+    "id": 246,
+    "gender": "M",
+    "first_name": "John",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "About 1871",
+    "place_of_birth": "Cadder, Lanarkshire",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Scholar (1881)",
+    "death_informant": "",
+    "notes": "",
+    "mother": 57,
+    "father": 52,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "john-cole-246",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      }
+    ]
+  },
+  {
+    "id": 247,
+    "gender": "F",
+    "first_name": "Mary Ann",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "About 1875",
+    "place_of_birth": "Cadder, Lanarkshire",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Scholar (1881)",
+    "death_informant": "",
+    "notes": "",
+    "mother": 57,
+    "father": 52,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "mary-ann-cole-247",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      }
+    ]
+  },
+  {
+    "id": 248,
+    "gender": "F",
+    "first_name": "Margaret",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "About 1877",
+    "place_of_birth": "Cadder, Lanarkshire",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "",
+    "mother": 57,
+    "father": 52,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "margaret-cole-248",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "15 Low Row, Cadder",
+        "source": "1881 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
       }
     ]
   }
