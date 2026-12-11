@@ -9,6 +9,6 @@ Changes (all approved by James):
 - New #259 Patrick Hunter (Mary's brother, 1911 census).
 - #137 Felix McCairney: NCB 59-year service certificate, 1911 census (birthplace Kilsyth there; site keeps Campsie).
 - #135, #141, #143: 1911 census residence.
-- #99 Mary Jane Boyle: birth changed from "29th March 1878" to "1879" per James, with a note.
+- #99 Mary Jane Boyle: birth changed from "29th March 1878" to "29th March 1879" per James, with a note.
 
 Open: Margo Pringle #195 relationships (James's follow-up list). Photos listed for the later gallery, not added.
