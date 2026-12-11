@@ -321,22 +321,37 @@
     "place_of_birth": "Tober, Baltinglass, Dunlavin, Co Wicklow, Ireland",
     "baptism": "",
     "living": "Deceased",
-    "date_of_death": "03/07/1941",
-    "place_of_death": "Rathdrum County Home, Dublin & Wicklow, Ireland, Dublin, Wicklow",
-    "cause_of_death": "cardiac valvular disease 7 months, Cardiac Failure 2 days",
-    "place_of_burial": "",
-    "occupation": "Farm Labourer",
+    "date_of_death": "3rd July 1941",
+    "place_of_death": "County Home, Rathdrum, Co Wicklow",
+    "cause_of_death": "Cardiac valvular disease, 7 months; cardiac failure, 2 days; certified",
+    "place_of_burial": "Hollywood Parish Cemetery, Hollywood, Co Wicklow",
+    "occupation": "Fire clay miner (1893); Labourer (1899-1941); Farm Labourer",
     "death_informant": "Dr M St Roch, Occupier County Home",
-    "notes": "",
+    "notes": "At his marriage in 1893 he was recorded as William Burns, a fire clay miner aged 24, living at Garnkirk, Cadder, and signed with his mark. His parents were given as Patrick Burns, farmer (deceased), and Catherine Burns (\"previously Brayne\", maiden surname Nugent). At his death in 1941 he was a widower, aged 77 (as recorded), a labourer from Dunlavin. Danielle Meadows' Ancestry tree gives his birth as 6 April and baptism as 8 April 1866; the civil register gives 26 April. A William Byrne of Deer Park was confirmed on 12 June 1883 (confirmation name Patrick or Joseph); this may be him. The 1944 Rathdown death of a William Byrne aged 79 is someone else.",
     "mother": 185,
     "father": 31,
     "spouse": 169,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "23 June 1893",
     "outlier": "No",
     "photo": "",
     "slug": "william-byrne-37",
     "residences": [
+      {
+        "year": "1893",
+        "address": "Garnkirk, Cadder, Lanarkshire",
+        "source": "Marriage register"
+      },
+      {
+        "year": "1899",
+        "address": "Upper Crehelp, Co Wicklow",
+        "source": "Daughter Mary Josephine's birth register"
+      },
+      {
+        "year": "1902",
+        "address": "Crehelp, Co Wicklow",
+        "source": "Son Patrick's birth register"
+      },
       {
         "year": "1904",
         "address": "Dunlavin, Co Wicklow",
@@ -346,6 +361,11 @@
         "year": "1911",
         "address": "Dunlavin Lower, Co Wicklow",
         "source": "1911 census"
+      },
+      {
+        "year": "1941",
+        "address": "Dunlavin, Co Wicklow",
+        "source": "Death register"
       }
     ],
     "religion": "Roman Catholic",
@@ -353,8 +373,31 @@
       {
         "label": "1911 Census of Ireland, Dunlavin Lower, Co Wicklow (household of William Byrne)",
         "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Dunlavin/Dunlavin_Lower/889111/"
+      },
+      {
+        "label": "Birth of William Byrne, 26 Apr 1866, Tober, Co Wicklow, entry 303 (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Marriage of William Burns (Byrne) and Margaret McCusker, 23 Jun 1893, St Joseph's RC Church, Cardowan; Shettleston district, County of Lanark (NRS statutory register 622/2, entry 34) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Death of William Byrne, 3 Jul 1941, County Home, Rathdrum; Rathdrum district, Co Wicklow, entry 253 (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Find a Grave index: William Byrne, Hollywood Parish Cemetery, Co Wicklow (memorial 235107670) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
       }
-    ]
+    ],
+    "death_registration": "Rathdrum district, Co Wicklow, 1941, entry 253, registered 21 Jul 1941",
+    "birth_registration": "1866, entry 303, registered 23 May 1866 (informant his father Patrick Byrne, his mark)",
+    "also_known_as": "William Burns",
+    "marriage_place": "St Joseph's RC Church, Cardowan, Lanarkshire (Roman Catholic, after publication)",
+    "marriage_officiant": "Fr John Black, Catholic priest, Cardowan",
+    "marriage_witnesses": "James Connolly; Annie McCusker",
+    "marriage_registration": "Shettleston, County of Lanark, 1893, entry 34 (NRS 622/2 34), registered 26 Jun 1893"
   },
   {
     "id": 15,
@@ -1410,30 +1453,70 @@
     "first_name": "Margaret",
     "last_name": "McCusker",
     "married_name": "Byrne",
-    "date_of_birth": 1864,
+    "date_of_birth": "About 1864",
     "place_of_birth": "Co Tyrone",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "23rd June 1912",
-    "place_of_death": "",
-    "cause_of_death": "",
+    "place_of_death": "Lugatryna (written \"Logatryna\"), Dunlavin, Co Wicklow",
+    "cause_of_death": "Cancer of larynx, six months, certified",
     "place_of_burial": "",
-    "occupation": "Brick Packer",
-    "death_informant": "",
-    "notes": "",
+    "occupation": "Worker in bleachfield (1881); Brick packer (1891); Charwoman (1912)",
+    "death_informant": "Catherine Saunders (her mark), present at death, of Sandyhills",
+    "notes": "Born in Co Tyrone (1911 census). Her parents James McCusker and Mary Sweeney married at Fintona, Co Tyrone, on 24 October 1857 (per her brother Joseph's 1875 birth register), and she was the eldest child born in Ireland before the family moved to Cadder, Lanarkshire. Her age varies between records: 8 in 1871, 18 in 1881, 27 in 1891, 38 in 1901, 47 in 1911, 21 at her marriage and 45 at her death. At her marriage she signed with her mark and lived at Garnkirk, Cadder. In 1901 she was staying with her parents at Double Row, Cadder, with her daughter Mary. The Margaret McCusker baptised in Glasgow in March 1870 (daughter of John McCusker and Bridget McMahon) is a different person, as is the Margaret Byrne aged 50 whose death was registered in Rathdown in 1913.",
     "mother": 208,
-    "father": "",
+    "father": 164,
     "spouse": 37,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "23 June 1893",
     "outlier": "No",
     "photo": "",
     "slug": "margaret-mccusker-169",
     "residences": [
       {
+        "year": "1871",
+        "address": "Garnkirk Work Houses, Cadder, Lanarkshire",
+        "source": "1871 census"
+      },
+      {
+        "year": "1881",
+        "address": "4 Store Row, Cadder, Lanarkshire",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Store Row, Cadder, Lanarkshire",
+        "source": "1891 census"
+      },
+      {
+        "year": "1893",
+        "address": "Garnkirk, Cadder, Lanarkshire",
+        "source": "Marriage register"
+      },
+      {
+        "year": "1899",
+        "address": "Upper Crehelp, Co Wicklow",
+        "source": "Daughter Mary Josephine's birth register"
+      },
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder, Lanarkshire (her parents' house)",
+        "source": "1901 census"
+      },
+      {
+        "year": "1902",
+        "address": "Crehelp, Co Wicklow",
+        "source": "Son Patrick's birth register"
+      },
+      {
         "year": "1911",
         "address": "Dunlavin Lower, Co Wicklow",
         "source": "1911 census"
+      },
+      {
+        "year": "1912",
+        "address": "Lugatryna, Dunlavin, Co Wicklow",
+        "source": "Death register"
       }
     ],
     "religion": "Roman Catholic",
@@ -1441,8 +1524,38 @@
       {
         "label": "1911 Census of Ireland, Dunlavin Lower, Co Wicklow (household of William Byrne)",
         "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Dunlavin/Dunlavin_Lower/889111/"
+      },
+      {
+        "label": "Marriage of William Burns (Byrne) and Margaret McCusker, 23 Jun 1893, St Joseph's RC Church, Cardowan; Shettleston district, County of Lanark (NRS statutory register 622/2, entry 34) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Death of Margaret Byrne, 23 Jun 1912, Dunlavin district, Baltinglass union, Co Wicklow, entry 52 (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1871 census of Scotland, Garnkirk Work Houses, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
       }
-    ]
+    ],
+    "death_registration": "Dunlavin district, Baltinglass union, Co Wicklow, 1912, entry 52, registered 2 Jul 1912",
+    "also_known_as": "Maggie McCusker",
+    "marriage_place": "St Joseph's RC Church, Cardowan, Lanarkshire (Roman Catholic, after publication)",
+    "marriage_officiant": "Fr John Black, Catholic priest, Cardowan",
+    "marriage_witnesses": "James Connolly; Annie McCusker",
+    "marriage_registration": "Shettleston, County of Lanark, 1893, entry 34 (NRS 622/2 34), registered 26 Jun 1893"
   },
   {
     "id": 164,
@@ -1450,25 +1563,81 @@
     "first_name": "James",
     "last_name": "McCusker",
     "married_name": "",
-    "date_of_birth": "About 1827",
+    "date_of_birth": "About 1828",
     "place_of_birth": "Ireland",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "3rd December 1904",
-    "place_of_death": "",
-    "cause_of_death": "",
+    "place_of_death": "Garnkirk, Cadder, Lanarkshire",
+    "cause_of_death": "Acute bronchitis, 8 days (certified by Alex Lamont, surgeon)",
     "place_of_burial": "",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "",
+    "occupation": "Brickwork labourer",
+    "death_informant": "Joseph McCusker, son",
+    "notes": "Died aged 76, a widower of Mary Sweeney. His parents were Owen McCusker, crofter (deceased), and Mary McCusker, maiden surname Toy (hard to read) (deceased). His marriage date and place come from son Joseph's 1875 birth register.",
     "mother": "",
     "father": "",
     "spouse": 208,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "24 October 1857",
     "outlier": "No",
     "photo": "",
-    "slug": "james-mccusker-164"
+    "slug": "james-mccusker-164",
+    "time_of_death": "20:00",
+    "death_registration": "Cadder (Eastern district), County of Lanark, 1904, entry 124 (NRS 626/A2 124), registered 5 Dec 1904 at Chryston",
+    "marriage_place": "Fintona, Co Tyrone",
+    "residences": [
+      {
+        "year": "1871",
+        "address": "Garnkirk Work Houses, Cadder, Lanarkshire",
+        "source": "1871 census (daughter Margaret's record)"
+      },
+      {
+        "year": "1874",
+        "address": "Garnkirk, Cadder, Lanarkshire",
+        "source": "Son Joseph's birth register"
+      },
+      {
+        "year": "1881",
+        "address": "4 Store Row, Cadder, Lanarkshire",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Store Row, Cadder, Lanarkshire",
+        "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder, Lanarkshire",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Death of James McCusker, 3 Dec 1904, Garnkirk; Cadder (Eastern district), County of Lanark (NRS 626/A2, entry 124) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Birth of Joseph McCusker, Dec 1874, Garnkirk; Cadder (Eastern district), 1875 (NRS 626/A2, entry 3) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Marriage of William Burns (Byrne) and Margaret McCusker, 23 Jun 1893, St Joseph's RC Church, Cardowan; Shettleston district, County of Lanark (NRS statutory register 622/2, entry 34) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
   },
   {
     "id": 173,
@@ -1673,10 +1842,55 @@
     "father": "",
     "spouse": 164,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "24 October 1857",
     "outlier": "No",
     "photo": "",
-    "slug": "mary-sweeney-208"
+    "slug": "mary-sweeney-208",
+    "marriage_place": "Fintona, Co Tyrone",
+    "residences": [
+      {
+        "year": "1874",
+        "address": "Garnkirk, Cadder, Lanarkshire",
+        "source": "Son Joseph's birth register"
+      },
+      {
+        "year": "1881",
+        "address": "4 Store Row, Cadder, Lanarkshire",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Store Row, Cadder, Lanarkshire",
+        "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder, Lanarkshire",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Birth of Joseph McCusker, Dec 1874, Garnkirk; Cadder (Eastern district), 1875 (NRS 626/A2, entry 3) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Marriage of William Burns (Byrne) and Margaret McCusker, 23 Jun 1893, St Joseph's RC Church, Cardowan; Shettleston district, County of Lanark (NRS statutory register 622/2, entry 34) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
   },
   {
     "id": 2,
@@ -2055,9 +2269,9 @@
     "gender": "F",
     "first_name": "Mary Josephine",
     "last_name": "Byrne",
-    "married_name": "Meanie",
-    "date_of_birth": 1900,
-    "place_of_birth": "Co Wicklow",
+    "married_name": "Mahony",
+    "date_of_birth": "12th June 1899",
+    "place_of_birth": "Upper Crehelp, Co Wicklow",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -2066,18 +2280,23 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Her married name is pronounced \"Meanie\" in the family; the spelling Mahony comes from the note of her marriage to William Mahony on 11 November 1925, written in the margin of his 1879 baptism entry.",
     "mother": 169,
     "father": 37,
-    "spouse": "",
+    "spouse": 235,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "11 November 1925",
     "outlier": "Yes",
     "photo": "",
     "slug": "mary-josephine-byrne-28",
     "also_known_as": "Mary J",
     "religion": "Roman Catholic",
     "residences": [
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder, Lanarkshire (grandparents' house)",
+        "source": "1901 census"
+      },
       {
         "year": "1911",
         "address": "Dunlavin Lower, Co Wicklow",
@@ -2088,8 +2307,22 @@
       {
         "label": "1911 Census of Ireland, Dunlavin Lower, Co Wicklow (household of William Byrne)",
         "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Dunlavin/Dunlavin_Lower/889111/"
+      },
+      {
+        "label": "Birth of Mary Josephine Byrne, 12 Jun 1899, Upper Crehelp; Dunlavin district, Baltinglass union, entry 491 (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Baptism of William Mahony, 1 Apr 1879, RC parish register, with margin note of his marriage to Mary Byrne, 11 Nov 1925 (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
       }
-    ]
+    ],
+    "birth_registration": "Dunlavin district, Baltinglass union, 1899, entry 491, registered 5 Jul 1899 (informant Catherine Saunders, her mark, present at birth, of Sandyhills)",
+    "marriage_place": "Kilmoyler Church (reading uncertain)"
   },
   {
     "id": 30,
@@ -2098,21 +2331,21 @@
     "last_name": "Byrne",
     "married_name": "",
     "date_of_birth": "11th March 1902",
-    "place_of_birth": "Crehelp",
+    "place_of_birth": "Crehelp, Co Wicklow",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "1978",
     "place_of_death": "Chryston, Lanarkshire, Scotland",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "General labourer (1935)",
     "death_informant": "",
     "notes": "Witness at his brother James Joseph's marriage to Mary Cole, 28 December 1928.",
     "mother": 169,
     "father": 37,
-    "spouse": "",
+    "spouse": 234,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "26 December 1935",
     "outlier": "Yes",
     "photo": "",
     "slug": "patrick-byrne-30",
@@ -2127,6 +2360,11 @@
         "year": "1928",
         "address": "21 Woodhead Road, Garnkirk",
         "source": "Witness at brother James's marriage"
+      },
+      {
+        "year": "1935",
+        "address": "21 Woodhead Road, Muirhead",
+        "source": "Marriage register"
       }
     ],
     "sources": [
@@ -2137,8 +2375,21 @@
       {
         "label": "Marriage of James Byrne and Mary Cole, 28 Dec 1928, Shettleston district, County of Lanark (NRS statutory register 644/19, entry 2)",
         "url": ""
+      },
+      {
+        "label": "Birth of Patrick Byrne, 11 Mar 1902, Crehelp; Dunlavin district, Baltinglass union, entry 192 (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Marriage of Patrick Byrne and Mary Heron, 26 Dec 1935, St Joseph's Chapel, Cardowan; Cadder (Eastern district), County of Lanark (NRS 626/A2, entry 55) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
       }
-    ]
+    ],
+    "birth_registration": "Dunlavin district, Baltinglass union, 1902, entry 192, registered 2 May 1902 (informant his mother, her mark)",
+    "marriage_place": "St Joseph's Chapel, Cardowan, Lanarkshire (Roman Catholic, after publication)",
+    "marriage_officiant": "Fr John Boyle",
+    "marriage_witnesses": "Bernard McKaveney, 57 Heathfield, Chryston; Margaret Heron, 3 Cessnock Road, Millerston",
+    "marriage_registration": "Cadder (Eastern district), County of Lanark, 1935, entry 55 (NRS 626/A2 55), registered 28 Dec 1935 at Chryston"
   },
   {
     "id": 38,
@@ -2150,13 +2401,13 @@
     "place_of_birth": "Cadder, Lanarkshire, Scotland",
     "baptism": "",
     "living": "Deceased",
-    "date_of_death": "7/9/1897",
+    "date_of_death": "September 1897",
     "place_of_death": "",
-    "cause_of_death": "Diorrhoeia",
+    "cause_of_death": "Diarrhoea",
     "place_of_burial": "St Peter's Dalbeth Cemetery, Glasgow",
     "occupation": "",
     "death_informant": "",
-    "notes": "Grandas big brother, 1 year and 4 months old",
+    "notes": "Grandas big brother. Buried at St Peter's, Dalbeth, on 7 September 1897, aged 1 year 4 months (the earlier 7/9/1897 date on this page was the burial date). The birth date of 14 December 1895 comes from an Ancestry tree; his age at burial points to a birth about May 1896, so it is unconfirmed.",
     "mother": 169,
     "father": 37,
     "spouse": "",
@@ -2164,7 +2415,15 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "william-byrne-38"
+    "slug": "william-byrne-38",
+    "burial_date": "7 September 1897",
+    "burial_plot": "Common ground",
+    "sources": [
+      {
+        "label": "St Peter's Cemetery, Dalbeth, interments in common ground, September 1897 (Scottish Catholic Archives, CSP 1/4 p. 218) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
   },
   {
     "id": 32,
@@ -5123,46 +5382,61 @@
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "23rd November 1933",
-    "place_of_death": "Muirhead, Lanarkshire, Scotland",
-    "cause_of_death": "",
+    "place_of_death": "19 Woodhead Road, Muirhead, Lanarkshire",
+    "cause_of_death": "Acute uraemia, 4 days",
     "place_of_burial": "",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
+    "occupation": "Brick packer (1891); Pipe shop worker (1901)",
+    "death_informant": "Joseph McCusker, brother",
+    "notes": "Single. Died aged 65. Witness at her sister Margaret's marriage to William Byrne in 1893.",
+    "mother": 208,
+    "father": 164,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "annie-mccusker-163"
-  },
-  {
-    "id": 165,
-    "gender": "M",
-    "first_name": "James",
-    "last_name": "McCusker",
-    "married_name": "",
-    "date_of_birth": "About 1828",
-    "place_of_birth": "Ireland",
-    "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
-    "cause_of_death": "",
-    "place_of_burial": "",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
-    "spouse": "",
-    "spouse_2": "One spouse only",
-    "marriage_date": "",
-    "outlier": "Yes",
-    "photo": "",
-    "slug": "james-mccusker-165"
+    "slug": "annie-mccusker-163",
+    "time_of_death": "11:45",
+    "death_registration": "Cadder (Eastern district), County of Lanark, 1933, entry 150 (NRS 626/A2 150), registered 24 Nov 1933 at Chryston",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "4 Store Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Store Row, Cadder",
+        "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Death of Annie McCusker, 23 Nov 1933, Muirhead; Cadder (Eastern district), County of Lanark (NRS 626/A2, entry 150) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Marriage of William Burns (Byrne) and Margaret McCusker, 23 Jun 1893, St Joseph's RC Church, Cardowan; Shettleston district, County of Lanark (NRS statutory register 622/2, entry 34) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
   },
   {
     "id": 166,
@@ -5173,22 +5447,72 @@
     "date_of_birth": "About 1866",
     "place_of_birth": "Cadder, Lanarkshire",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
-    "cause_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "20th November 1933",
+    "place_of_death": "St Joseph's Home, Garngadhill, Glasgow",
+    "cause_of_death": "Bronchitis",
     "place_of_burial": "",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
-    "spouse": "",
+    "occupation": "Brick carrier (1881); Fire clay miner (1891); Coal miner (1901); Contractor's labourer (1906); Colliery labourer (1933)",
+    "death_informant": "Jane McCusker, sister, 21 Woodhead Road, Garnkirk",
+    "notes": "Died aged 68, a widower of Annie Black.",
+    "mother": 208,
+    "father": 164,
+    "spouse": 236,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "24 March 1906",
     "outlier": "Yes",
     "photo": "",
-    "slug": "james-mccusker-166"
+    "slug": "james-mccusker-166",
+    "time_of_death": "07:30",
+    "death_registration": "Garngadhill district, Burgh of Glasgow, 1933, entry 563 (NRS 644/5 563), registered 21 Nov 1933",
+    "marriage_place": "St Joseph's Church, Glasgow (Roman Catholic, after publication)",
+    "marriage_officiant": "Arch. Campbell",
+    "marriage_witnesses": "Francis Finch; Jas McManus",
+    "marriage_registration": "Milton district, Burgh of Glasgow, 1906, entry 68 (NRS 644/8 68), registered 26 Mar 1906",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "4 Store Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Store Row, Cadder",
+        "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder",
+        "source": "1901 census"
+      },
+      {
+        "year": "1906",
+        "address": "546 Dobbies Loan, Glasgow",
+        "source": "Marriage register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Death of James McCusker, 20 Nov 1933, Glasgow; Garngadhill district, Burgh of Glasgow (NRS 644/5, entry 563) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Marriage of James McCusker and Annie Black, 24 Mar 1906, St Joseph's Church, Glasgow; Milton district, Burgh of Glasgow (NRS 644/8, entry 68) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
   },
   {
     "id": 167,
@@ -5204,17 +5528,57 @@
     "place_of_death": "Muirhead, Lanarkshire, Scotland",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Shop assistant (1891); Grocer's shop girl (1901)",
     "death_informant": "",
     "notes": "",
-    "mother": "",
-    "father": "",
+    "mother": 208,
+    "father": 164,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "jane-mccusker-167"
+    "slug": "jane-mccusker-167",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "4 Store Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Store Row, Cadder",
+        "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder",
+        "source": "1901 census"
+      },
+      {
+        "year": "1933",
+        "address": "21 Woodhead Road, Garnkirk",
+        "source": "Informant at brother James's death"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Death of James McCusker, 20 Nov 1933, Glasgow; Garngadhill district, Burgh of Glasgow (NRS 644/5, entry 563) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
   },
   {
     "id": 168,
@@ -5222,25 +5586,72 @@
     "first_name": "Joseph",
     "last_name": "McCusker",
     "married_name": "",
-    "date_of_birth": "About 1875",
-    "place_of_birth": "Cadder, Lanarkshire",
+    "date_of_birth": "11th December 1874",
+    "place_of_birth": "Garnkirk, Cadder, Lanarkshire",
     "baptism": "",
     "living": "Deceased",
-    "date_of_death": "1960",
-    "place_of_death": "",
-    "cause_of_death": "",
+    "date_of_death": "28th August 1960",
+    "place_of_death": "Hartwood, Lanarkshire",
+    "cause_of_death": "Myocardial degeneration; arteriosclerosis",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Brick maker (1891); Bricklayer's labourer (1901); Watchman (retired)",
     "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
+    "notes": "Born at 10:20 am (the day of the month is hard to read; it looks like \"eleventh\"). Single. Died aged 85; usual residence 19 Woodhead Road, Muirhead. Informant at the deaths of his father (1904), brother Patrick (1917), sister Annie (1933) and brother Michael (1941).",
+    "mother": 208,
+    "father": 164,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "joseph-mccusker-168"
+    "slug": "joseph-mccusker-168",
+    "birth_registration": "Cadder (Eastern district), County of Lanark, 1875, entry 3 (NRS 626/A2 3), registered 6 Jan 1875 at Chryston (informant his father)",
+    "time_of_death": "05:05",
+    "death_registration": "Calderhead district, County of Lanark, 1960, entry 132",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "4 Store Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Store Row, Cadder",
+        "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder",
+        "source": "1901 census"
+      },
+      {
+        "year": "1960",
+        "address": "19 Woodhead Road, Muirhead",
+        "source": "Death register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Birth of Joseph McCusker, Dec 1874, Garnkirk; Cadder (Eastern district), 1875 (NRS 626/A2, entry 3) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Death of Joseph McCusker, 28 Aug 1960; Calderhead district, County of Lanark, entry 132 (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
   },
   {
     "id": 170,
@@ -5258,9 +5669,9 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
+    "notes": "Born about 1858 in Ireland, after her parents' marriage at Fintona, Co Tyrone, in October 1857. She is not with the family in the 1881, 1891 or 1901 censuses.",
+    "mother": 208,
+    "father": 164,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
@@ -5278,21 +5689,62 @@
     "place_of_birth": "Cadder, Lanarkshire",
     "baptism": "",
     "living": "Deceased",
-    "date_of_death": "1941",
-    "place_of_death": "",
-    "cause_of_death": "",
+    "date_of_death": "12th April 1941",
+    "place_of_death": "St Joseph's Home, Glasgow",
+    "cause_of_death": "Cerebral haemorrhage",
     "place_of_burial": "",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
+    "occupation": "Brick maker (1891); Brickwork labourer (1901); General labourer (1941)",
+    "death_informant": "Joseph McCusker, brother, 19 Woodhead Road, Garnkirk, Chryston",
+    "notes": "Single. Died aged 70; usual residence 21 Woodhead Road, Garnkirk, Chryston.",
+    "mother": 208,
+    "father": 164,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "michael-mccusker-171"
+    "slug": "michael-mccusker-171",
+    "death_registration": "Provan district, Burgh of Glasgow, 1941, entry 558 (NRS 644/4 558), registered 15 Apr 1941",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "4 Store Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1891",
+        "address": "Store Row, Cadder",
+        "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder",
+        "source": "1901 census"
+      },
+      {
+        "year": "1941",
+        "address": "21 Woodhead Road, Garnkirk",
+        "source": "Death register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Death of Michael McCusker, 12 Apr 1941, Glasgow; Provan district, Burgh of Glasgow (NRS 644/4, entry 558) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
   },
   {
     "id": 172,
@@ -5303,22 +5755,55 @@
     "date_of_birth": "About 1862",
     "place_of_birth": "Ireland",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
-    "cause_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "29th June 1917",
+    "place_of_death": "Low Row, Garnkirk, Lanarkshire",
+    "cause_of_death": "Locomotor ataxia (certified by A. Maclure)",
     "place_of_burial": "",
-    "occupation": "",
-    "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
+    "occupation": "Fire clay block maker (1881); Brickwork labourer (1901); Brick moulder (retired, 1917)",
+    "death_informant": "Joseph McCusker, brother (present)",
+    "notes": "Single. Died aged 56.",
+    "mother": 208,
+    "father": 164,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "patrick-mccusker-172"
+    "slug": "patrick-mccusker-172",
+    "time_of_death": "10:30",
+    "death_registration": "Cadder (Eastern district), County of Lanark, 1917, entry 105 (NRS 626/A2 105), registered 29 Jun 1917 at Chryston",
+    "residences": [
+      {
+        "year": "1881",
+        "address": "4 Store Row, Cadder",
+        "source": "1881 census"
+      },
+      {
+        "year": "1901",
+        "address": "Double Row, Cadder",
+        "source": "1901 census"
+      },
+      {
+        "year": "1917",
+        "address": "Low Row, Garnkirk",
+        "source": "Death register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Death of Patrick McCusker, 29 Jun 1917, Garnkirk; Cadder (Eastern district), County of Lanark (NRS 626/A2, entry 105) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
   },
   {
     "id": 175,
@@ -6612,6 +7097,118 @@
       {
         "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ]
+  },
+  {
+    "id": 234,
+    "gender": "F",
+    "first_name": "Mary",
+    "last_name": "Heron",
+    "married_name": "Byrne",
+    "date_of_birth": "About 1907",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Domestic servant (1935)",
+    "death_informant": "",
+    "notes": "Aged 28 at her marriage, living at 3 Cessnock Road, Millerston. Her parents were Edward Heron, iron tube worker (deceased), and Catherine Heron, maiden surname Ure.",
+    "mother": "",
+    "father": "",
+    "spouse": 30,
+    "spouse_2": "One spouse only",
+    "marriage_date": "26 December 1935",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "mary-heron-234",
+    "marriage_place": "St Joseph's Chapel, Cardowan, Lanarkshire (Roman Catholic, after publication)",
+    "marriage_officiant": "Fr John Boyle",
+    "marriage_witnesses": "Bernard McKaveney, 57 Heathfield, Chryston; Margaret Heron, 3 Cessnock Road, Millerston",
+    "marriage_registration": "Cadder (Eastern district), County of Lanark, 1935, entry 55 (NRS 626/A2 55), registered 28 Dec 1935 at Chryston",
+    "residences": [
+      {
+        "year": "1935",
+        "address": "3 Cessnock Road, Millerston",
+        "source": "Marriage register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Marriage of Patrick Byrne and Mary Heron, 26 Dec 1935, St Joseph's Chapel, Cardowan; Cadder (Eastern district), County of Lanark (NRS 626/A2, entry 55) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
+  },
+  {
+    "id": 235,
+    "gender": "M",
+    "first_name": "William",
+    "last_name": "Mahony",
+    "married_name": "",
+    "date_of_birth": "1879",
+    "place_of_birth": "",
+    "baptism": "1 April 1879",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Baptised 1 April 1879, son of Andrew Mahony and Charlotte Prendergast(?); sponsors John Cleary and Mary O'Brien. A note in the margin of his baptism entry says he married Mary Byrne in Kilmoyler(?) Church on 11 November 1925.",
+    "mother": "",
+    "father": "",
+    "spouse": 28,
+    "spouse_2": "One spouse only",
+    "marriage_date": "11 November 1925",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "william-mahony-235",
+    "marriage_place": "Kilmoyler Church (reading uncertain)",
+    "sources": [
+      {
+        "label": "Baptism of William Mahony, 1 Apr 1879, RC parish register, with margin note of his marriage to Mary Byrne, 11 Nov 1925 (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
+  },
+  {
+    "id": 236,
+    "gender": "F",
+    "first_name": "Annie",
+    "last_name": "Black",
+    "married_name": "McCusker",
+    "date_of_birth": "About 1877",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Wool mill worker (1906)",
+    "death_informant": "",
+    "notes": "Living at 546 Dobbies Loan, Glasgow, when she married James McCusker in 1906. Her parents were John Black, bricklayer's labourer, and Mary Black, maiden surname Palmer (deceased). She died before 1933.",
+    "mother": "",
+    "father": "",
+    "spouse": 166,
+    "spouse_2": "One spouse only",
+    "marriage_date": "24 March 1906",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "annie-black-236",
+    "marriage_place": "St Joseph's Church, Glasgow (Roman Catholic, after publication)",
+    "marriage_officiant": "Arch. Campbell",
+    "marriage_witnesses": "Francis Finch; Jas McManus",
+    "marriage_registration": "Milton district, Burgh of Glasgow, 1906, entry 68 (NRS 644/8 68), registered 26 Mar 1906",
+    "sources": [
+      {
+        "label": "Marriage of James McCusker and Annie Black, 24 Mar 1906, St Joseph's Church, Glasgow; Milton district, Burgh of Glasgow (NRS 644/8, entry 68) (William Byrne and Margaret McCusker folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
       }
     ]
   }
