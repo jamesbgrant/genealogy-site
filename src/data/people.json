@@ -1286,17 +1286,17 @@
     "first_name": "Ellen",
     "last_name": "Macourt",
     "married_name": "Malone",
-    "date_of_birth": "",
+    "date_of_birth": "About 1795",
     "place_of_birth": "",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
-    "place_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "18th April 1870",
+    "place_of_death": "Lurgan, Co Armagh, Ireland",
     "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Death is a probable match from the GRONI index only (Ellen Malone, died 18 Apr 1870, Lurgan, aged 75); her husband Thomas was a widower by 1874. The full certificate would confirm it.",
     "mother": "",
     "father": "",
     "spouse": 132,
@@ -1304,7 +1304,19 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "ellen-macourt-151"
+    "slug": "ellen-macourt-151",
+    "death_registration": "Lurgan, 1870, reg. D/1870/172/1021/6/409 (GRONI)",
+    "also_known_as": "Ellen Malone; Ellen MacCourt",
+    "sources": [
+      {
+        "label": "Death of Ellen Malone, 18 Apr 1870, Lurgan, aged 75 (GRONI index D/1870/172/1021/6/409; probable match) (Malone folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTcJUAAAAAAdsUTqJlxUAlrnD8i8bB3SY?e=cebyv9"
+      },
+      {
+        "label": "Baptism of Ellen Malone, 28 Jul 1836, Shankill RC parish, Lurgan (NLI microfilm 05498/01, p. 52; Findmypast transcription) (Malone folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTcJUAAAAAAdsUTqJlxUAlrnD8i8bB3SY?e=cebyv9"
+      }
+    ]
   },
   {
     "id": 131,
@@ -1313,7 +1325,7 @@
     "last_name": "Malone",
     "married_name": "Kinney",
     "date_of_birth": "",
-    "place_of_birth": "Lurgan, Ireland",
+    "place_of_birth": "Lurgan, Co Armagh, Ireland",
     "baptism": "28th July 1836",
     "living": "Deceased",
     "date_of_death": "2nd April 1909",
@@ -1322,7 +1334,7 @@
     "place_of_burial": "St Peter's, Dalbeth Cemetery (common ground)",
     "occupation": "Housekeeper; window washer (1885)",
     "death_informant": "",
-    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk.",
+    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk. Baptism sponsor: Ellen McVeigh.",
     "mother": 151,
     "father": 132,
     "spouse": 118,
@@ -1366,8 +1378,13 @@
       {
         "label": "Cadder poor relief records, 1885-1909 (family research, Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Baptism of Ellen Malone, 28 Jul 1836, Shankill RC parish, Lurgan (NLI microfilm 05498/01, p. 52; Findmypast transcription) (Malone folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTcJUAAAAAAdsUTqJlxUAlrnD8i8bB3SY?e=cebyv9"
       }
-    ]
+    ],
+    "baptism_place": "Shankill RC parish, Lurgan, Co Armagh"
   },
   {
     "id": 132,
@@ -1375,17 +1392,17 @@
     "first_name": "Thomas",
     "last_name": "Malone",
     "married_name": "",
-    "date_of_birth": 1804,
+    "date_of_birth": "About 1804",
     "place_of_birth": "",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "14th October 1874",
-    "place_of_death": "Lurgan, Ireland",
+    "place_of_death": "Lurgan, Co Armagh, Ireland",
     "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Widowed at his death, aged 70.",
     "mother": "",
     "father": "",
     "spouse": 151,
@@ -1393,7 +1410,18 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "thomas-malone-132"
+    "slug": "thomas-malone-132",
+    "death_registration": "Lurgan (Lurgan No 1 sub-district), 1874, reg. D/1874/172/1021/10/172 (GRONI)",
+    "sources": [
+      {
+        "label": "Death of Thomas Malone, 14 Oct 1874, Lurgan (GRONI D/1874/172/1021/10/172) (Malone folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTcJUAAAAAAdsUTqJlxUAlrnD8i8bB3SY?e=cebyv9"
+      },
+      {
+        "label": "Baptism of Ellen Malone, 28 Jul 1836, Shankill RC parish, Lurgan (NLI microfilm 05498/01, p. 52; Findmypast transcription) (Malone folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTcJUAAAAAAdsUTqJlxUAlrnD8i8bB3SY?e=cebyv9"
+      }
+    ]
   },
   {
     "id": 133,
