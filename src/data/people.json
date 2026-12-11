@@ -249,7 +249,14 @@
     "marriage_place": "St Barbara's RC Church, Chryston (Muirhead), Lanarkshire (after publication)",
     "marriage_officiant": "Parish priest of St Barbara's, Chryston (surname read as O'Connor; first name uncertain, perhaps Michael)",
     "marriage_witnesses": "Phil Reilly, 62 The Oval, Glenboig (the groom's full cousin, son of Mary McCairney); Margaret Byrne, 7 Queensbank Avenue, Mount Ellen (the bride's sister)",
-    "marriage_registration": "Eastern District of Cadder, Lanark, 1953, entry 39, registered at Chryston 14 Jul 1953"
+    "marriage_registration": "Eastern District of Cadder, Lanark, 1953, entry 39, registered at Chryston 14 Jul 1953",
+    "residences": [
+      {
+        "year": "2005",
+        "address": "8 Castle Gardens, Moodiesburn",
+        "source": "Husband's death register (James Grant, son)"
+      }
+    ]
   },
   {
     "id": 23,
@@ -1416,7 +1423,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Lived at Letalian townland, Kilcoo parish, Co Down, where his sons Laurence (1835), Edward (1836) and James (1837) were baptised. Griffith's Valuation (Kilcoo parish, c.1863) lists Felix Grant at Letalian lot 3: house, office and land, about 5½ acres, leased from Catherine O'Connor. Probably the same man (James thinks it a good bet, not proven): Griffith's also lists a Felix Grant in Fofannyreagh, the next townland in Kilcoo parish, at lots 2A-2B (house and land, about 8¼ acres, leased from the Earl of Roden), with a Mary Grant holding the adjoining lot 2C (house and land, under an acre). It could still be a relative or a different Felix. Possible deaths (civil index only, no certificates seen): Kilkeel district 1867, aged 86 (vol. 1 p. 483); Newry district 1870, aged 75 (vol. 6 p. 593); Newry district 1875, aged 65 (vol. 1 p. 798). Letalian was in Kilkeel district. Possibly the Felix Grant of Edenmore who took the Catholic qualification oath at Rathfriland sessions in 1796, or that man's son; not proven. He is not the Felix Grant, a bachelor, who married Mary (or Margaret) Grant at Newry RC parish on 7 May 1852: by then this Felix had been having children with Mary Rush since 1834.",
+    "notes": "Lived at Letalian townland, Kilcoo parish, Co Down, where his sons Laurence (1835), Edward (1836) and James (1837) were baptised. Griffith's Valuation (Kilcoo parish, c.1863) lists Felix Grant at Letalian lot 3: house, office and land, about 5½ acres, leased from Catherine O'Connor. Probably the same man (James thinks it a good bet, not proven): Griffith's also lists a Felix Grant in Fofannyreagh, the next townland in Kilcoo parish, at lots 2A-2B (house and land, about 8¼ acres, leased from the Earl of Roden), with a Mary Grant holding the adjoining lot 2C (house and land, under an acre). It could still be a relative or a different Felix. Possible deaths (civil index only, no certificates seen): Kilkeel district 1867, aged 86 (vol. 1 p. 483); Newry district 1870, aged 75 (vol. 6 p. 593); Newry district 1875, aged 65 (vol. 1 p. 798). Letalian was in Kilkeel district. Possibly the Felix Grant of Edenmore who took the Catholic qualification oath at Rathfriland sessions in 1796, or that man's son; not proven. He is not the Felix Grant, a bachelor, who married Mary (or Margaret) Grant at Newry RC parish on 7 May 1852: by then this Felix had been having children with Mary Rush since 1834. The 1852 Newry marriage (7 May 1852, Newry RC, civil and church records): Felix Grant, bachelor, father's surname Grant, witness Hugh Grant; bride Mary Grant (Margaret in the Findmypast index), spinster, father's surname Grant, witness Ellen Collins. This couple may be relatives of Felix #75 (both from Newry, Co Down), but the link is not proven.",
     "mother": "",
     "father": "",
     "spouse": 202,
@@ -1457,6 +1464,10 @@
       {
         "label": "Griffith's Valuation, Kilcoo parish, Fofannyreagh lots 2A-2B (Felix Grant) and 2C (Mary Grant), 1863 (probable) (Griffiths folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTX5UAAAAAAU_FAJBVhX4ygVeNM6Eyf8Y?e=M75m0C"
+      },
+      {
+        "label": "1852 Newry marriage, Felix Grant and Mary Grant: Ulster Historical Foundation (ancestryireland.com) church and civil transcripts; Findmypast Ireland RC Parish Marriages (gives the bride as Margaret) (sent by James, 11 Dec 2026; not #75, possible relatives)",
+        "url": ""
       }
     ]
   },
@@ -4103,7 +4114,7 @@
     "place_of_burial": "",
     "occupation": "Coal miner: drawer (1921), hewer (1933)",
     "death_informant": "",
-    "notes": "Birth and death dates from Elisabeth Willcox's Ancestry tree (death certificate not seen); aged 22 years 6 months in the 1921 census. Married (1) Theresa McGhee on 15 Jul 1927 at St Joseph's Chapel, Cardowan; he was a coal miner of 48 Annathill Terrace. Sailed alone from Greenock on the Andania on 16 Mar 1929, arriving at Halifax, Nova Scotia, on 24 Mar 1929, bound for Hamilton, Ontario (contact his brother-in-law Alex McGhee); Tess and their daughter Jane followed. Tess died in Hamilton on 15 Feb 1931. Felix came back to Scotland about 1932, and Jane was raised by the McGhees in Hamilton. Married (2) Margaret O'Shea (formerly Cannavan) on 1 Dec 1933 at St Joseph's Church, Glenboig; he was a widower and coal miner (hewer) of 48 Annathill; witness his brother Lawrence. Informant at his father's death in 1952, of 95 The Oval, Marnock, Glenboig. Last known address 42 The Oval, Glenboig (1959).",
+    "notes": "Birth and death dates from Elisabeth Willcox's Ancestry tree (death certificate not seen); aged 22 years 6 months in the 1921 census. Married (1) Theresa McGhee on 15 Jul 1927 at St Joseph's Chapel, Cardowan; he was a coal miner of 48 Annathill Terrace. Sailed alone from Greenock on the Andania on 16 Mar 1929, arriving at Halifax, Nova Scotia, on 24 Mar 1929, bound for Hamilton, Ontario (contact his brother-in-law Alex McGhee); Tess and their daughter Jane followed. Tess died in Hamilton on 15 Feb 1931. Felix came back to Scotland about 1932, and Jane was raised by the McGhees in Hamilton. Married (2) Margaret O'Shea (formerly Cannavan) on 1 Dec 1933 at St Joseph's Church, Glenboig; he was a widower and coal miner (hewer) of 48 Annathill; witness his brother Lawrence. Informant at his father's death in 1952, of 95 The Oval, Marnock, Glenboig. Last known address 42 The Oval, Glenboig (1959). At his first marriage he was 24, a bachelor; his parents are given as James Grant, coal miner, and Jane Grant, maiden surname Boyle (his mother Mary Jane is called Jane here).",
     "mother": 99,
     "father": 76,
     "spouse": 262,
@@ -4154,8 +4165,16 @@
       {
         "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "NRS marriage register image, Felix Grant and Theresa McGhee, Shettleston 1927 (644/19 110), via Ancestry (screenshot sent by James, 11 Dec 2026)",
+        "url": ""
       }
-    ]
+    ],
+    "marriage_place": "St Joseph's Chapel, Cardowan, Lanarkshire (Roman Catholic, after publication)",
+    "marriage_officiant": "Patrick J. Diamond, Catholic clergyman, St Joseph's, Cardowan",
+    "marriage_witnesses": "Robert Leggie, 35 Annathill, Glenboig; Henrietta Theresa McGhee, 64 Bridgend, Chryston",
+    "marriage_registration": "Shettleston, Lanark, 1927, entry 110 (NRS 644/19 110), registered at Glasgow 19 Jul 1927"
   },
   {
     "id": 86,
@@ -9161,9 +9180,17 @@
       {
         "label": "Grave marker, Teresa McGee 1903-1931 (photo) (James Grant and Mary Jane Boyle folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "NRS marriage register image, Felix Grant and Theresa McGhee, Shettleston 1927 (644/19 110), via Ancestry (screenshot sent by James, 11 Dec 2026)",
+        "url": ""
       }
     ],
-    "slug": "theresa-mcghee-262"
+    "slug": "theresa-mcghee-262",
+    "marriage_place": "St Joseph's Chapel, Cardowan, Lanarkshire (Roman Catholic, after publication)",
+    "marriage_officiant": "Patrick J. Diamond, Catholic clergyman, St Joseph's, Cardowan",
+    "marriage_witnesses": "Robert Leggie, 35 Annathill, Glenboig; Henrietta Theresa McGhee, 64 Bridgend, Chryston",
+    "marriage_registration": "Shettleston, Lanark, 1927, entry 110 (NRS 644/19 110), registered at Glasgow 19 Jul 1927"
   },
   {
     "id": 263,

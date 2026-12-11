@@ -8,3 +8,4 @@ Reviewed the "James Grant Helen Byrne" OneDrive folder (41 files) and applied Ja
 - From the 1953 wedding photo list: Elizabeth Cole #43 = Mrs Robertson; Helen Cole #44 = Ellen, Mrs McGinty; Catherine McCairney #135 in Jedburgh 1953; Mary McCairney #141 mother of Terry and Phil Reilly.
 - Not added: the 1874 Newry James Grant (son of Bernard; not #76), photos, financial/insurance details from Jimmy's letter.
 - Follow-ups: St Barbara's priest's first name; why the Newry 1874 birth was saved; photo identifications.
+- Added afterwards from files James sent: #72/#262 1927 marriage officiant, witnesses and registration (mother written "Jane Grant m.s. Boyle"); #75 note on the 1852 Newry Felix Grant / Mary (Margaret) Grant marriage as possible relatives (witnesses Hugh Grant, Ellen Collins); #17 residence 8 Castle Gardens (same as her husband's, per James). Follow-up: Helen's pre-wedding address.
