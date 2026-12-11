@@ -7153,7 +7153,7 @@
     "id": 225,
     "gender": "F",
     "first_name": "Rose",
-    "last_name": "Reilly",
+    "last_name": "Unknown",
     "married_name": "Byrne",
     "date_of_birth": "",
     "place_of_birth": "",
@@ -7165,7 +7165,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Wife of Patrick Byrne and mother of Thomas (bapt. 1780), Maria (bapt. 1784/85) and Christopher (bapt. 1787) in the Ballymore Eustace baptism register. Her maiden name Reilly is not yet confirmed.",
+    "notes": "Wife of Patrick Byrne and mother of Thomas (bapt. 15 April 1780, at Ballintubber), Maria (bapt. 1784/85) and Christopher (bapt. 1787) in the Ballymore Eustace baptism register, which names her only as Rose Byrne. Her maiden name is not known. She was earlier recorded here as Rose Reilly, but that name probably came from Thomas's godmother, Rose Reilly (or Kelly), on the 1780 entry.",
     "mother": "",
     "father": "",
     "spouse": "",
@@ -7173,7 +7173,13 @@
     "marriage_date": "",
     "outlier": "",
     "photo": "",
-    "slug": "rose-reilly-225"
+    "slug": "rose-byrne-225",
+    "sources": [
+      {
+        "label": "Baptism of Thomas, son of Patt and Rose Byrne, 15 April 1780, Ballymore Eustace register, NLI 06481/04 p. 12",
+        "url": "https://registers.nli.ie/pages/vtls000633341_012"
+      }
+    ]
   },
   {
     "id": 226,
@@ -7183,7 +7189,7 @@
     "married_name": "",
     "date_of_birth": 1780,
     "place_of_birth": "Ballintubber, Co Wicklow, Ireland",
-    "baptism": "April to May 1780, Ballymore Eustace",
+    "baptism": "15 April 1780, Ballymore Eustace",
     "living": "Unknown",
     "date_of_death": "",
     "place_of_death": "",
@@ -7191,7 +7197,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Son of Patrick and Rose (Reilly?) Byrne of Ballintubber, baptised in the Roman Catholic parish of Ballymore Eustace. Possibly the same man as Thomas Byrne, farmer, father of Patrick (b. 1823), who married at Ballymore Eustace in 1864; not yet proven. The possible 1866 death of Thomas #34 gives an age of 74 (born about 1792), which does not fit a 1780 baptism; the link remains unproven.",
+    "notes": "Son of Patrick (Patt) and Rose Byrne of Ballintubber; baptised 15 April 1780, godparents James Brady and Rose Reilly (or Kelly), in the Roman Catholic parish of Ballymore Eustace. Possibly the same man as Thomas Byrne, farmer, father of Patrick (b. 1823), who married at Ballymore Eustace in 1864; not yet proven. The possible 1866 death of Thomas #34 gives an age of 74 (born about 1792), which does not fit a 1780 baptism; the link remains unproven.",
     "mother": 225,
     "father": "",
     "spouse": "",
