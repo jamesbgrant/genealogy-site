@@ -46,10 +46,16 @@
     "father": 3,
     "spouse": 76,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "6th November 1897 (St Peter's RC, Belfast)",
     "outlier": "No",
     "photo": "",
-    "slug": "mary-jane-boyle-99"
+    "slug": "mary-jane-boyle-99",
+    "sources": [
+      {
+        "label": "Marriage of James Grant and Mary Jane Boyle, 6 Nov 1897, St Peter's RC, Belfast (Ulster Historical Foundation transcript) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      }
+    ]
   },
   {
     "id": 31,
@@ -1027,8 +1033,8 @@
     "last_name": "Grant",
     "married_name": "",
     "date_of_birth": "21st May 1875",
-    "place_of_birth": "Newry and Mourne District, Northern Ireland, United Kingdom",
-    "baptism": "",
+    "place_of_birth": "Ballykeel, Rathfriland registration district, Co Down, Ireland",
+    "baptism": "21/05/1875, Drumgath RC parish, Francis McComish, Ellen Lennon",
     "living": "Deceased",
     "date_of_death": "17th November 1952",
     "place_of_death": "",
@@ -1036,15 +1042,29 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Father James Grant, labourer, of Ballykeel; his mother registered the birth on 9 June 1875. Married Mary Jane Boyle on 6 Nov 1897 at St Peter's RC church, Belfast: he lived at 64 Moira Street, she at 7 Bread Street; his parents are given as James Grant and Margaret Lennon, hers as John and Catherine Boyle; witnesses Michael James Stephenson and Elizabeth Mallon.",
     "mother": 130,
     "father": 77,
     "spouse": 99,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "6th November 1897 (St Peter's RC, Belfast)",
     "outlier": "No",
     "photo": "",
-    "slug": "james-grant-76"
+    "slug": "james-grant-76",
+    "sources": [
+      {
+        "label": "Birth of James Grant, 21 May 1875, Ballykeel, Rathfriland district, Newry 1875 vol. 6 p. 884 no. 47 (GRONI U/1875/227/1023/7/47; civil register copy) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      },
+      {
+        "label": "Baptism of James Grant, 21 May 1875, Drumgath RC parish, sponsors Francis McComish and Ellen Lennon (NLI register; Findmypast transcript) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      },
+      {
+        "label": "Marriage of James Grant and Mary Jane Boyle, 6 Nov 1897, St Peter's RC, Belfast (Ulster Historical Foundation transcript) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      }
+    ]
   },
   {
     "id": 78,
@@ -1093,14 +1113,14 @@
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Labourer (1870-1880); kiln-man (Ballynahinch, 1883)",
     "death_informant": "",
-    "notes": "Possibly the James Grant, born 1837 in Down, in the UK Merchant Navy seamen's records for 1853-1857 (BT 112-116; FamilySearch index). Not confirmed. Possibly in Griffith's Valuation (Co Down, 1863): a James Grant held land at Tullyree, Kilcoo parish (lessor Earl Annesley), and another at Ballymaglave North, Magheradrool parish (lessor John McKey). Either could be him or a relative; not proven.",
+    "notes": "Possibly the James Grant, born 1837 in Down, in the UK Merchant Navy seamen's records for 1853-1857 (BT 112-116; FamilySearch index). Not confirmed. Possibly in Griffith's Valuation (Co Down, 1863): a James Grant held land at Tullyree, Kilcoo parish (lessor Earl Annesley), and another at Ballymaglave North, Magheradrool parish (lessor John McKey). Either could be him or a relative; not proven. Probably the James Grant, son of Felix Grant, labourer, who married Margaret Branegan (née Lennon), a widow, on 7 Jan 1870 at Magherally RC chapel, Co Down (by licence, Rev. Matthew Linch C.C.; witnesses Arthur Byrne and Ellen Cassidy; both signed with their mark). The marriage gives his age as 25 (born about 1844-45), not 32 as his 1837 baptism would make him, so the link is probable, not proven. Supporting it: his sons were named Felix, Laurence and Edward, the names of his father and brothers, and the family lived near Kilcoo. Homes: Ballynany (1870), Ballykeel (1875, 1877), Edenordinary, Dromore (1880) and Ballynahinch (1883). Ballynahinch is in Magheradrool parish, the same parish as the 1863 Ballymaglave North holding above, which makes that one a little more likely to be his family's.",
     "mother": 202,
     "father": 75,
     "spouse": 130,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "7th January 1870 (Magherally RC chapel, Co Down)",
     "outlier": "No",
     "photo": "",
     "slug": "james-grant-77",
@@ -1116,6 +1136,14 @@
       {
         "label": "Griffith's Valuation 1863 (possible): James Grant at Tullyree, Kilcoo (Findmypast transcription) and Ballymaglave North, Magheradrool (Griffiths folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTX5UAAAAAAU_FAJBVhX4ygVeNM6Eyf8Y?e=M75m0C"
+      },
+      {
+        "label": "Marriage of James Grant and Margaret Branegan (Lennon), 7 Jan 1870, Magheral (Magherally) RC chapel, Loughbrickland district, Banbridge 1870 vol. 1 p. 293 no. 40 (civil register copy; UHF and FamilySearch transcripts) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      },
+      {
+        "label": "Local Ballynahinch index: James Grant of Ballynahinch, husband of Margaret Lennon, father of Laurence (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
       }
     ]
   },
@@ -1426,7 +1454,7 @@
     "first_name": "Margaret",
     "last_name": "Lennon",
     "married_name": "Grant",
-    "date_of_birth": "",
+    "date_of_birth": "About 1849-50",
     "place_of_birth": "",
     "baptism": "",
     "living": "Unknown",
@@ -1435,16 +1463,26 @@
     "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "",
-    "death_informant": "First married name - Brannigan",
-    "notes": "",
+    "death_informant": "",
+    "notes": "A widow when she married James Grant on 7 Jan 1870 at Magherally RC chapel, Co Down; her first married name was Branegan/Brannigan (first husband's name not known). Aged 20 on the register (one transcript reads 25). Signed with her mark. Her father Bernard Lennon was a labourer. Possible relatives: Ellen Lennon, sponsor at her son James's baptism in 1875, and a Margaret Lennon who held land in Magheradrool parish in Griffith's Valuation (1863); neither is proven.",
     "mother": "",
     "father": 129,
     "spouse": 77,
     "spouse_2": "Branegan",
-    "marriage_date": "",
+    "marriage_date": "7th January 1870 (Magherally RC chapel, Co Down)",
     "outlier": "No",
     "photo": "",
-    "slug": "margaret-lennon-130"
+    "slug": "margaret-lennon-130",
+    "sources": [
+      {
+        "label": "Marriage of James Grant and Margaret Branegan (Lennon), 7 Jan 1870, Magheral (Magherally) RC chapel, Loughbrickland district, Banbridge 1870 vol. 1 p. 293 no. 40 (civil register copy; UHF and FamilySearch transcripts) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      },
+      {
+        "label": "Griffith's Valuation 1863, Margaret Lennon, Magheradrool (possible relative; Findmypast search results) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      }
+    ]
   },
   {
     "id": 129,
@@ -1460,7 +1498,7 @@
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Labourer (1870)",
     "death_informant": "",
     "notes": "",
     "mother": "",
@@ -1470,7 +1508,13 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "bernard-lennon-129"
+    "slug": "bernard-lennon-129",
+    "sources": [
+      {
+        "label": "Marriage of James Grant and Margaret Branegan (Lennon), 7 Jan 1870, Magheral (Magherally) RC chapel, Loughbrickland district, Banbridge 1870 vol. 1 p. 293 no. 40 (civil register copy; UHF and FamilySearch transcripts) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      }
+    ]
   },
   {
     "id": 151,
@@ -2081,7 +2125,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Mother of Laurence (1835), Edward (1836) and James (1837), all baptised at Kilcoo. No baptism or death found yet; the Mary Rush records checked so far (Dublin 1803, Moate 1868, Omagh 1874, Belfast 1890) don't fit. Rose Rush and Ellen Rush were baptism sponsors at Kilcoo in 1834-35. Griffith's Valuation (Kilcoo parish, 1863) lists these Rush holders, all possible kin, none proven: in Letalian, where the Grants lived, Daniel Rush (lot 18, house, office and land, about 11¾ acres) and Patrick Rush (lots 47Bc and 48A-B, house and land, about 3½ acres), both leased from Catherine O'Connor; in Fofannyreagh, Owen Rush (lots 49A-B and 61A-B) and Anne Rush (lots 50A-B, about 3¾ acres), leased from the Earl of Roden; and in Moyad, Andrew Rush (lots 10A-B, 85A-B and a house on 8Cb) and Edward Rush (lots 9a and 87A-B), leased from Earl Annesley. Full table in docs/research/griffiths-grant-rush.md in the site repository.",
+    "notes": "Mother of Laurence (1835), Edward (1836) and James (1837), all baptised at Kilcoo. No baptism or death found yet; the Mary Rush records checked so far (Dublin 1803, Moate 1868, Omagh 1874, Belfast 1890) don't fit. Rose Rush and Ellen Rush were baptism sponsors at Kilcoo in 1834-35. Griffith's Valuation (Kilcoo parish, 1863) lists these Rush holders, all possible kin, none proven: in Letalian, where the Grants lived, Daniel Rush (lot 18, house, office and land, about 11¾ acres) and Patrick Rush (lots 47Bc and 48A-B, house and land, about 3½ acres), both leased from Catherine O'Connor; in Fofannyreagh, Owen Rush (lots 49A-B and 61A-B) and Anne Rush (lots 50A-B, about 3¾ acres), leased from the Earl of Roden; and in Moyad, Andrew Rush (lots 10A-B, 85A-B and a house on 8Cb) and Edward Rush (lots 9a and 87A-B), leased from Earl Annesley. Full table in docs/research/griffiths-grant-rush.md in the site repository. Probably the Mary Grant who registered the birth of her grandson Felix Grant (son of James and Margaret) at Edenordinary, Dromore, on 28 Apr 1880, having been present at the birth; not proven.",
     "mother": "",
     "father": "",
     "spouse": 75,
@@ -2094,6 +2138,10 @@
       {
         "label": "Griffith's Valuation, Kilcoo parish, 1863: Rush holdings in Letalian, Fofannyreagh and Moyad (possible kin) (Griffiths folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTX5UAAAAAAU_FAJBVhX4ygVeNM6Eyf8Y?e=M75m0C"
+      },
+      {
+        "label": "Birth of Felix Grant, 5 Apr 1880, Edenordinary, Dromore, informant Mary Grant (probable) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
       }
     ]
   },
@@ -3926,8 +3974,8 @@
     "last_name": "Grant",
     "married_name": "",
     "date_of_birth": "Apr. 5 1880",
-    "place_of_birth": "",
-    "baptism": "",
+    "place_of_birth": "Edenordinary, Dromore, Co Down, Ireland",
+    "baptism": "09/04/1880, Dromore RC parish, Hugh McMahon, Mary Brannigan",
     "living": "Unknown",
     "date_of_death": "",
     "place_of_death": "",
@@ -3935,7 +3983,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Father James Grant, labourer, of Edenordinary. The birth was registered by Mary Grant, present at the birth (her mark), probably his grandmother Mary Rush, James's mother.",
     "mother": 130,
     "father": 77,
     "spouse": "",
@@ -3943,16 +3991,26 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "felix-grant-73"
+    "slug": "felix-grant-73",
+    "sources": [
+      {
+        "label": "Birth of Felix Grant, 5 Apr 1880, Edenordinary, Dromore, Banbridge 1880 vol. 1 p. 199 no. 233 (GRONI U/1880/36/1006/11/233; civil register copy) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      },
+      {
+        "label": "Baptism of Felix Grant, 9 Apr 1880, Dromore RC parish, sponsors Hugh McMahon and Mary Brannigan (NLI register; Findmypast transcript) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      }
+    ]
   },
   {
     "id": 94,
     "gender": "M",
-    "first_name": "Lawrence",
+    "first_name": "Laurence",
     "last_name": "Grant",
     "married_name": "",
     "date_of_birth": "Jul. 21 1883",
-    "place_of_birth": "",
+    "place_of_birth": "Ballynahinch, Co Down, Ireland",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -3961,7 +4019,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Spelled Laurence on his birth certificate. Father James Grant, kiln-man, of Ballynahinch; his mother registered the birth on 9 Aug 1883 (her mark). A local index gives his baptism at Ballynahinch Catholic church as 22 Jan 1883, which can't be right as it is before his birth.",
     "mother": 130,
     "father": 77,
     "spouse": "",
@@ -3969,7 +4027,77 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "lawrence-grant-94"
+    "slug": "lawrence-grant-94",
+    "sources": [
+      {
+        "label": "Birth of Laurence Grant, 21 Jul 1883, Ballynahinch, Downpatrick 1883 vol. 1 p. 447 no. 155 (GRONI U/1883/216/1011/11/155; civil register copy) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      }
+    ]
+  },
+  {
+    "id": 260,
+    "gender": "M",
+    "first_name": "Bernard",
+    "last_name": "Grant",
+    "married_name": "",
+    "date_of_birth": "22nd January 1871",
+    "place_of_birth": "Ballyward, Co Down, Ireland",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Son of James Grant and Margaret Brannigan (Lennon), christened at Ballyward. Known only from the FamilySearch index so far; probably named after his grandfather Bernard Lennon.",
+    "mother": 130,
+    "father": 77,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "No",
+    "photo": "",
+    "slug": "bernard-grant-260",
+    "sources": [
+      {
+        "label": "Christening of Bernard Grant, born 22 Jan 1871, Ballyward, Co Down, parents James Grant and Margaret Brannigan (FamilySearch, Ireland Births and Baptisms index) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      }
+    ]
+  },
+  {
+    "id": 261,
+    "gender": "M",
+    "first_name": "Edward",
+    "last_name": "Grant",
+    "married_name": "",
+    "date_of_birth": "1st July 1877",
+    "place_of_birth": "Ballykeel, Co Down, Ireland",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Son of James Grant and Margaret Grant (née Lenon). Known only from the FamilySearch birth index so far.",
+    "mother": 130,
+    "father": 77,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "No",
+    "photo": "",
+    "slug": "edward-grant-261",
+    "sources": [
+      {
+        "label": "Birth of Edward Grant, 1 Jul 1877, Ballykeel, Co Down, parents James Grant and Margaret Grant Lenon (FamilySearch, Ireland Births and Baptisms index, ref. v 11-1 p 817) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      }
+    ]
   },
   {
     "id": 60,
@@ -4387,7 +4515,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Possibly the Laurence Grant whose death was registered in Downpatrick district in January to March 1909, aged 74 (civil index only, vol. 1 p. 419).",
+    "notes": "Possibly the Laurence Grant whose death was registered in Downpatrick district in January to March 1909, aged 74 (civil index only, vol. 1 p. 419). His brother James's family was living at Ballynahinch, in the same registration district, in 1883.",
     "mother": 202,
     "father": 75,
     "spouse": "",
