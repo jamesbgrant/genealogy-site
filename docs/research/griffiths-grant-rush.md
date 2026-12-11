@@ -39,7 +39,7 @@ Other clues: Rose Rush and Ellen Rush were baptism sponsors at Kilcoo in 1834-35
 | Letalian | 12 | Susan Grant | House, office and land | 9-1-15 | Catherine O'Connor | |
 | Letalian | 19 | Patrick Grant | House, office and land | 17-1-20 | Catherine O'Connor | |
 | Letalian | 45 (and 44 jointly) | Peter Grant | House, office and land | 3-1-0 | Catherine O'Connor | |
-| Fofannyreagh | 2A-B | Felix Grant | House and land | 8-1-0 | Earl of Roden | Possibly #75; on site as possible |
+| Fofannyreagh | 2A-B | Felix Grant | House and land | 8-1-0 | Earl of Roden | Probably #75 (James: "a good bet"); on site as probable |
 | Fofannyreagh | 2C | Mary Grant | House and land | 0-3-20 | Earl of Roden | Adjoins Felix's lot |
 | Tullyree (Kilcoo) | | James Grant | | | Earl Annesley | Possibly James #77; Findmypast |
 | Ballymaglave North (Magheradrool) | | James Grant | | | John McKey | Possibly James #77; not Kilcoo |
