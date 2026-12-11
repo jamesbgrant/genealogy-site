@@ -1001,7 +1001,7 @@
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Miner; mines rescue; IT trainer; IT manager; ran his own IT business; trustee of the BCSSS pension",
     "death_informant": "",
     "notes": "",
     "mother": 17,
@@ -1011,7 +1011,13 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "james-byrne-grant-82"
+    "slug": "james-byrne-grant-82",
+    "sources": [
+      {
+        "label": "Career, in order: James Grant (personal)",
+        "url": ""
+      }
+    ]
   },
   {
     "id": 97,
