@@ -1095,7 +1095,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Possibly the James Grant, born 1837 in Down, in the UK Merchant Navy seamen's records for 1853-1857 (BT 112-116; FamilySearch index). Not confirmed.",
+    "notes": "Possibly the James Grant, born 1837 in Down, in the UK Merchant Navy seamen's records for 1853-1857 (BT 112-116; FamilySearch index). Not confirmed. Possibly in Griffith's Valuation (Co Down, 1863): a James Grant held land at Tullyree, Kilcoo parish (lessor Earl Annesley), and another at Ballymaglave North, Magheradrool parish (lessor John McKey). Either could be him or a relative; not proven.",
     "mother": 202,
     "father": 75,
     "spouse": 130,
@@ -1112,6 +1112,10 @@
       {
         "label": "UK Merchant Navy Seamen Records, James Grant, b. 1837 Down, 1853-1857 (possible) (FamilySearch) (Felix Grant and Mary Rush folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      },
+      {
+        "label": "Griffith's Valuation 1863 (possible): James Grant at Tullyree, Kilcoo (Findmypast transcription) and Ballymaglave North, Magheradrool (Griffiths folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTX5UAAAAAAU_FAJBVhX4ygVeNM6Eyf8Y?e=M75m0C"
       }
     ]
   },
@@ -1209,7 +1213,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Lived at Letalian townland, Kilcoo parish, Co Down, where his sons Laurence (1835), Edward (1836) and James (1837) were baptised. Griffith's Valuation (Kilcoo parish, c.1863) lists Felix Grant at Letalian lot 3: house, office and land, about 5½ acres, leased from Catherine O'Connor. Possible deaths (civil index only, no certificates seen): Kilkeel district 1867, aged 86 (vol. 1 p. 483); Newry district 1870, aged 75 (vol. 6 p. 593); Newry district 1875, aged 65 (vol. 1 p. 798). Letalian was in Kilkeel district. Possibly the Felix Grant of Edenmore who took the Catholic qualification oath at Rathfriland sessions in 1796, or that man's son; not proven. He is not the Felix Grant, a bachelor, who married Mary (or Margaret) Grant at Newry RC parish on 7 May 1852: by then this Felix had been having children with Mary Rush since 1834.",
+    "notes": "Lived at Letalian townland, Kilcoo parish, Co Down, where his sons Laurence (1835), Edward (1836) and James (1837) were baptised. Griffith's Valuation (Kilcoo parish, c.1863) lists Felix Grant at Letalian lot 3: house, office and land, about 5½ acres, leased from Catherine O'Connor. Probably the same man (James thinks it a good bet, not proven): Griffith's also lists a Felix Grant in Fofannyreagh, the next townland in Kilcoo parish, at lots 2A-2B (house and land, about 8¼ acres, leased from the Earl of Roden), with a Mary Grant holding the adjoining lot 2C (house and land, under an acre). It could still be a relative or a different Felix. Possible deaths (civil index only, no certificates seen): Kilkeel district 1867, aged 86 (vol. 1 p. 483); Newry district 1870, aged 75 (vol. 6 p. 593); Newry district 1875, aged 65 (vol. 1 p. 798). Letalian was in Kilkeel district. Possibly the Felix Grant of Edenmore who took the Catholic qualification oath at Rathfriland sessions in 1796, or that man's son; not proven. He is not the Felix Grant, a bachelor, who married Mary (or Margaret) Grant at Newry RC parish on 7 May 1852: by then this Felix had been having children with Mary Rush since 1834.",
     "mother": "",
     "father": "",
     "spouse": 202,
@@ -1223,6 +1227,11 @@
         "year": "c.1863",
         "address": "Letalian lot 3, Kilcoo parish, Co Down (house, office and land, about 5½ acres)",
         "source": "Griffith's Valuation"
+      },
+      {
+        "year": "c.1863 (probable)",
+        "address": "Fofannyreagh lots 2A-2B, Kilcoo parish, Co Down (house and land, about 8¼ acres, lessor Earl of Roden)",
+        "source": "Griffith's Valuation (probable: not proven to be the same Felix Grant)"
       }
     ],
     "sources": [
@@ -1237,6 +1246,14 @@
       {
         "label": "Catholic Qualification Rolls index, Felix Grant of Edenmore, Rathfriland, 1796 (possible relative) (Findmypast) (Felix Grant and Mary Rush folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTM5QAAAAAAXvhoduqqhYVn5avGaykiYA?e=WdTvY7"
+      },
+      {
+        "label": "Griffith's Valuation, Kilcoo parish, Letalian lot 3, 1863: page 108 and record summary (Griffiths folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTX5UAAAAAAU_FAJBVhX4ygVeNM6Eyf8Y?e=M75m0C"
+      },
+      {
+        "label": "Griffith's Valuation, Kilcoo parish, Fofannyreagh lots 2A-2B (Felix Grant) and 2C (Mary Grant), 1863 (probable) (Griffiths folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTX5UAAAAAAU_FAJBVhX4ygVeNM6Eyf8Y?e=M75m0C"
       }
     ]
   },
@@ -2064,7 +2081,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Mother of Laurence (1835), Edward (1836) and James (1837), all baptised at Kilcoo. No baptism or death found yet; the Mary Rush records checked so far (Dublin 1803, Moate 1868, Omagh 1874, Belfast 1890) don't fit. A Daniel Rush held land in Letalian in Griffith's Valuation, and Rose Rush and Ellen Rush were baptism sponsors at Kilcoo in 1834-35: possibly her family.",
+    "notes": "Mother of Laurence (1835), Edward (1836) and James (1837), all baptised at Kilcoo. No baptism or death found yet; the Mary Rush records checked so far (Dublin 1803, Moate 1868, Omagh 1874, Belfast 1890) don't fit. Rose Rush and Ellen Rush were baptism sponsors at Kilcoo in 1834-35. Griffith's Valuation (Kilcoo parish, 1863) lists these Rush holders, all possible kin, none proven: in Letalian, where the Grants lived, Daniel Rush (lot 18, house, office and land, about 11¾ acres) and Patrick Rush (lots 47Bc and 48A-B, house and land, about 3½ acres), both leased from Catherine O'Connor; in Fofannyreagh, Owen Rush (lots 49A-B and 61A-B) and Anne Rush (lots 50A-B, about 3¾ acres), leased from the Earl of Roden; and in Moyad, Andrew Rush (lots 10A-B, 85A-B and a house on 8Cb) and Edward Rush (lots 9a and 87A-B), leased from Earl Annesley. Full table in docs/research/griffiths-grant-rush.md in the site repository.",
     "mother": "",
     "father": "",
     "spouse": 75,
@@ -2072,7 +2089,13 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "mary-rush-202"
+    "slug": "mary-rush-202",
+    "sources": [
+      {
+        "label": "Griffith's Valuation, Kilcoo parish, 1863: Rush holdings in Letalian, Fofannyreagh and Moyad (possible kin) (Griffiths folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTX5UAAAAAAU_FAJBVhX4ygVeNM6Eyf8Y?e=M75m0C"
+      }
+    ]
   },
   {
     "id": 207,
