@@ -1,5 +1,5 @@
 // Display helpers for people.json records. Dates in the data are free text
-// ("About 1827", "26 Apr 1866", "1784 or 1785", "Alive", ""), so years are
+// ("About 1827", "26 Apr 1866", "1784 or 1785", ""), so years are
 // pulled out loosely rather than parsed as dates.
 
 export function displayName(p) {
@@ -23,14 +23,14 @@ function year(raw) {
 }
 
 export function isLiving(p) {
-  return String(p?.['life-status'] ?? '').trim().toLowerCase() === 'alive';
+  return String(p?.living ?? '').trim().toLowerCase() === 'alive';
 }
 
 // "1823–1879", "b. 1991, living", "b. 1823", "d. 1879", or "Dates unknown".
 export function lifeYears(p) {
   const born = year(p.date_of_birth);
   if (isLiving(p)) return born ? `b. ${born}, living` : 'Living';
-  const died = year(p['life-status']);
+  const died = year(p.date_of_death);
   if (born && died) return `${born}–${died}`;
   if (born) return `b. ${born}`;
   if (died) return `d. ${died}`;
