@@ -1423,7 +1423,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Lived at Letalian townland, Kilcoo parish, Co Down, where his sons Laurence (1835), Edward (1836) and James (1837) were baptised. Griffith's Valuation (Kilcoo parish, c.1863) lists Felix Grant at Letalian lot 3: house, office and land, about 5½ acres, leased from Catherine O'Connor. Probably the same man (James thinks it a good bet, not proven): Griffith's also lists a Felix Grant in Fofannyreagh, the next townland in Kilcoo parish, at lots 2A-2B (house and land, about 8¼ acres, leased from the Earl of Roden), with a Mary Grant holding the adjoining lot 2C (house and land, under an acre). It could still be a relative or a different Felix. Possible deaths (civil index only, no certificates seen): Kilkeel district 1867, aged 86 (vol. 1 p. 483); Newry district 1870, aged 75 (vol. 6 p. 593); Newry district 1875, aged 65 (vol. 1 p. 798). Letalian was in Kilkeel district. Possibly the Felix Grant of Edenmore who took the Catholic qualification oath at Rathfriland sessions in 1796, or that man's son; not proven. He is not the Felix Grant, a bachelor, who married Mary (or Margaret) Grant at Newry RC parish on 7 May 1852: by then this Felix had been having children with Mary Rush since 1834. The 1852 Newry marriage (7 May 1852, Newry RC, civil and church records): Felix Grant, bachelor, father's surname Grant, witness Hugh Grant; bride Mary Grant (Margaret in the Findmypast index), spinster, father's surname Grant, witness Ellen Collins. This couple may be relatives of Felix #75 (both from Newry, Co Down), but the link is not proven.",
+    "notes": "Lived at Letalian townland, Kilcoo parish, Co Down, where his sons Laurence (1835), Edward (1836) and James (1837) were baptised. Griffith's Valuation (Kilcoo parish, c.1863) lists Felix Grant at Letalian lot 3: house, office and land, about 5½ acres, leased from Catherine O'Connor. Probably the same man (James thinks it a good bet, not proven): Griffith's also lists a Felix Grant in Fofannyreagh, the next townland in Kilcoo parish, at lots 2A-2B (house and land, about 8¼ acres, leased from the Earl of Roden), with a Mary Grant holding the adjoining lot 2C (house and land, under an acre). It could still be a relative or a different Felix. Possible deaths (civil index only, no certificates seen): Kilkeel district 1867, aged 86 (vol. 1 p. 483); Newry district 1870, aged 75 (vol. 6 p. 593); Newry district 1875, aged 65 (vol. 1 p. 798). Letalian was in Kilkeel district. Possibly the Felix Grant of Edenmore who took the Catholic qualification oath at Rathfriland sessions in 1796, or that man's son; not proven. He is not the Felix Grant, a bachelor, who married Mary (or Margaret) Grant at Newry RC parish on 7 May 1852: by then this Felix had been having children with Mary Rush since 1834. The 1852 Newry marriage (7 May 1852, Newry RC, civil and church records): Felix Grant, bachelor, father's surname Grant, witness Hugh Grant; bride Mary Grant (Margaret in the Findmypast index), spinster, father's surname Grant, witness Ellen Collins. This couple may be relatives of Felix #75 (both from Newry, Co Down), but the link is not proven. A James Grant, born about 1802, died in October 1877 aged 75 and was buried in Newry Old Chapel (St Mary's) RC cemetery, plot Old C 415 (Find a Grave memorial 169467802). He is of an age to be Felix's brother, or the father of the 1852 Newry Felix, but no link is proven; his civil death record (Newry district, late 1877) would name the informant.",
     "mother": "",
     "father": "",
     "spouse": 202,
@@ -1468,6 +1468,10 @@
       {
         "label": "1852 Newry marriage, Felix Grant and Mary Grant: Ulster Historical Foundation (ancestryireland.com) church and civil transcripts; Findmypast Ireland RC Parish Marriages (gives the bride as Margaret) (sent by James, 11 Dec 2026; not #75, possible relatives)",
         "url": ""
+      },
+      {
+        "label": "Find a Grave memorial 169467802, James Grant, 1802 to Oct 1877, Newry Old Chapel RC cemetery (possible relative) (James's upload)",
+        "url": "https://www.findagrave.com/memorial/169467802"
       }
     ]
   },
@@ -4376,7 +4380,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Father James Grant, labourer, of Edenordinary. The birth was registered by Mary Grant, present at the birth (her mark), probably his grandmother Mary Rush, James's mother.",
+    "notes": "Father James Grant, labourer, of Edenordinary. The birth was registered by Mary Grant, present at the birth (her mark), probably his grandmother Mary Rush, James's mother. Possibly the Felix Grant who served as a private in the First World War: 2nd Royal Irish Fusiliers (no. 9048, a regular-army number issued about late 1905 to early 1906, when he would have been 25), later the 664th Employment Company, Labour Corps (no. 333934), and the Royal Fusiliers (no. GS/89901). The medal card gives no birthplace, so the link is not proven. Felix #72 (born 1898) was too young for that number.",
     "mother": 130,
     "father": 77,
     "spouse": "",
@@ -4393,6 +4397,10 @@
       {
         "label": "Baptism of Felix Grant, 9 Apr 1880, Dromore RC parish, sponsors Hugh McMahon and Mary Brannigan (NLI register; Findmypast transcript) (James Grant and Margaret Lennon folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
+      },
+      {
+        "label": "British Army Medal Index Card, Felix Grant, 1914-1920 (TNA WO 372/8; Findmypast transcription) (possible) (James's upload)",
+        "url": "http://discovery.nationalarchives.gov.uk/SearchUI/Details?uri=D2406850"
       }
     ]
   },
@@ -9299,5 +9307,69 @@
       }
     ],
     "slug": "jane-grant-265"
+  },
+  {
+    "id": 266,
+    "gender": "M",
+    "first_name": "Patrick",
+    "last_name": "Grant",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "Before July 1938",
+    "place_of_death": "Possibly Westport, Connecticut, USA",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible son or other relative of Edward Grant #69 (who farmed and died at Westport, Connecticut, in 1904); not proven, and placed under Edward only as a possibility. Known only from his widow Catherine's death certificate (1938): she lived at 70 Treadwell Ave, Westport, and was buried in the Catholic cemetery there, the same cemetery as Edward. His own death record or a US census of Edward's household would settle the link.",
+    "mother": "",
+    "father": 69,
+    "spouse": 267,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "patrick-grant-266",
+    "sources": [
+      {
+        "label": "Death certificate of Catherine Grant (his widow), 21 Jul 1938, Middletown, Connecticut (James's upload)",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": 267,
+    "gender": "F",
+    "first_name": "Catherine",
+    "last_name": "Walsh",
+    "married_name": "Grant",
+    "date_of_birth": "16th September 1883",
+    "place_of_birth": "Ireland (town unknown)",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "21st July 1938",
+    "place_of_death": "Connecticut State Hospital, Middletown, Connecticut, USA",
+    "cause_of_death": "Bronchopneumonia (from 18 Jul 1938); contributory arteriosclerosis and cerebral haemorrhage; remarks: arteriosclerotic heart disease (death certificate)",
+    "place_of_burial": "Catholic cemetery, Westport, Connecticut, USA",
+    "occupation": "Housewife",
+    "death_informant": "Connecticut State Hospital records, Middletown",
+    "notes": "Widow of Patrick Grant, of 70 Treadwell Ave, Westport, Connecticut. Her father was James Walsh and her mother Catherine Clossick, both born in Ireland. Aged 54 years 10 months 5 days. Certified by Dr H. S. Whiting; undertaker Frederick Fable, Westport. Her husband is a possible relative of Edward Grant #69 of Westport; not proven.",
+    "mother": "",
+    "father": "",
+    "spouse": 266,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "catherine-walsh-267",
+    "sources": [
+      {
+        "label": "Death certificate of Catherine Grant, 21 Jul 1938, Middletown, Connecticut (Connecticut State Department of Health) (James's upload)",
+        "url": ""
+      }
+    ]
   }
 ]
