@@ -7564,5 +7564,69 @@
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
       }
     ]
+  },
+  {
+    "id": 240,
+    "gender": "F",
+    "first_name": "Jane",
+    "last_name": "Byrne",
+    "married_name": "Moore",
+    "date_of_birth": 1903,
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": 1931,
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible child of Peter Byrne and Mary Anne, per Danielle Meadows' Ancestry tree only, which gives her as Jane Byrne (1903-1931), wife of James Moore (1887-1959). Not on the 1911 census at Sandyhills, but Mary Anne then had 7 children living and only 6 were at home, so Jane may be the seventh. Not yet confirmed by a record.",
+    "mother": 26,
+    "father": 32,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "jane-byrne-240",
+    "sources": [
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
+  },
+  {
+    "id": 241,
+    "gender": "M",
+    "first_name": "Peter",
+    "last_name": "Byrne",
+    "married_name": "",
+    "date_of_birth": 1913,
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible child of Peter Byrne and Mary Anne, per Danielle Meadows' Ancestry tree only (born 1913, after the 1911 census). Not yet confirmed by a record.",
+    "mother": 26,
+    "father": 32,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "peter-byrne-241",
+    "sources": [
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
   }
 ]

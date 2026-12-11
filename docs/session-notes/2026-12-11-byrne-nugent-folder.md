@@ -6,4 +6,4 @@ Reviewed James's OneDrive folder for Patrick Byrne #31 and Catherine Nugent #185
 - New ids: 237 Esther Riely (possible first wife, unproven), 238 John Saunders (Catherine's second husband, 1884), 239 James Byrne (b. 1871).
 - Catherine's 1848 baptism removed (wrong parents); #184's 1895 moved to date_of_death; #35 Thomas linked to #31/#185; #32 Peter linked to spouse #26 (Dowling maiden name marked possible, from Danielle Meadows' tree).
 - spouse_2 is free text shown as-is on the person page; used for Esther and John.
-- Open: Jane (1903-1931) and Peter (b. 1913), children of #32 in Danielle's tree, pending James.
+- New ids 240 Jane Byrne (1903-1931, m. James Moore) and 241 Peter Byrne (b. 1913), possible children of #32 per Danielle Meadows' tree only.
