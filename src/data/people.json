@@ -57,21 +57,21 @@
     "first_name": "Patrick (Patritius)",
     "last_name": "Byrne",
     "married_name": "",
-    "date_of_birth": 1823,
+    "date_of_birth": "About 1821-1823",
     "place_of_birth": "Co Wicklow, Ireland",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "24th December 1879",
-    "place_of_death": "tober, Baltinglass, Wicklow, Ireland",
+    "place_of_death": "Tober, Dunlavin district, Baltinglass union, Co Wicklow, Ireland",
     "cause_of_death": "Bronchitis (6 weeks), no medical attendant",
     "place_of_burial": "",
     "occupation": "Farmer",
     "death_informant": "Catherine Byrne (Wife)",
-    "notes": "Married Catherine Nugent on 31 January 1864 at the Roman Catholic chapel of Ballymore Eustace (Naas Union). He was then aged 42, a widower and a labourer, living at Tober (written \"Tubber\"); his father was Thomas Byrne, farmer. The age of 42 points to a birth about 1821-1822; his age at death (56) points to about 1823. By April 1866 he was farming at Tober. Sources: civil marriage register, Naas Union, 1864, entry 5; civil birth of son William, 1866, entry 303; civil death, 1879, entry 309.",
+    "notes": "Married Catherine Nugent at the Roman Catholic chapel of Ballymore Eustace: 30 January 1864 in the church register, 31 January in the civil register. He was then aged 42, a widower and a labourer, living at Tober (written \"Tubber\"). The civil register names his father as Thomas Byrne, farmer; the church register names both parents, Thomas and Bridget (Thomae et Brigidae), of Tubber. His age of 42 points to a birth about 1821-1822; his age at death (56) points to about 1823. By April 1866 he was farming at Tober. Possible first wife: an Esther Riely (Reilly) married a Patrick Byrne at Ballymore Eustace on 4 August 1856 (Findmypast transcription); not yet proven to be him. A Clonmore baptism of 6 August 1823 (parents Thomas and Margaret) and a Findmypast tree naming his mother Margaret Rourke don't fit the church register and are probably another Patrick. The Patrick Byrne who died at Newlands, Co Kildare, on 6 August 1879 is also someone else.",
     "mother": 15,
     "father": 34,
     "spouse": 185,
-    "spouse_2": "Unknown",
+    "spouse_2": "Esther Riely (Reilly), married 4 Aug 1856 (possible, not yet proven)",
     "marriage_date": "31/1/1864",
     "outlier": "No",
     "photo": "",
@@ -84,6 +84,37 @@
       {
         "label": "1879 death, Tober",
         "url": "https://1drv.ms/b/c/53d864922557e561/IQCsqoTGFt6WQ4IQGrIJJlZRATDwTJgwarAqX6t4-A56SBY?e=eVP4LF"
+      },
+      {
+        "label": "Marriage of Patritius Byrne and Catharina Nugent, 30 Jan 1864, Ballymore Eustace RC parish marriage register, entry 3 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Marriage of Patrick Byrne and Esther Riely, 4 Aug 1856, Ballymore Eustace RC parish (Findmypast transcription; NLI microfilm 06481/07) (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ],
+    "marriage_place": "RC chapel, Ballymore Eustace (Naas Union, Co Kildare)",
+    "marriage_officiant": "M. P. Langan, curate",
+    "marriage_witnesses": "James McCormack; Eliza Byrne",
+    "marriage_registration": "Naas Union, Blessington and Ballymore district, 1864, entry 5",
+    "death_registration": "Dunlavin district, Baltinglass union, Co Wicklow, 1879, entry 309, registered 7 Jan 1880 (informant Catherine Byrne, her mark, present at death)",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1864",
+        "address": "Tober (\"Tubber\"), Co Wicklow",
+        "source": "Marriage register"
+      },
+      {
+        "year": "1866",
+        "address": "Tober, Co Wicklow",
+        "source": "Son William's birth register"
+      },
+      {
+        "year": "1879",
+        "address": "Tober, Co Wicklow",
+        "source": "Death register"
       }
     ]
   },
@@ -403,7 +434,7 @@
     "id": 15,
     "gender": "F",
     "first_name": "Brigida",
-    "last_name": "Byrne",
+    "last_name": "Unknown",
     "married_name": "Byrne",
     "date_of_birth": "",
     "place_of_birth": "",
@@ -415,7 +446,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Named as Brigida, mother of Patritius Byrne of Tubber, in the Ballymore Eustace RC marriage register, 30 January 1864. Her maiden name is not known.",
     "mother": "",
     "father": "",
     "spouse": 34,
@@ -423,7 +454,13 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "brigida-byrne-15"
+    "slug": "brigida-byrne-15",
+    "sources": [
+      {
+        "label": "Marriage of Patritius Byrne and Catharina Nugent, 30 Jan 1864, Ballymore Eustace RC parish marriage register, entry 3 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
   },
   {
     "id": 34,
@@ -441,7 +478,7 @@
     "place_of_burial": "",
     "occupation": "Farmer",
     "death_informant": "",
-    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5).",
+    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5). The church register of the same marriage names Patrick's parents as Thomas and Bridget, of Tubber (Tober).",
     "mother": "",
     "father": "",
     "spouse": 15,
@@ -449,7 +486,17 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "thomas-byrne-34"
+    "slug": "thomas-byrne-34",
+    "sources": [
+      {
+        "label": "Marriage of Patrick Byrne and Catherine Nugent, 31 Jan 1864, RC chapel Ballymore Eustace; Naas Union, 1864, entry 5 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Marriage of Patritius Byrne and Catharina Nugent, 30 Jan 1864, Ballymore Eustace RC parish marriage register, entry 3 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
   },
   {
     "id": 36,
@@ -632,14 +679,14 @@
     "date_of_birth": 1811,
     "place_of_birth": "",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "1895 (family tree)",
     "place_of_death": "",
-    "cause_of_death": 1895,
+    "cause_of_death": "",
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Named as Brigida, mother of Catharina Nugent, in the 1864 Ballymore Eustace marriage register. Her maiden name Cullen and her dates come from Danielle Meadows' Ancestry tree.",
     "mother": "",
     "father": "",
     "spouse": 186,
@@ -647,7 +694,13 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "brigida-cullen-184"
+    "slug": "brigida-cullen-184",
+    "sources": [
+      {
+        "label": "Marriage of Patritius Byrne and Catharina Nugent, 30 Jan 1864, Ballymore Eustace RC parish marriage register, entry 3 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
   },
   {
     "id": 57,
@@ -1698,26 +1751,86 @@
     "gender": "F",
     "first_name": "Catherine",
     "last_name": "Nugent",
-    "married_name": "",
+    "married_name": "Byrne; later Saunders",
     "date_of_birth": "About 1843",
     "place_of_birth": "Co Wicklow, Ireland",
-    "baptism": "8/10/1848",
+    "baptism": "",
     "living": "Deceased",
     "date_of_death": "19th January 1920",
-    "place_of_death": "Sandhills, Tober, Baltinglass, Co Wicklow, Ireland",
-    "cause_of_death": "",
+    "place_of_death": "Sandyhills, Tober, Co Wicklow, Ireland",
+    "cause_of_death": "Senile debility, six years, no medical attendant",
     "place_of_burial": "",
-    "occupation": "Servant",
-    "death_informant": "",
-    "notes": "At her marriage to Patrick Byrne on 31 January 1864 at Ballymore Eustace she was a spinster and a servant, living at Slievecorragh (written \"Sleighcorr\"); her father was William Nugent, farmer. She was present at Patrick's death at Tober in December 1879. Sources: civil marriage register, Naas Union, 1864, entry 5; civil death of Patrick Byrne, 1879, entry 309.",
+    "occupation": "Servant (1864); Farmer (1884-1920)",
+    "death_informant": "Peter Byrne (his mark), son, present at death",
+    "notes": "A servant at Slievecorragh (written \"Sligh Corr\" / \"Sleighcorr\") when she married Patrick Byrne, a widower, in January 1864. Her parents were William Nugent, farmer, and Bridget (Gulielmi et Brigidae in the church register). Widowed in December 1879, she married John Saunders, a bachelor farmer of Sandyhills, at Dunlavin on 16 May 1884; both signed by mark. By 1911 she was again a widow, farming at Sandyhills, with her son Peter's family living with her. Her age was 21 in 1864 (family tree), 69 in 1911 and 77 at her death, so she was born about 1842-1843. The Catherine Nugent baptised at Dunlavin on 8 October 1848 (parents Thomas Nugent and Sarah) is probably another girl.",
     "mother": 184,
     "father": 186,
     "spouse": 31,
-    "spouse_2": "One spouse only",
+    "spouse_2": "John Saunders, married 16 May 1884",
     "marriage_date": "31/1/1864",
     "outlier": "No",
     "photo": "",
-    "slug": "catherine-nugent-185"
+    "slug": "catherine-nugent-185",
+    "also_known_as": "Catherine Byrne; Catherine Saunders",
+    "marriage_place": "RC chapel, Ballymore Eustace (Naas Union, Co Kildare)",
+    "marriage_officiant": "M. P. Langan, curate",
+    "marriage_witnesses": "James McCormack; Eliza Byrne",
+    "marriage_registration": "Naas Union, Blessington and Ballymore district, 1864, entry 5",
+    "death_registration": "1920, entry 475, registered 28 Jan 1920",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1864",
+        "address": "Slievecorragh, Co Wicklow",
+        "source": "Marriage register"
+      },
+      {
+        "year": "1879",
+        "address": "Tober, Co Wicklow",
+        "source": "Husband Patrick's death register"
+      },
+      {
+        "year": "1884",
+        "address": "Sandyhills, Co Wicklow",
+        "source": "Marriage register"
+      },
+      {
+        "year": "1911",
+        "address": "House 2, Sandyhills, Tober DED, Co Wicklow",
+        "source": "1911 census"
+      },
+      {
+        "year": "1920",
+        "address": "Sandyhills, Co Wicklow",
+        "source": "Death register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Marriage of Patrick Byrne and Catherine Nugent, 31 Jan 1864, RC chapel Ballymore Eustace; Naas Union, 1864, entry 5 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Marriage of Patritius Byrne and Catharina Nugent, 30 Jan 1864, Ballymore Eustace RC parish marriage register, entry 3 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Death of Patrick Byrne, 24 Dec 1879, Tober; Dunlavin district, Baltinglass union, entry 309 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Marriage of John Saunders and Catherine Byrne, 16 May 1884, RC chapel Dunlavin; Dunlavin district, Baltinglass union, entry 68 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      },
+      {
+        "label": "Death of Catherine Saunders, 19 Jan 1920, Sandyhills, entry 475 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
   },
   {
     "id": 186,
@@ -1728,14 +1841,14 @@
     "date_of_birth": "",
     "place_of_birth": "",
     "baptism": "",
-    "living": "Unknown",
+    "living": "Deceased",
     "date_of_death": "",
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Farmer",
     "death_informant": "",
-    "notes": "",
+    "notes": "Of Slievecorragh. Named as Catherine's father, a farmer, in 1864, and as dead by May 1884.",
     "mother": 219,
     "father": 218,
     "spouse": 184,
@@ -1743,7 +1856,17 @@
     "marriage_date": "",
     "outlier": "No",
     "photo": "",
-    "slug": "william-nugent-186"
+    "slug": "william-nugent-186",
+    "sources": [
+      {
+        "label": "Marriage of Patrick Byrne and Catherine Nugent, 31 Jan 1864, RC chapel Ballymore Eustace; Naas Union, 1864, entry 5 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Marriage of John Saunders and Catherine Byrne, 16 May 1884, RC chapel Dunlavin; Dunlavin district, Baltinglass union, entry 68 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
   },
   {
     "id": 189,
@@ -2126,7 +2249,13 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "annie-may-byrne-10"
+    "slug": "annie-may-byrne-10",
+    "sources": [
+      {
+        "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      }
+    ]
   },
   {
     "id": 11,
@@ -2185,6 +2314,10 @@
       {
         "label": "Death notice, Byrne Sr Bridie, Irish Times",
         "url": "https://notices.irishtimes.com/death/byrne-sr-bridie/55052059"
+      },
+      {
+        "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
       }
     ]
   },
@@ -2194,7 +2327,7 @@
     "first_name": "James",
     "last_name": "Byrne",
     "married_name": "",
-    "date_of_birth": "",
+    "date_of_birth": "About 1907",
     "place_of_birth": "",
     "baptism": "",
     "living": "Unknown",
@@ -2212,7 +2345,13 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "james-byrne-216"
+    "slug": "james-byrne-216",
+    "sources": [
+      {
+        "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      }
+    ]
   },
   {
     "id": 22,
@@ -2238,7 +2377,13 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "kate-byrne-22"
+    "slug": "kate-byrne-22",
+    "sources": [
+      {
+        "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      }
+    ]
   },
   {
     "id": 27,
@@ -2264,7 +2409,13 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "mary-anne-byrne-27"
+    "slug": "mary-anne-byrne-27",
+    "sources": [
+      {
+        "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      }
+    ]
   },
   {
     "id": 215,
@@ -2272,7 +2423,7 @@
     "first_name": "Patrick",
     "last_name": "Byrne",
     "married_name": "",
-    "date_of_birth": "",
+    "date_of_birth": "About mid-1900",
     "place_of_birth": "",
     "baptism": "",
     "living": "Unknown",
@@ -2290,7 +2441,17 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "patrick-byrne-215"
+    "slug": "patrick-byrne-215",
+    "sources": [
+      {
+        "label": "1901 Census of Ireland, household of Peter Byrne, Co Wicklow (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      }
+    ]
   },
   {
     "id": 28,
@@ -2460,24 +2621,56 @@
     "last_name": "Byrne",
     "married_name": "",
     "date_of_birth": "17th May 1874",
-    "place_of_birth": "Dunlavin, Wick, Ireland",
+    "place_of_birth": "Dunlavin, Co Wicklow, Ireland",
     "baptism": "",
-    "living": "Unknown",
+    "living": "Deceased",
     "date_of_death": "",
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Labourer (1901); General labourer (1911)",
     "death_informant": "",
-    "notes": "",
+    "notes": "In 1901 he headed his own household (wife Mary Anne, son Patrick aged 9 months). In 1911 he and his family lived with his widowed mother Catherine Saunders at Sandyhills. He registered his mother's death in January 1920, signing by mark.",
     "mother": 185,
     "father": 31,
-    "spouse": "",
+    "spouse": 26,
     "spouse_2": "One spouse only",
-    "marriage_date": "",
+    "marriage_date": "About 1897-1898",
     "outlier": "Yes",
     "photo": "",
-    "slug": "peter-byrne-32"
+    "slug": "peter-byrne-32",
+    "baptism_place": "Dunlavin RC parish",
+    "residences": [
+      {
+        "year": "1911",
+        "address": "House 2, Sandyhills, Tober DED, Co Wicklow",
+        "source": "1911 census"
+      },
+      {
+        "year": "1920",
+        "address": "Sandyhills, Co Wicklow",
+        "source": "Mother's death register"
+      }
+    ],
+    "religion": "Roman Catholic",
+    "sources": [
+      {
+        "label": "Baptism index: Peter Byrne, born 17 May 1874, Dunlavin (Ancestry, Ireland Select Births and Baptisms, FHL film 255901) (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "1901 Census of Ireland, household of Peter Byrne, Co Wicklow (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      },
+      {
+        "label": "Death of Catherine Saunders, 19 Jan 1920, Sandyhills, entry 475 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
   },
   {
     "id": 9,
@@ -2677,7 +2870,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Married Peter Byrne about 1897-1898 (13 years by 1911); 7 children born and all living in 1911. Possibly born Mary Anne Dowling in 1876, daughter of Anthony Dowling and Jane Lawler, according to Danielle Meadows' Ancestry tree; not yet confirmed by a record.",
     "mother": "",
     "father": "",
     "spouse": 32,
@@ -2685,7 +2878,28 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "mary-anne-byrne-26"
+    "slug": "mary-anne-byrne-26",
+    "residences": [
+      {
+        "year": "1911",
+        "address": "House 2, Sandyhills, Tober DED, Co Wicklow",
+        "source": "1911 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Census of Ireland, household of Peter Byrne, Co Wicklow (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1911/Wicklow/Tober/Sandyhills/889619/"
+      },
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
   },
   {
     "id": 29,
@@ -2755,9 +2969,9 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
-    "mother": "",
-    "father": "",
+    "notes": "Son of Patrick Byrne and Catherine Nugent, per family notes and Ancestry trees (Danielle Meadows, pmcarey1954).",
+    "mother": 185,
+    "father": 31,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
@@ -7237,6 +7451,117 @@
       {
         "label": "Marriage of James McCusker and Annie Black, 24 Mar 1906, St Joseph's Church, Glasgow; Milton district, Burgh of Glasgow (NRS 644/8, entry 68) (William Byrne and Margaret McCusker folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      }
+    ]
+  },
+  {
+    "id": 237,
+    "gender": "F",
+    "first_name": "Esther",
+    "last_name": "Riely",
+    "married_name": "Byrne",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible first wife of Patrick Byrne (#31), not yet proven. An Esther Riely married a Patrick Byrne at Ballymore Eustace RC parish on 4 August 1856 (Findmypast transcription). Patrick was a widower when he married Catherine Nugent in January 1864, so his first wife had died by then.",
+    "mother": "",
+    "father": "",
+    "spouse": 31,
+    "spouse_2": "One spouse only",
+    "marriage_date": "4 August 1856",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "esther-riely-237",
+    "also_known_as": "Esther Reilly",
+    "marriage_place": "Ballymore Eustace RC parish",
+    "religion": "Roman Catholic",
+    "sources": [
+      {
+        "label": "Marriage of Patrick Byrne and Esther Riely, 4 Aug 1856, Ballymore Eustace RC parish (Findmypast transcription; NLI microfilm 06481/07) (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
+  },
+  {
+    "id": 238,
+    "gender": "M",
+    "first_name": "John",
+    "last_name": "Saunders",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Farmer",
+    "death_informant": "",
+    "notes": "A bachelor farmer of Sandyhills, son of William Saunders, farmer, when he married Catherine Byrne (born Nugent), widow of Patrick Byrne, at the RC chapel of Dunlavin on 16 May 1884. He signed by mark. He had died by April 1911, when Catherine was a widow.",
+    "mother": "",
+    "father": "",
+    "spouse": 185,
+    "spouse_2": "One spouse only",
+    "marriage_date": "16 May 1884",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "john-saunders-238",
+    "marriage_place": "RC chapel, Dunlavin, Co Wicklow",
+    "marriage_officiant": "Frederick A. Donovan P.P.",
+    "marriage_witnesses": "Thomas Grace (reading uncertain); Mary Lyche (reading uncertain)",
+    "marriage_registration": "Dunlavin district, Baltinglass union, 1884, entry 68, registered 17 May 1884",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1884",
+        "address": "Sandyhills, Co Wicklow",
+        "source": "Marriage register"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Marriage of John Saunders and Catherine Byrne, 16 May 1884, RC chapel Dunlavin; Dunlavin district, Baltinglass union, entry 68 (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      }
+    ]
+  },
+  {
+    "id": 239,
+    "gender": "M",
+    "first_name": "James",
+    "last_name": "Byrne",
+    "married_name": "",
+    "date_of_birth": "10th August 1871",
+    "place_of_birth": "Dunlavin, Co Wicklow, Ireland",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Son of Patrick Byrne and Catherine Nugent, per family notes and Danielle Meadows' Ancestry tree. Danielle's tree also has a William born 15 August 1871 at Tober, which may be a misreading of the same birth. The James Byrne, 37, farmer, at house 3 Sandyhills in 1911 (wife Bridget, born Co Cavan, married 1 year) lived next door to Catherine and may be him; his age is a couple of years off.",
+    "mother": 185,
+    "father": 31,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "james-byrne-239",
+    "sources": [
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshots) (Patrick Byrne and Catherine Nugent folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
       }
     ]
   }
