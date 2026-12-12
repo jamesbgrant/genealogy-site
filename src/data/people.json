@@ -2581,7 +2581,7 @@
     "notes": "",
     "mother": 90,
     "father": 8,
-    "spouse": 53,
+    "spouse": 268,
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
@@ -7060,7 +7060,7 @@
     "occupation": "",
     "death_informant": "",
     "notes": "",
-    "mother": 98,
+    "mother": 61,
     "father": 183,
     "spouse": "",
     "spouse_2": "One spouse only",
@@ -7140,7 +7140,7 @@
     "notes": "",
     "mother": "",
     "father": "",
-    "spouse": 98,
+    "spouse": 61,
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
@@ -9377,5 +9377,31 @@
         "url": ""
       }
     ]
+  },
+  {
+    "id": 268,
+    "gender": "M",
+    "first_name": "Terence",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Husband of AnnMarie Brennan #4. Not the Terence Cole #53 born about 1869.",
+    "mother": "",
+    "father": "",
+    "spouse": 4,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "terence-cole-268"
   }
 ]
