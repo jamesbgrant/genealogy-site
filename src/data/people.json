@@ -46,7 +46,7 @@
     "father": 3,
     "spouse": 76,
     "spouse_2": "One spouse only",
-    "marriage_date": "6th November 1897 (St Peter's RC, Belfast)",
+    "marriage_date": "6th November 1897",
     "outlier": "No",
     "photo": "",
     "slug": "mary-jane-boyle-99",
@@ -58,6 +58,10 @@
       {
         "label": "Birth index, Mary Jane Boyle, 1 Aug 1878, Dungannon, mother Catherine Boyle (FamilySearch, Ireland Births and Baptisms 1620-1881) (probable) (James Grant and Mary Jane Boyle folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+      },
+      {
+        "label": "Marriage of James Grant and Mary Jane Boyle, 6 Nov 1897, St Peter's RC, Belfast (Ulster Historical Foundation transcript, Ancestry Ireland) (James Grant and Margaret Lennon folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNpQAAAAAAcEAHwLNayTZs8hMDeNUZdQ?e=ycAgmk"
       },
       {
         "label": "Marriage of James Grant and Mary Jane Boyle, 6 Nov 1897, St Peter's RC, Belfast No. 6 district, entry 69 (civil register copy; Belfast 1898 Q1 vol. 1 p.458) (James Grant and Mary Jane Boyle folder)",
@@ -96,7 +100,11 @@
         "address": "48 Annathill, Glenboig",
         "source": "1921 census; death register"
       }
-    ]
+    ],
+    "marriage_place": "St Peter's RC Church, Belfast (Shankill), by dispensation in banns",
+    "marriage_officiant": "Rev J. McCartan",
+    "marriage_witnesses": "Michael James Stephenson; Elizabeth (Lizzie) Mallon",
+    "marriage_registration": "Belfast No. 6 district, 1897, entry 69 (Belfast 1898 Q1 vol. 1 p.458)"
   },
   {
     "id": 31,
@@ -1195,7 +1203,7 @@
     "father": 77,
     "spouse": 99,
     "spouse_2": "One spouse only",
-    "marriage_date": "6th November 1897 (St Peter's RC, Belfast)",
+    "marriage_date": "6th November 1897",
     "outlier": "No",
     "photo": "",
     "slug": "james-grant-76",
@@ -1249,7 +1257,11 @@
         "address": "48 Annathill, Glenboig",
         "source": "1921 census; death register"
       }
-    ]
+    ],
+    "marriage_place": "St Peter's RC Church, Belfast (Shankill), by dispensation in banns",
+    "marriage_officiant": "Rev J. McCartan",
+    "marriage_witnesses": "Michael James Stephenson; Elizabeth (Lizzie) Mallon",
+    "marriage_registration": "Belfast No. 6 district, 1897, entry 69 (Belfast 1898 Q1 vol. 1 p.458)"
   },
   {
     "id": 78,
