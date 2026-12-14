@@ -539,7 +539,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Named as Brigida, mother of Patritius Byrne of Tubber, in the Ballymore Eustace RC marriage register, 30 January 1864. Her maiden name is not known.",
+    "notes": "Named as Brigida, mother of Patritius Byrne of Tubber, in the Ballymore Eustace RC marriage register, 30 January 1864. Her maiden name is not known. Possible maiden names (unproven): Mooney, from a Bridget Mooney who married at St Mary's Pro-Cathedral, Dublin, on 27 May 1816 (a Brigida Mooney is also a godparent on a baptism register page that names a Byrne family of Ballintubber); and Reilly (a note in James Grant's research). Neither is linked to her by a record.",
     "mother": "",
     "father": "",
     "spouse": 34,
@@ -552,6 +552,10 @@
       {
         "label": "Marriage of Patritius Byrne and Catharina Nugent, 30 Jan 1864, Ballymore Eustace RC parish marriage register, entry 3 (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Thomas Byrne research notes (Word file): Bridget Mooney 1816 and Bridget Reilly (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ]
   },
@@ -571,7 +575,7 @@
     "place_of_burial": "",
     "occupation": "Farmer",
     "death_informant": "",
-    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5). The church register of the same marriage names Patrick's parents as Thomas and Bridget, of Tubber (Tober). Possibly the Thomas Byrne whose death was registered in Baltinglass district in January to March 1866, aged 74 (civil death index, 1866 quarter 1, vol. 2 p. 377; no image online, so the townland is not confirmed). This fits the farm at Tober passing to Patrick between January 1864 and April 1866. Probably the Thomas Byrne who held a house and about 10½ acres at Sandyhills, Tober parish, from Charles P. Leslie in Griffith's Valuation (printed 1854, map ref. 10). He is the only Thomas Byrne in Tober parish there, and the family was still at Sandyhills in 1911 and 1920. The family gravestone at Hollywood also names a Thomas Byrne, 1789. Who he was is not known; James thinks he may be the Thomas Byrne said to have been hanged in 1798 (a family tree gives a Thomas Byrne, 1762 to 20 June 1798, buried at St Mullins, Co Carlow). Not proven.",
+    "notes": "Described as a farmer in 1864, on the civil marriage record of his son Patrick (Naas Union, 1864, entry 5). The church register of the same marriage names Patrick's parents as Thomas and Bridget, of Tubber (Tober). Possibly the Thomas Byrne whose death was registered in Baltinglass district in January to March 1866, aged 74 (civil death index, 1866 quarter 1, vol. 2 p. 377; no image online, so the townland is not confirmed). This fits the farm at Tober passing to Patrick between January 1864 and April 1866. Probably the Thomas Byrne who held a house and about 10½ acres at Sandyhills, Tober parish, from Charles P. Leslie in Griffith's Valuation (printed 1854, map ref. 10). He is the only Thomas Byrne in Tober parish there, and the family was still at Sandyhills in 1911 and 1920. The family gravestone at Hollywood also names a Thomas Byrne, 1789. Who he was is not known; James thinks he may be the Thomas Byrne said to have been hanged in 1798 (a family tree gives a Thomas Byrne, 1762 to 20 June 1798, buried at St Mullins, Co Carlow). Not proven. Leads not yet placed: a Catholic baptism register page (NLI image 144 of 190, year and parish not known) records Thomas, son of Thomas and Juditha (Judith) Byrne of Ballintubber, godparents Thomas and Catherine Miley. A Thomas Byrne married Elizabetha Reilly at St Nicholas RC parish, Dublin, on 5 December 1774 (priest Ricardo Sheridan; witnesses Andreas Byrne and Joanna); no link to this family has been found.",
     "mother": "",
     "father": "",
     "spouse": 15,
@@ -600,6 +604,14 @@
       {
         "label": "Family gravestone, St Kevin's churchyard, Hollywood, Co Wicklow (photos) (Peter Byrne and Mary Anne Dowling folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "Baptism of Thomas, son of Thomas and Juditha Byrne of Ballintubber, NLI Catholic parish register image 144 of 190 (year and parish not known) (Thomas Byrne Word file) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
+      },
+      {
+        "label": "Marriage of Thomas Byrne and Elizabetha Reilly, 5 Dec 1774, St Nicholas RC, Dublin; IrishGenealogy.ie DU-RC-MA-151642 (Thomas Byrne Word file) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ],
     "residences": [
@@ -649,10 +661,10 @@
     "date_of_death": "31st August 1927",
     "place_of_death": "11 Lism Mills, Garnkirk, Lanarkshire, Scotland",
     "cause_of_death": "",
-    "place_of_burial": "",
+    "place_of_burial": "St Peter's Cemetery, Dalbeth, Glasgow",
     "occupation": "Brickwork labourer (1881); Engine Driver (1901); Boiler Fireman",
     "death_informant": "",
-    "notes": "Recorded as Boiler Fireman (deceased) at his daughter Mary's 1928 marriage.",
+    "notes": "Recorded as Boiler Fireman (deceased) at his daughter Mary's 1928 marriage. Buried at Dalbeth on 3 September 1927; the cemetery records his age as 77, though his 1856 birth makes him 71.",
     "mother": 57,
     "father": 52,
     "spouse": 117,
@@ -677,6 +689,10 @@
       {
         "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      },
+      {
+        "label": "St Peter's Cemetery, Dalbeth: interments in Section 3A, lair 99 (email from Archdiocese of Glasgow Estates) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ],
     "marriage_place": "St Joseph's RC Church, Cardowan, Lanarkshire",
@@ -692,7 +708,9 @@
         "address": "Low Row, Garnkirk",
         "source": "1901 census"
       }
-    ]
+    ],
+    "burial_date": "3 September 1927",
+    "burial_plot": "Lair 99, Western Division, section 3A"
   },
   {
     "id": 50,
@@ -768,14 +786,14 @@
     "date_of_birth": "About 1821",
     "place_of_birth": "Ireland",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "December 1889 (buried 30 Dec 1889)",
     "place_of_death": "",
     "cause_of_death": "",
-    "place_of_burial": "",
+    "place_of_burial": "St Peter's Cemetery, Dalbeth, Glasgow",
     "occupation": "Brickwork labourer (1881)",
     "death_informant": "",
-    "notes": "Of Garnkirk, by Glasgow; holder of lair 99 at St Peter's, Dalbeth from 20 November 1888. In 1881 four Irish-born lodgers (boarders) lived in his household at 15 Low Row, all brickwork labourers: James Murphey (48, married), William Moloy (31, unmarried), Edward McCarteny (23, unmarried) and Francis McCarteny (41, widower).",
+    "notes": "Of Garnkirk, by Glasgow; holder of lair 99 at St Peter's, Dalbeth from 20 November 1888. In 1881 four Irish-born lodgers (boarders) lived in his household at 15 Low Row, all brickwork labourers: James Murphey (48, married), William Moloy (31, unmarried), Edward McCarteny (23, unmarried) and Francis McCarteny (41, widower). Buried in his own lair at Dalbeth on 30 December 1889, aged 64 (which would put his birth about 1825).",
     "mother": "",
     "father": "",
     "spouse": 57,
@@ -792,6 +810,10 @@
       {
         "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+      },
+      {
+        "label": "St Peter's Cemetery, Dalbeth: interments in Section 3A, lair 99 (email from Archdiocese of Glasgow Estates) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ],
     "also_known_as": "Terrance Cole",
@@ -806,7 +828,9 @@
         "address": "Garnkirk",
         "source": "Dalbeth lair 99 deed"
       }
-    ]
+    ],
+    "burial_date": "30 December 1889",
+    "burial_plot": "Lair 99, Western Division, section 3A"
   },
   {
     "id": 184,
@@ -849,14 +873,14 @@
     "date_of_birth": "About 1834",
     "place_of_birth": "Ireland",
     "baptism": "",
-    "living": "Unknown",
-    "date_of_death": "",
+    "living": "Deceased",
+    "date_of_death": "December 1899 (buried 7 Dec 1899)",
     "place_of_death": "",
     "cause_of_death": "",
-    "place_of_burial": "",
+    "place_of_burial": "St Peter's Cemetery, Dalbeth, Glasgow",
     "occupation": "",
     "death_informant": "",
-    "notes": "Maiden name Ferns is possible: it comes from an online family tree, believed authentic but not yet confirmed by a record. The 1881 census names her only as Ann Cole.",
+    "notes": "Maiden name Ferns is possible: it comes from an online family tree, believed authentic but not yet confirmed by a record. The 1881 census names her only as Ann Cole. Buried in the family lair at Dalbeth on 7 December 1899, aged 64.",
     "mother": "",
     "father": "",
     "spouse": 52,
@@ -880,8 +904,14 @@
       {
         "label": "Online family tree (maiden name Ferns, possible)",
         "url": ""
+      },
+      {
+        "label": "St Peter's Cemetery, Dalbeth: interments in Section 3A, lair 99 (email from Archdiocese of Glasgow Estates) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
-    ]
+    ],
+    "burial_date": "7 December 1899",
+    "burial_plot": "Lair 99, Western Division, section 3A"
   },
   {
     "id": 104,
@@ -1097,7 +1127,7 @@
     "place_of_burial": "Lanarkshire, Airdrie(Saint Joseph) Cemetery, Scotland",
     "occupation": "Miner: coal miner brusher (1921)",
     "death_informant": "",
-    "notes": "Died at Bedlay Colliery, Annathill, aged 41. Gravestone at Airdrie (St Joseph's) Cemetery. No death certificate seen yet; the cause of death is from family knowledge (James Grant). The 1911 and 1921 censuses give his birthplace as Kirkintilloch, Dunbartonshire; other information gives Condorrat. Aged 20 years 7 months in June 1921, so born about Nov 1900. Signed as \"James Grant Jr.\" when he registered his son James's birth in October 1927.",
+    "notes": "Died at Bedlay Colliery, Annathill, aged 41. Gravestone at Airdrie (St Joseph's) Cemetery. No death certificate seen yet; the cause of death is from family knowledge (James Grant). The 1911 and 1921 censuses give his birthplace as Kirkintilloch, Dunbartonshire; other information gives Condorrat. Aged 20 years 7 months in June 1921, so born about Nov 1900. Signed as \"James Grant Jr.\" when he registered his son James's birth in October 1927. At his marriage in July 1927 he was 26, a coal miner and a bachelor; his parents were given as James Grant, coal miner, and Mary Grant, maiden surname Boyle.",
     "mother": 99,
     "father": 76,
     "spouse": 133,
@@ -1126,9 +1156,23 @@
       {
         "label": "Marriage date and place from son James's birth register extract, New Monkland 1927 no. 922 (James Grant Helen Byrne folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTXpUAAAAAAQDDdaAMG11EWZYqXB8uik8?e=we5HDi"
+      },
+      {
+        "label": "Marriage of James Grant and Annie McDonald McCairney, 29 Jul 1927, St Joseph's Church, Glenboig; New Monkland, registered at Airdrie 1 Aug 1927 (extract) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ],
-    "marriage_place": "New Monkland, Lanarkshire"
+    "marriage_place": "St Joseph's RC Church, Glenboig, Lanarkshire (after publication)",
+    "marriage_officiant": "Alexander Mackintosh, RC clergyman, St Joseph's, Glenboig",
+    "marriage_witnesses": "Paul Mc[Neill?] (surname hard to read), South Medrox, by Glenboig; Catherine McCairney, 66 Annathill, by Glenboig",
+    "marriage_registration": "Parish of New Monkland, County of Lanark, 1927, registered at Airdrie 1 Aug 1927 (registrar John E. Russell)",
+    "residences": [
+      {
+        "year": "1927",
+        "address": "48 Annathill, by Glenboig",
+        "source": "Marriage register"
+      }
+    ]
   },
   {
     "id": 76,
@@ -1584,6 +1628,10 @@
       {
         "label": "1901 Scotland census, Low Row, Garnkirk (household of James Cole) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "St Peter's Cemetery, Dalbeth: interments in Section 3A, lair 99 (email from Archdiocese of Glasgow Estates) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ],
     "baptism_place": "Shankill RC parish, Lurgan, Co Armagh",
@@ -1888,7 +1936,7 @@
     "place_of_burial": "Lanarkshire, Airdrie(Saint Joseph) Cemetery, Scotland",
     "occupation": "",
     "death_informant": "",
-    "notes": "Full name on her birth certificate: Annie McDonald McCairney. Born at 1.30 am at 62 Newtown Street, Kilsyth. In 1911, aged 1, she lived with her parents and sisters at 20 Parkfoot Street, Kilsyth.",
+    "notes": "Full name on her birth certificate: Annie McDonald McCairney. Born at 1.30 am at 62 Newtown Street, Kilsyth. In 1911, aged 1, she lived with her parents and sisters at 20 Parkfoot Street, Kilsyth. At her marriage in July 1927 she was 17 and a spinster; her parents were given as Felix McCairney, brusher in coal mine, and Mary McCairney, maiden surname Hunter.",
     "mother": 109,
     "father": 137,
     "spouse": 79,
@@ -1909,6 +1957,11 @@
         "year": "1911",
         "address": "20 Parkfoot Street, Kilsyth",
         "source": "1911 census"
+      },
+      {
+        "year": "1927",
+        "address": "66 Annathill, by Glenboig",
+        "source": "Marriage register"
       }
     ],
     "sources": [
@@ -1923,9 +1976,16 @@
       {
         "label": "Marriage date and place from son James's birth register extract, New Monkland 1927 no. 922 (James Grant Helen Byrne folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTXpUAAAAAAQDDdaAMG11EWZYqXB8uik8?e=we5HDi"
+      },
+      {
+        "label": "Marriage of James Grant and Annie McDonald McCairney, 29 Jul 1927, St Joseph's Church, Glenboig; New Monkland, registered at Airdrie 1 Aug 1927 (extract) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ],
-    "marriage_place": "New Monkland, Lanarkshire"
+    "marriage_place": "St Joseph's RC Church, Glenboig, Lanarkshire (after publication)",
+    "marriage_officiant": "Alexander Mackintosh, RC clergyman, St Joseph's, Glenboig",
+    "marriage_witnesses": "Paul Mc[Neill?] (surname hard to read), South Medrox, by Glenboig; Catherine McCairney, 66 Annathill, by Glenboig",
+    "marriage_registration": "Parish of New Monkland, County of Lanark, 1927, registered at Airdrie 1 Aug 1927 (registrar John E. Russell)"
   },
   {
     "id": 137,
@@ -1941,7 +2001,7 @@
     "place_of_death": "Cadder eastern",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "Miner (Coal)",
+    "occupation": "Miner (Coal); Brusher in coal mine (1927)",
     "death_informant": "",
     "notes": "The 1911 census gives his birthplace as Kilsyth, Stirlingshire (the site has Campsie). Coal miner for about 59 years: he received a National Coal Board certificate for long and meritorious service (59 years), signed by Lord Hyndley, NCB chairman 1946-1951. He registered his mother-in-law Mary Hunter's death in 1920.",
     "mother": 194,
@@ -1976,6 +2036,10 @@
       {
         "label": "Death of Mary Hunter (née McMahon), 31 Jan 1920, Kilsyth (483/17) (ScotlandsPeople) (James Grant and Annie McCairney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+      },
+      {
+        "label": "Marriage of James Grant and Annie McDonald McCairney, 29 Jul 1927, St Joseph's Church, Glenboig; New Monkland, registered at Airdrie 1 Aug 1927 (extract) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ]
   },
@@ -2289,7 +2353,7 @@
     "first_name": "William",
     "last_name": "Nugent",
     "married_name": "",
-    "date_of_birth": "",
+    "date_of_birth": "1809 (family tree)",
     "place_of_birth": "",
     "baptism": "",
     "living": "Deceased",
@@ -2316,6 +2380,10 @@
       {
         "label": "Marriage of John Saunders and Catherine Byrne, 16 May 1884, RC chapel Dunlavin; Dunlavin district, Baltinglass union, entry 68 (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTy0YAAAAAAYBS5WRsKGEoaHaxWBYmbn4?e=XpszVt"
+      },
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshot) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ]
   },
@@ -4561,11 +4629,11 @@
   {
     "id": 74,
     "gender": "M",
-    "first_name": "Felix",
+    "first_name": "Felix McCairney",
     "last_name": "Grant",
     "married_name": "",
-    "date_of_birth": "",
-    "place_of_birth": "Glenboig, North Lanarkshire, Scotland, United Kingdom",
+    "date_of_birth": "1st January 1937",
+    "place_of_birth": "62 Annathill, Glenboig, Lanarkshire, Scotland",
     "baptism": "",
     "living": "Unknown",
     "date_of_death": "",
@@ -4574,7 +4642,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Dads brother",
+    "notes": "Dads brother. Born at 9.45 am. Father James Grant, coal miner (brusher); mother Annie McDonald Grant, maiden surname McCairney.",
     "mother": 133,
     "father": 79,
     "spouse": 200,
@@ -4582,7 +4650,14 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "felix-grant-74"
+    "slug": "felix-grant-74",
+    "birth_registration": "New Monkland district, County of Lanark, 1937, entry 20, registered at Airdrie 8 Jan 1937 (informant his father)",
+    "sources": [
+      {
+        "label": "Birth of Felix McCairney Grant, 1 Jan 1937, 62 Annathill, Glenboig; New Monkland 1937, entry 20 (extract issued 12 Jan 2012) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
+      }
+    ]
   },
   {
     "id": 85,
@@ -5688,7 +5763,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "In the 1911 census as Kate, aged 2, born Kilsyth, at 20 Parkfoot Street, Kilsyth, with her parents. Living in Jedburgh in 1953 (Grant/Byrne wedding photo list).",
+    "notes": "In the 1911 census as Kate, aged 2, born Kilsyth, at 20 Parkfoot Street, Kilsyth, with her parents. Living in Jedburgh in 1953 (Grant/Byrne wedding photo list). Probably the Catherine McCairney of 66 Annathill, by Glenboig, who witnessed her sister Annie's marriage in July 1927.",
     "mother": 109,
     "father": 137,
     "spouse": "",
@@ -5712,6 +5787,10 @@
       {
         "label": "Wedding Photograph list, Grant/Byrne wedding 1953 (James Grant Helen Byrne folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTXpUAAAAAAQDDdaAMG11EWZYqXB8uik8?e=we5HDi"
+      },
+      {
+        "label": "Marriage of James Grant and Annie McDonald McCairney, 29 Jul 1927, St Joseph's Church, Glenboig; New Monkland, registered at Airdrie 1 Aug 1927 (extract) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ]
   },
@@ -8874,7 +8953,7 @@
     "first_name": "Michael",
     "last_name": "Byrne",
     "married_name": "",
-    "date_of_birth": "",
+    "date_of_birth": "1809 (family tree)",
     "place_of_birth": "",
     "baptism": "",
     "living": "Unknown",
@@ -8897,6 +8976,10 @@
       {
         "label": "James Grant's Ancestry tree export, Feb 2026 (source of this fact unknown) (Byrne Family Tree Downloads, Byrne folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshot) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ]
   },
@@ -8906,7 +8989,7 @@
     "first_name": "Elizabeth",
     "last_name": "Byrne",
     "married_name": "",
-    "date_of_birth": "",
+    "date_of_birth": "1811 (family tree)",
     "place_of_birth": "",
     "baptism": "",
     "living": "Unknown",
@@ -8929,6 +9012,10 @@
       {
         "label": "James Grant's Ancestry tree export, Feb 2026 (source of this fact unknown) (Byrne Family Tree Downloads, Byrne folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshot) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
       }
     ]
   },
@@ -9403,5 +9490,137 @@
     "outlier": "Yes",
     "photo": "",
     "slug": "terence-cole-268"
+  },
+  {
+    "id": 269,
+    "gender": "M",
+    "first_name": "John",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "About September-October 1892 (from age at burial)",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "January 1897 (buried 7 Jan 1897)",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "St Peter's Cemetery, Dalbeth, Glasgow",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Buried in the Cole family lair at Dalbeth on 7 January 1897, aged 4 years 3 months. Probably a child of James Cole and Ellen (Helen) Kinney, who lived at Low Row, Garnkirk at the time; not yet confirmed by a birth or death record.",
+    "mother": 117,
+    "father": 45,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "burial_date": "7 January 1897",
+    "burial_plot": "Lair 99, Western Division, section 3A",
+    "sources": [
+      {
+        "label": "St Peter's Cemetery, Dalbeth: interments in Section 3A, lair 99 (email from Archdiocese of Glasgow Estates) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
+      }
+    ],
+    "slug": "john-cole-269"
+  },
+  {
+    "id": 270,
+    "gender": "F",
+    "first_name": "Catherine",
+    "last_name": "Cole",
+    "married_name": "",
+    "date_of_birth": "About 1901 (from age at burial)",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "December 1918 (buried 24 Dec 1918)",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "St Peter's Cemetery, Dalbeth, Glasgow",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Buried in the Cole family lair at Dalbeth on 24 December 1918, aged 17. Probably a child of James Cole and Ellen (Helen) Kinney; not yet confirmed by a birth or death record.",
+    "mother": 117,
+    "father": 45,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "burial_date": "24 December 1918",
+    "burial_plot": "Lair 99, Western Division, section 3A",
+    "sources": [
+      {
+        "label": "St Peter's Cemetery, Dalbeth: interments in Section 3A, lair 99 (email from Archdiocese of Glasgow Estates) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
+      }
+    ],
+    "slug": "catherine-cole-270"
+  },
+  {
+    "id": 271,
+    "gender": "M",
+    "first_name": "Henry",
+    "last_name": "Byrne",
+    "married_name": "",
+    "date_of_birth": "1814 (family tree)",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible child of Thomas and Bridget Byrne, and so a possible brother or sister of Patrick (b. about 1821-1823). From Danielle Meadows' Ancestry tree only (born 1814); no record found yet.",
+    "mother": 15,
+    "father": 34,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "sources": [
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshot) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
+      }
+    ],
+    "slug": "henry-byrne-271"
+  },
+  {
+    "id": 272,
+    "gender": "F",
+    "first_name": "Bridget",
+    "last_name": "Byrne",
+    "married_name": "",
+    "date_of_birth": "1822 (family tree)",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Possible child of Thomas and Bridget Byrne, and so a possible brother or sister of Patrick (b. about 1821-1823). From Danielle Meadows' Ancestry tree only (born 1822); no record found yet.",
+    "mother": 15,
+    "father": 34,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "sources": [
+      {
+        "label": "Danielle Meadows' Ancestry tree (screenshot) (Claude Check folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
+      }
+    ],
+    "slug": "bridget-byrne-272"
   }
 ]
