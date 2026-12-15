@@ -24,5 +24,6 @@ Added only to records that have something to say (like `sources`), so most recor
 | `also_known_as` | Additional records; also searched on the home page | `"Sister Bridie; Bridget Byrne"` |
 | `religion` | Additional records | `"Roman Catholic"` |
 | `residences` (array) | Residences list | `[{ "year": "1911", "address": "Dunlavin Lower, Co Wicklow", "source": "1911 census" }]` |
+| `follow_up` (array of text) | "To follow up" list, after residences | `["Check the Tithe Applotment Books for Tober"]` |
 
 `marriage_*` fields live on both spouses' records (the data has no separate marriage table).

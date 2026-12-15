@@ -95,8 +95,11 @@ const extraFacts = [
   { label: 'Death registration', value: text(person.death_registration) },
 ].filter((f) => f.value);
 
+// Optional research to-do list; blank entries are skipped.
+const followUp = (Array.isArray(person.follow_up) ? person.follow_up : []).map(text).filter(Boolean);
+
 const hasDetails =
-  person.cause_of_death || deathInformantRaw || person.notes || extraFacts.length > 0 || residences.length > 0;
+  person.cause_of_death || deathInformantRaw || person.notes || extraFacts.length > 0 || residences.length > 0 || followUp.length > 0;
 
 // Optional field; tolerate missing or half-filled entries so an AI-Editor slip doesn't break the build.
 const sources = (Array.isArray(person.sources) ? person.sources : []).filter(
@@ -245,6 +248,14 @@ const sources = (Array.isArray(person.sources) ? person.sources : []).filter(
                     {text(r.source) && <span class="fact-sub"> ({text(r.source)})</span>}
                   </li>
                 ))}
+              </ul>
+            </>
+          )}
+          {followUp.length > 0 && (
+            <>
+              <p class="bio-para"><strong>To follow up:</strong></p>
+              <ul class="sources-list">
+                {followUp.map((item) => <li>{item}</li>)}
               </ul>
             </>
           )}
