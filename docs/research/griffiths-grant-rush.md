@@ -41,8 +41,25 @@ Other clues: Rose Rush and Ellen Rush were baptism sponsors at Kilcoo in 1834-35
 | Letalian | 45 (and 44 jointly) | Peter Grant | House, office and land | 3-1-0 | Catherine O'Connor | |
 | Fofannyreagh | 2A-B | Felix Grant | House and land | 8-1-0 | Earl of Roden | Probably #75 (James: "a good bet"); on site as probable |
 | Fofannyreagh | 2C | Mary Grant | House and land | 0-3-20 | Earl of Roden | Adjoins Felix's lot |
-| Tullyree (Kilcoo) | | James Grant | | | Earl Annesley | Possibly James #77; Findmypast |
+| Tullyree (Kilcoo) | 7b | James Grant | House, office and small garden | | Earl Annesley | Possibly James #77; see Tullyree below |
+| Tullyree (Kilcoo) | 7c, 23A-B | Patrick Grant | House, office and small garden (7c); land (23A-B) | 4-3-25 (23A-B) | Earl Annesley | Not on site; see Tullyree below |
 | Ballymaglave North (Magheradrool) | | James Grant | | | John McKey | Possibly James #77; not Kilcoo |
+
+## Tullyree, Kilcoo parish (pp.125-126)
+
+From page images James sent on 16 Dec 2026. Lessor Earl Annesley throughout. Values are rateable annual valuation.
+
+| Lot | Holder | Description | Area | Land | Buildings | Total |
+|---|---|---|---|---|---|---|
+| 7b (p.125) | James Grant | House, office and small garden | (bracketed with 7a, unclear) | (unclear) | 15s | (unclear) |
+| 7c (p.125) | Patrick Grant | House, office and small garden | | | 5s | 5s |
+| 23A (p.126) | Patrick Grant | Land | 1-1-0 | 10s | | |
+| 23B (p.126) | Patrick Grant | Land | 3-2-25 | £2 0s | | £2 10s (23A-B) |
+
+James and Patrick lived side by side in small houses in the village, with Patrick also farming about 4¾ acres.
+James at 7b is a possible match for James #77 (not proven). The Tullyree Patrick is not on the site; he could be a son
+of Patrick Grant of Fofany #274 (died Oct 1862) and a brother of Felix #75, or a different family. He is probably not
+the Patrick Grant of Letalian lot 19 (about 17 acres). This is on the follow-up lists of #75 and #274.
 
 ## Maps for the photo gallery
 
