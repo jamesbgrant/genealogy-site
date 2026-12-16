@@ -1,0 +1,82 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import seo from '../data/seo.json';
+import page from '../data/follow-up.json';
+import people from '../data/people.json';
+import { displayName } from '../lib/people.js';
+
+const text = (v) => String(v ?? '').trim();
+const general = (Array.isArray(page.general) ? page.general : []).map(text).filter(Boolean);
+
+// Built from each person's follow_up list so the master list can't drift from their pages.
+const byPerson = people
+  .map((p) => ({
+    person: p,
+    items: (Array.isArray(p.follow_up) ? p.follow_up : []).map(text).filter(Boolean),
+  }))
+  .filter((e) => e.items.length > 0)
+  .sort(
+    (a, b) =>
+      text(a.person.last_name).localeCompare(text(b.person.last_name)) || a.person.id - b.person.id
+  );
+---
+
+<Layout title={seo.follow_up.title} description={seo.follow_up.description}>
+  <Header />
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">{page.hero.eyebrow}</p>
+        <h1>{page.hero.heading}</h1>
+        <p class="lede">{page.hero.lede}</p>
+      </div>
+    </section>
+
+    {general.length > 0 && (
+      <section class="section section-alt">
+        <div class="container narrow">
+          <h2>{page.general_heading}</h2>
+          <ul class="fu-list">
+            {general.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    {byPerson.length > 0 && (
+      <section class="section">
+        <div class="container narrow">
+          <h2>{page.people_heading}</h2>
+          {byPerson.map(({ person, items }) => (
+            <div class="fu-person">
+              <h3><a href={`/people/${person.slug}`}>{displayName(person)} #{person.id}</a></h3>
+              <ul class="fu-list">
+                {items.map((item) => <li>{item}</li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .fu-list {
+    font-size: 17px;
+    line-height: 1.6;
+    padding-left: 1.2em;
+  }
+  .fu-list li {
+    margin-bottom: 0.5em;
+  }
+  .fu-person {
+    margin-top: 1.5em;
+  }
+  .fu-person h3 {
+    margin-bottom: 0.3em;
+  }
+</style>
