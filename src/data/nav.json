@@ -1,5 +1,6 @@
 [
   { "label": "Home", "href": "/" },
   { "label": "About", "href": "/about" },
+  { "label": "Follow up", "href": "/follow-up" },
   { "label": "Contact", "href": "/contact" }
 ]

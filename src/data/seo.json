@@ -10,5 +10,9 @@
   "contact": {
     "title": "Contact | Genealogy Site",
     "description": "Get in touch about this family history project."
+  },
+  "follow_up": {
+    "title": "Follow-up list | Genealogy Site",
+    "description": "Research still to do on the Byrne and Grant families."
   }
 }
