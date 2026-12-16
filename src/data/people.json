@@ -6089,7 +6089,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "In the 1911 census as Mary, aged 8, born Kilsyth, at 20 Parkfoot Street, Kilsyth, with her parents. Mother of Terry Reilly and Phil Reilly (James Grant), so she was a Reilly by marriage; the 1953 wedding photo list also names \"Mary Reilly's husband - Mr Cowie\". Her son Phil was a witness at his cousin James Grant #78's wedding in 1953. Sadie (Sarah) Foley, née Reilly #277, was a sister of Terry and Felix McCairney Reilly (James Grant), so probably also her daughter.",
+    "notes": "In the 1911 census as Mary, aged 8, born Kilsyth, at 20 Parkfoot Street, Kilsyth, with her parents. Mother of Terry Reilly and Phil Reilly (James Grant), so she was a Reilly by marriage; the 1953 wedding photo list also names \"Mary Reilly's husband - Mr Cowie\". Her son Phil was a witness at his cousin James Grant #78's wedding in 1953. Her Reilly children: Terry #279, Felix McCairney (\"Phil\") #281, Mary #282 and Sadie (Sarah) Foley #277 (James Grant).",
     "mother": 109,
     "father": 137,
     "spouse": "",
@@ -6132,10 +6132,10 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "In the 1911 census as Sarah, aged 6, born Kilsyth, at 20 Parkfoot Street, Kilsyth, with her parents. Married Jim Atkinson (James Grant).",
+    "notes": "In the 1911 census as Sarah, aged 6, born Kilsyth, at 20 Parkfoot Street, Kilsyth, with her parents. Married Jim Atkinson #278 (James Grant).",
     "mother": 109,
     "father": 137,
-    "spouse": "",
+    "spouse": 278,
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
@@ -10098,7 +10098,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Known as Sadie. Sister of Terry Reilly, Felix McCairney Reilly and Mary Reilly (James Grant). Her mother was probably Mary McCairney #141, who is recorded as the mother of Terry and Phil (Felix) Reilly, which would make Sadie a first cousin of James Grant #78.",
+    "notes": "Known as Sadie. Sister of Terry #279, Felix McCairney #281 and Mary #282 Reilly (James Grant). Her mother was probably Mary McCairney #141, who is recorded as the mother of Terry and Phil (Felix) Reilly, which would make Sadie a first cousin of James Grant #78.",
     "mother": 141,
     "father": "",
     "spouse": "",
@@ -10109,8 +10109,7 @@
     "slug": "sarah-reilly-277",
     "also_known_as": "Sadie Foley",
     "follow_up": [
-      "Her father (a Reilly), her husband (Foley) and her dates.",
-      "Add her brothers Terry and Felix McCairney Reilly and her sister Mary Reilly (James says Mary died in the 1950s or 1960s)?"
+      "Her father (a Reilly), her husband (Foley) and her dates."
     ],
     "sources": [
       {
@@ -10118,5 +10117,157 @@
         "url": "https://1drv.ms/f/c/53d864922557e561/IgCj_L25We9ZT7MOpvartTrCAeZyE2ystDJpfnAERMd4BNU?e=bTfO1r"
       }
     ]
+  },
+  {
+    "id": 278,
+    "gender": "M",
+    "first_name": "Jim",
+    "last_name": "Atkinson",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Husband of Sarah McCairney #143 (James Grant).",
+    "mother": "",
+    "father": "",
+    "spouse": 143,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "jim-atkinson-278",
+    "sources": [
+      {
+        "label": "Photos IMG_0552 and IMG_0553, left to right: Helen Grant, Anne Nimmo, Sarah Atkinson (née McCairney), Marian McCready, Jim Atkinson, Felix McCairney, Julia Reilly and Terry Reilly (Photos from Ancestry folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgCj_L25We9ZT7MOpvartTrCAeZyE2ystDJpfnAERMd4BNU?e=bTfO1r"
+      }
+    ]
+  },
+  {
+    "id": 279,
+    "gender": "M",
+    "first_name": "Terry",
+    "last_name": "Reilly",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Son of Mary McCairney #141; brother of Sadie Foley #277, Felix McCairney Reilly #281 and Mary Reilly #282. First cousin of James Grant #78 (James Grant).",
+    "mother": 141,
+    "father": "",
+    "spouse": 280,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "terry-reilly-279",
+    "sources": [
+      {
+        "label": "Photos IMG_0552 and IMG_0553, left to right: Helen Grant, Anne Nimmo, Sarah Atkinson (née McCairney), Marian McCready, Jim Atkinson, Felix McCairney, Julia Reilly and Terry Reilly (Photos from Ancestry folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgCj_L25We9ZT7MOpvartTrCAeZyE2ystDJpfnAERMd4BNU?e=bTfO1r"
+      }
+    ],
+    "follow_up": [
+      "His father (a Reilly), dates, and Julia's maiden name."
+    ]
+  },
+  {
+    "id": 280,
+    "gender": "F",
+    "first_name": "Julia",
+    "last_name": "",
+    "married_name": "Reilly",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Wife of Terry Reilly #279; maiden name unknown (James Grant).",
+    "mother": "",
+    "father": "",
+    "spouse": 279,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "julia-reilly-280",
+    "sources": [
+      {
+        "label": "Photos IMG_0552 and IMG_0553, left to right: Helen Grant, Anne Nimmo, Sarah Atkinson (née McCairney), Marian McCready, Jim Atkinson, Felix McCairney, Julia Reilly and Terry Reilly (Photos from Ancestry folder)",
+        "url": "https://1drv.ms/f/c/53d864922557e561/IgCj_L25We9ZT7MOpvartTrCAeZyE2ystDJpfnAERMd4BNU?e=bTfO1r"
+      }
+    ]
+  },
+  {
+    "id": 281,
+    "gender": "M",
+    "first_name": "Felix McCairney",
+    "last_name": "Reilly",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Son of Mary McCairney #141; brother of Terry #279, Sadie #277 and Mary #282 (James Grant). Probably the \"Phil Reilly\" who was a witness at his cousin James Grant #78's wedding in 1953.",
+    "mother": 141,
+    "father": "",
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "felix-mccairney-reilly-281",
+    "also_known_as": "Phil Reilly"
+  },
+  {
+    "id": 282,
+    "gender": "F",
+    "first_name": "Mary",
+    "last_name": "Reilly",
+    "married_name": "",
+    "date_of_birth": "",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Daughter of Mary McCairney #141; sister of Terry #279, Felix #281 and Sadie #277. Died in the 1950s or 1960s (James Grant).",
+    "mother": 141,
+    "father": "",
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "mary-reilly-282"
   }
 ]
