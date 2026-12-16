@@ -1529,9 +1529,9 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Lived at Letalian townland, Kilcoo parish, Co Down, where his sons Laurence (1835), Edward (1836) and James (1837) were baptised. Griffith's Valuation (Kilcoo parish, c.1863) lists Felix Grant at Letalian lot 3: house, office and land, about 5½ acres, leased from Catherine O'Connor. Probably the same man (James thinks it a good bet, not proven): Griffith's also lists a Felix Grant in Fofannyreagh, the next townland in Kilcoo parish, at lots 2A-2B (house and land, about 8¼ acres, leased from the Earl of Roden), with a Mary Grant holding the adjoining lot 2C (house and land, under an acre). It could still be a relative or a different Felix. Possible deaths (civil index only, no certificates seen): Kilkeel district 1867, aged 86 (vol. 1 p. 483); Newry district 1870, aged 75 (vol. 6 p. 593); Newry district 1875, aged 65 (vol. 1 p. 798). Letalian was in Kilkeel district. Possibly the Felix Grant of Edenmore who took the Catholic qualification oath at Rathfriland sessions in 1796, or that man's son; not proven. He is not the Felix Grant, a bachelor, who married Mary (or Margaret) Grant at Newry RC parish on 7 May 1852: by then this Felix had been having children with Mary Rush since 1834. The 1852 Newry marriage (7 May 1852, Newry RC, civil and church records): Felix Grant, bachelor, father's surname Grant, witness Hugh Grant; bride Mary Grant (Margaret in the Findmypast index), spinster, father's surname Grant, witness Ellen Collins. This couple may be relatives of Felix #75 (both from Newry, Co Down), but the link is not proven. A James Grant, born about 1802, died in October 1877 aged 75 and was buried in Newry Old Chapel (St Mary's) RC cemetery, plot Old C 415 (Find a Grave memorial 169467802). He is of an age to be Felix's brother, or the father of the 1852 Newry Felix, but no link is proven; his civil death record (Newry district, late 1877) would name the informant.",
-    "mother": "",
-    "father": "",
+    "notes": "Lived at Letalian townland, Kilcoo parish, Co Down, where his sons Laurence (1835), Edward (1836) and James (1837) were baptised. Griffith's Valuation (Kilcoo parish, c.1863) lists Felix Grant at Letalian lot 3: house, office and land, about 5½ acres, leased from Catherine O'Connor. Probably the same man (James thinks it a good bet, not proven): Griffith's also lists a Felix Grant in Fofannyreagh, the next townland in Kilcoo parish, at lots 2A-2B (house and land, about 8¼ acres, leased from the Earl of Roden), with a Mary Grant holding the adjoining lot 2C (house and land, under an acre). It could still be a relative or a different Felix. Possible deaths (civil index only, no certificates seen): Kilkeel district 1867, aged 86 (vol. 1 p. 483); Newry district 1870, aged 75 (vol. 6 p. 593); Newry district 1875, aged 65 (vol. 1 p. 798). Letalian was in Kilkeel district. Possibly the Felix Grant of Edenmore who took the Catholic qualification oath at Rathfriland sessions in 1796, or that man's son; not proven. He is not the Felix Grant, a bachelor, who married Mary (or Margaret) Grant at Newry RC parish on 7 May 1852: by then this Felix had been having children with Mary Rush since 1834. The 1852 Newry marriage (7 May 1852, Newry RC, civil and church records): Felix Grant, bachelor, father's surname Grant, witness Hugh Grant; bride Mary Grant (Margaret in the Findmypast index), spinster, father's surname Grant, witness Ellen Collins. This couple may be relatives of Felix #75 (both from Newry, Co Down), but the link is not proven. A James Grant, born about 1802, died in October 1877 aged 75 and was buried in Newry Old Chapel (St Mary's) RC cemetery, plot Old C 415 (Find a Grave memorial 169467802). He is of an age to be Felix's brother, or the father of the 1852 Newry Felix, but no link is proven; his civil death record (Newry district, late 1877) would name the informant. Possibly the son of Patrick Grant of Fofany (about 1781 to 1862) and his wife Rose (about 1786 to 1854), from their gravestone in Kilcoo churchyard; not proven. If so, the Newry 1875 death (aged 65) fits best; the Kilkeel 1867 death (aged 86) is of Patrick's generation, and the Newry 1870 death (aged 75) would make Felix too old to be Rose's son.",
+    "mother": 275,
+    "father": 274,
     "spouse": 202,
     "spouse_2": "One spouse only",
     "marriage_date": "",
@@ -1578,11 +1578,16 @@
       {
         "label": "Find a Grave memorial 169467802, James Grant, 1802 to Oct 1877, Newry Old Chapel RC cemetery (possible relative) (James's upload)",
         "url": "https://www.findagrave.com/memorial/169467802"
+      },
+      {
+        "label": "Gravestone, Kilcoo churchyard, Co Down: Patrick Grant, Fofany, d. 4 Oct 1862 aged 81, and his wife Rose, d. 7 Aug 1854 aged 68 (mason Emerson, Newry) (James's photo, Oct 2023)",
+        "url": ""
       }
     ],
     "follow_up": [
       "Get the civil death record of James Grant, died October 1877 at Newry, born about 1802 (Find a Grave 169467802), to see the informant and whether he links to this family.",
-      "Why was the 1874 Newry birth of James, son of Bernard Grant, saved in the files? Find how it connects."
+      "Why was the 1874 Newry birth of James, son of Bernard Grant, saved in the files? Find how it connects.",
+      "Search the Kilcoo RC baptisms for a Felix Grant born about 1805-1810, son of Patrick and Rose Grant, to confirm or rule out Patrick and Rose of Fofany as his parents."
     ]
   },
   {
@@ -9871,5 +9876,69 @@
       "Look for her civil marriage or death after 1864; it would name her father."
     ],
     "residences": []
+  },
+  {
+    "id": 274,
+    "gender": "M",
+    "first_name": "Patrick",
+    "last_name": "Grant",
+    "married_name": "",
+    "date_of_birth": "About 1781",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "4th October 1862",
+    "place_of_death": "Probably Fofanny, Kilcoo parish, Co Down, Ireland",
+    "cause_of_death": "",
+    "place_of_burial": "Kilcoo churchyard, Co Down, Ireland",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Of Fofany (Fofannyreagh or Fofannybane townland), Kilcoo parish, Co Down. Known from his gravestone in Kilcoo churchyard, which gives his death on 4 October 1862 aged 81 and names his wife Rose. Both deaths were before civil registration began in 1864, so there are no State death records. Possible parents of Felix Grant #75, not proven. For: Griffith's Valuation (Kilcoo, printed 1863) shows a Felix Grant holding Fofannyreagh lots 2A-2B, with a Mary Grant on lot 2C, soon after Patrick's death in 1862, which looks like a son taking over his father's holding; the ages also fit a Felix born about 1805-1810. Against or unknown: none of Felix's known children is named Patrick or Rose, and his eldest known son was Laurence; Griffith's also lists another Patrick Grant at Letalian lot 19 in 1863.",
+    "mother": "",
+    "father": "",
+    "spouse": 275,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "No",
+    "photo": "",
+    "slug": "patrick-grant-274",
+    "sources": [
+      {
+        "label": "Gravestone, Kilcoo churchyard, Co Down: Patrick Grant, Fofany, d. 4 Oct 1862 aged 81, and his wife Rose, d. 7 Aug 1854 aged 68 (mason Emerson, Newry) (James's photo, Oct 2023)",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": 275,
+    "gender": "F",
+    "first_name": "Rose",
+    "last_name": "Unknown",
+    "married_name": "Grant",
+    "date_of_birth": "About 1786",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "7th August 1854",
+    "place_of_death": "Probably Fofanny, Kilcoo parish, Co Down, Ireland",
+    "cause_of_death": "",
+    "place_of_burial": "Kilcoo churchyard, Co Down, Ireland",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Wife of Patrick Grant of Fofany, Kilcoo parish, Co Down. Known from his gravestone in Kilcoo churchyard, which gives her death on 7 August 1854 aged 68. Her maiden name is not on the stone. A Rose Rush was a baptism sponsor at Kilcoo in 1834-35, but there is no evidence she is the same Rose. Both deaths were before civil registration began in 1864, so there are no State death records. Possible parents of Felix Grant #75, not proven. For: Griffith's Valuation (Kilcoo, printed 1863) shows a Felix Grant holding Fofannyreagh lots 2A-2B, with a Mary Grant on lot 2C, soon after Patrick's death in 1862, which looks like a son taking over his father's holding; the ages also fit a Felix born about 1805-1810. Against or unknown: none of Felix's known children is named Patrick or Rose, and his eldest known son was Laurence; Griffith's also lists another Patrick Grant at Letalian lot 19 in 1863.",
+    "mother": "",
+    "father": "",
+    "spouse": 274,
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "No",
+    "photo": "",
+    "slug": "rose-grant-275",
+    "sources": [
+      {
+        "label": "Gravestone, Kilcoo churchyard, Co Down: Patrick Grant, Fofany, d. 4 Oct 1862 aged 81, and his wife Rose, d. 7 Aug 1854 aged 68 (mason Emerson, Newry) (James's photo, Oct 2023)",
+        "url": ""
+      }
+    ]
   }
 ]
