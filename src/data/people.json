@@ -466,7 +466,7 @@
     "place_of_burial": "Hollywood Parish Cemetery, Hollywood, Co Wicklow",
     "occupation": "Fire clay miner (1893); Labourer (1899-1941); Farm Labourer",
     "death_informant": "Dr M St Roch, Occupier County Home",
-    "notes": "At his marriage in 1893 he was recorded as William Burns, a fire clay miner aged 24, living at Garnkirk, Cadder, and signed with his mark. His parents were given as Patrick Burns, farmer (deceased), and Catherine Burns (\"previously Brayne\", maiden surname Nugent). At his death in 1941 he was a widower, aged 77 (as recorded), a labourer from Dunlavin. Danielle Meadows' Ancestry tree gives his birth as 6 April and baptism as 8 April 1866; the civil register gives his birth as 26 April, and James's timeline gives the baptism as 28 April 1866 (sponsors read as Thomas Mcdorenh(?) and Mairee Done(?)). A William Byrne of Deer Park was confirmed on 12 June 1883 (confirmation name Patrick or Joseph); this may be him. The 1944 Rathdown death of a William Byrne aged 79 is someone else. The family gravestone at Hollywood gives his year as 1942; his death register says 3 July 1941. He was admitted to the County Home, Rathdrum, on 13 October 1939, discharged on 14 June 1940, readmitted on 31 July 1940, and died there on 3 July 1941.",
+    "notes": "At his marriage in 1893 he was recorded as William Burns, a fire clay miner aged 24, living at Garnkirk, Cadder, and signed with his mark. His parents were given as Patrick Burns, farmer (deceased), and Catherine Burns (\"previously Brayne\", maiden surname Nugent). At his death in 1941 he was a widower, aged 77 (as recorded), a labourer from Dunlavin. Danielle Meadows' Ancestry tree gives his birth as 6 April and baptism as 8 April 1866; the civil register gives his birth as 26 April, and James's timeline gives the baptism as 28 April 1866 (sponsors read as Thomas Mcdorenh(?) and Mairee Done(?)). A William Byrne of Deer Park was confirmed on 12 June 1883 (confirmation name Patrick or Joseph); this may be him. The 1944 Rathdown death of a William Byrne aged 79 is someone else. The family gravestone at Hollywood gives his year as 1942; his death register says 3 July 1941. He was admitted to the County Home, Rathdrum, on 13 October 1939, discharged on 14 June 1940, readmitted on 31 July 1940, and died there on 3 July 1941. In the 1901 Irish census he was a farm servant, aged 34, married, at house 25, Crehelp (Tober DED), in the household of Teresa Leigh, a widowed farmer. His wife Margaret and daughter Mary Josephine were then in Scotland, at Double Row, Cadder; all three were together at Dunlavin Lower in 1911.",
     "mother": 185,
     "father": 31,
     "spouse": 169,
@@ -485,6 +485,11 @@
         "year": "1899",
         "address": "Upper Crehelp, Co Wicklow",
         "source": "Daughter Mary Josephine's birth register"
+      },
+      {
+        "year": "1901",
+        "address": "House 25, Crehelp, Tober DED, Co Wicklow (farm servant in the Leigh household)",
+        "source": "1901 census"
       },
       {
         "year": "1902",
@@ -536,6 +541,10 @@
       {
         "label": "James's Byrne timeline (Miscellaneous or Check, Byrne folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "1901 Census of Ireland, house 25, Crehelp, Tober DED, Co Wicklow (household of Teresa Leigh)",
+        "url": "http://www.census.nationalarchives.ie/pages/1901/Wicklow/Tober/Crehelp/1809083/"
       },
       {
         "label": "Family gravestone, St Kevin's churchyard, Hollywood, Co Wicklow (James Grant's photo, 2026)",
@@ -2366,7 +2375,7 @@
     "place_of_burial": "",
     "occupation": "Servant (1864); Farmer (1884-1920)",
     "death_informant": "Peter Byrne (his mark), son, present at death",
-    "notes": "A servant at Slievecorragh (written \"Sligh Corr\" / \"Sleighcorr\") when she married Patrick Byrne, a widower, in January 1864. Her parents were William Nugent, farmer, and Bridget (Gulielmi et Brigidae in the church register). Widowed in December 1879, she married John Saunders, a bachelor farmer of Sandyhills, at Dunlavin on 16 May 1884; both signed by mark. By 1911 she was again a widow, farming at Sandyhills, with her son Peter's family living with her. Her age was 21 in 1864 (family tree), 69 in 1911 and 77 at her death, so she was born about 1842-1843. The Catherine Nugent baptised at Dunlavin on 8 October 1848 (parents Thomas Nugent and Sarah) is probably another girl.",
+    "notes": "A servant at Slievecorragh (written \"Sligh Corr\" / \"Sleighcorr\") when she married Patrick Byrne, a widower, in January 1864. Her parents were William Nugent, farmer, and Bridget (Gulielmi et Brigidae in the church register). Widowed in December 1879, she married John Saunders, a bachelor farmer of Sandyhills, at Dunlavin on 16 May 1884; both signed by mark. In 1901, aged 56 and a widow, she was farming at house 3, Sandyhills, with her son James Byrne (#239), 30, and her son Stephen Saunders (#276), 16. By 1911 she was still a widow, farming at Sandyhills, with her son Peter's family living with her. Her age was 21 in 1864 (family tree), 69 in 1911 and 77 at her death, so she was born about 1842-1843. The Catherine Nugent baptised at Dunlavin on 8 October 1848 (parents Thomas Nugent and Sarah) is probably another girl.",
     "mother": 184,
     "father": 186,
     "spouse": 31,
@@ -2397,6 +2406,11 @@
         "year": "1884",
         "address": "Sandyhills, Co Wicklow",
         "source": "Marriage register"
+      },
+      {
+        "year": "1901",
+        "address": "House 3, Sandyhills, Tober DED, Co Wicklow",
+        "source": "1901 census"
       },
       {
         "year": "1911",
@@ -2437,6 +2451,10 @@
       {
         "label": "Marriage of John Saunders and Catherine Byrne, 16 May 1884, RC chapel Dunlavin; Dunlavin district, Baltinglass union, 1884, entry 68 (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/i/c/53d864922557e561/IQAOG4RVkunrTq_01x7JMdKRAaxZt1uf6ZUUdiwSLaEjWyw?e=86UeVt"
+      },
+      {
+        "label": "1901 Census of Ireland, house 3, Sandyhills, Tober DED, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1901/Wicklow/Tober/Sandyhills/1809141/"
       }
     ]
   },
@@ -8709,9 +8727,9 @@
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Agricultural labourer (1901)",
     "death_informant": "",
-    "notes": "Son of Patrick Byrne and Catherine Nugent, per family notes and Danielle Meadows' Ancestry tree. Danielle's tree also has a William born 15 August 1871 at Tober, which may be a misreading of the same birth. The James Byrne, 34 (possibly 37; the figure is hard to read), farmer, at house 3 Sandyhills in 1911 (wife Bridget, born Co Cavan, married 1 year) lived next door to Catherine and may be him; his age is a couple of years off.",
+    "notes": "Son of Patrick Byrne and Catherine Nugent, per family notes and Danielle Meadows' Ancestry tree. Danielle's tree also has a William born 15 August 1871 at Tober, which may be a misreading of the same birth. In 1901 he was living with his mother, then Catherine Saunders, a widow, at house 3, Sandyhills, as her son James Byrne, aged 30, an agricultural labourer, unmarried, with his half-brother Stephen Saunders, 16. The James Byrne, 37 (the census index reads 37), farmer, at house 3 Sandyhills in 1911 (wife Bridget, born Co Cavan, married 1 year) lived next door to Catherine and is probably him, though his age is a few years off (he would have been 39).",
     "mother": 185,
     "father": 31,
     "spouse": "",
@@ -8728,6 +8746,17 @@
       {
         "label": "1911 Census of Ireland, household of James Byrne, house 3 (Byrne folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "1901 Census of Ireland, house 3, Sandyhills, Tober DED, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1901/Wicklow/Tober/Sandyhills/1809141/"
+      }
+    ],
+    "residences": [
+      {
+        "year": "1901",
+        "address": "House 3, Sandyhills, Tober DED, Co Wicklow",
+        "source": "1901 census"
       }
     ]
   },
@@ -9253,11 +9282,16 @@
       {
         "label": "Danielle Meadows' Ancestry tree (screenshot) (Claude Check folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBcmZJlgEupQYW8XTKszzSvAUTXjRJ_szWJCqBGAvuq5ws?e=JISOBd"
+      },
+      {
+        "label": "Griffith's Valuation, Tober parish, Friarhill, Elizabeth Byrne, lessor Charles P. Leslie, printed 1854",
+        "url": "https://griffiths.librariesireland.ie/search/name/results?surname=Byrne&county=WICKLOW&parish=TOBER"
       }
     ],
     "follow_up": [
       "Look for a civil marriage or death record for Eliza or Elizabeth Byrne after 1864 (Baltinglass or Naas districts) that names her father; a Thomas Byrne, farmer, would make her Patrick's sister.",
-      "Look for her baptism as a daughter of Thomas and Bridget Byrne (Dunlavin from 1815, Ballymore Eustace)."
+      "Look for her baptism as a daughter of Thomas and Bridget Byrne (Dunlavin from 1815, Ballymore Eustace).",
+      "Is the Elizabeth Byrne at Friarhill, Tober parish, in Griffith's Valuation (1854) the same woman as Eliza, the 1864 witness? The Valuation Office revision books for Friarhill could show when her name drops out, which may point to her death or move."
     ],
     "residences": [
       {
@@ -9965,6 +9999,49 @@
         "label": "Gravestone, Kilcoo churchyard, Co Down: Patrick Grant, Fofany, d. 4 Oct 1862 aged 81, and his wife Rose, d. 7 Aug 1854 aged 68 (mason Emerson, Newry) (James's photo, Oct 2023)",
         "url": ""
       }
+    ]
+  },
+  {
+    "id": 276,
+    "gender": "M",
+    "first_name": "Stephen",
+    "last_name": "Saunders",
+    "married_name": "",
+    "date_of_birth": "About 1884-1885 (from age 16 in 1901)",
+    "place_of_birth": "Co Wicklow, Ireland",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "Agricultural labourer (1901)",
+    "death_informant": "",
+    "notes": "In 1901, aged 16, he was living at house 3, Sandyhills, as a son of Catherine Saunders, a widowed farmer, with her son James Byrne, 30. He could read and write. He was probably the son of Catherine and John Saunders, who married in May 1884, making him a half-brother of the Byrne children. He is not with Catherine at Sandyhills in 1911.",
+    "mother": 185,
+    "father": 238,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "stephen-saunders-276",
+    "religion": "Roman Catholic",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "House 3, Sandyhills, Tober DED, Co Wicklow",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Census of Ireland, house 3, Sandyhills, Tober DED, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1901/Wicklow/Tober/Sandyhills/1809141/"
+      }
+    ],
+    "follow_up": [
+      "Find his birth (Dunlavin district, Baltinglass union, about 1884-1885) to confirm John Saunders as his father, and look for him after 1901."
     ]
   }
 ]
