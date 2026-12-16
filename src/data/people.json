@@ -2367,7 +2367,7 @@
     "place_of_burial": "",
     "occupation": "Servant (1864); Farmer (1884-1920)",
     "death_informant": "Peter Byrne (his mark), son, present at death",
-    "notes": "A servant at Slievecorragh (written \"Sligh Corr\" / \"Sleighcorr\") when she married Patrick Byrne, a widower, in January 1864. Her parents were William Nugent, farmer, and Bridget (Gulielmi et Brigidae in the church register). Widowed in December 1879, she married John Saunders, a bachelor farmer of Sandyhills, at Dunlavin on 16 May 1884; both signed by mark. By 1911 she was again a widow, farming at Sandyhills, with her son Peter's family living with her. Her age was 21 in 1864 (family tree), 69 in 1911 and 77 at her death, so she was born about 1842-1843. The Catherine Nugent baptised at Dunlavin on 8 October 1848 (parents Thomas Nugent and Sarah) is probably another girl.",
+    "notes": "A servant at Slievecorragh (written \"Sligh Corr\" / \"Sleighcorr\") when she married Patrick Byrne, a widower, in January 1864. Her parents were William Nugent, farmer, and Bridget (Gulielmi et Brigidae in the church register). Widowed in December 1879, she married John Saunders, a bachelor farmer of Sandyhills, at Dunlavin on 16 May 1884; both signed by mark. In 1901, aged 56 and a widow, she was farming at house 3, Sandyhills, with her son James Byrne (#239), 30, and her son Stephen Saunders (#276), 16. By 1911 she was still a widow, farming at Sandyhills, with her son Peter's family living with her. Her age was 21 in 1864 (family tree), 69 in 1911 and 77 at her death, so she was born about 1842-1843. The Catherine Nugent baptised at Dunlavin on 8 October 1848 (parents Thomas Nugent and Sarah) is probably another girl.",
     "mother": 184,
     "father": 186,
     "spouse": 31,
@@ -2398,6 +2398,11 @@
         "year": "1884",
         "address": "Sandyhills, Co Wicklow",
         "source": "Marriage register"
+      },
+      {
+        "year": "1901",
+        "address": "House 3, Sandyhills, Tober DED, Co Wicklow",
+        "source": "1901 census"
       },
       {
         "year": "1911",
@@ -2438,6 +2443,10 @@
       {
         "label": "Marriage of John Saunders and Catherine Byrne, 16 May 1884, RC chapel Dunlavin; Dunlavin district, Baltinglass union, 1884, entry 68 (Patrick Byrne and Catherine Nugent folder)",
         "url": "https://1drv.ms/i/c/53d864922557e561/IQAOG4RVkunrTq_01x7JMdKRAaxZt1uf6ZUUdiwSLaEjWyw?e=86UeVt"
+      },
+      {
+        "label": "1901 Census of Ireland, house 3, Sandyhills, Tober DED, Co Wicklow (household of Catherine Saunders)",
+        "url": "http://www.census.nationalarchives.ie/pages/1901/Wicklow/Tober/Sandyhills/1809141/"
       }
     ]
   },

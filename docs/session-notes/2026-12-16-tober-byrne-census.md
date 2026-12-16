@@ -11,5 +11,6 @@ Changes (James approved items 1-3):
 - #239 James Byrne: 1901 Sandyhills census as Catherine's son, aged 30.
 - #37 William Byrne: 1901 farm servant at house 25 Crehelp; James confirms he is his great-grandfather's entry.
 - #253 Elizabeth Byrne: Griffith's source and a Friarhill follow-up.
+- #185 Catherine: 1901 Sandyhills census note (James asked for it on her page too).
 
 Note: scripts/follow-up-docx.py and the /follow-up page are not on master, so the Word follow-up list was not regenerated here.
