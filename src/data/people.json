@@ -5654,7 +5654,7 @@
     "place_of_burial": "",
     "occupation": "Scholar",
     "death_informant": "",
-    "notes": "Children: Andrew (about 1896), James (about 1898), John (about 1899), Helen (1901) and Catherine (22 May 1908, Heathfield). The \"Katie Robertson, 51 Heathfield Sq\" who witnessed Mary Cole's 1928 marriage was probably her daughter.",
+    "notes": "Children: Andrew (about 1896), James (about 1898), John (about 1899), Helen (1901) and Catherine (22 May 1908, Heathfield). The \"Katie Robertson, 51 Heathfield Sq\" who witnessed Mary Cole's 1928 marriage was probably her daughter, later Mrs Long: see #283.",
     "mother": 131,
     "father": 118,
     "spouse": 231,
@@ -10144,9 +10144,9 @@
     "place_of_death": "",
     "cause_of_death": "",
     "place_of_burial": "",
-    "occupation": "",
+    "occupation": "Janitor at a bank",
     "death_informant": "",
-    "notes": "Husband of Sarah McCairney #143 (James Grant).",
+    "notes": "Husband of Sarah McCairney #143. Worked as a janitor at a bank (James Grant).",
     "mother": "",
     "father": "",
     "spouse": 143,
@@ -10281,5 +10281,44 @@
     "outlier": "Yes",
     "photo": "",
     "slug": "mary-reilly-282"
+  },
+  {
+    "id": 283,
+    "gender": "F",
+    "first_name": "Katie",
+    "last_name": "Robertson",
+    "married_name": "Long",
+    "date_of_birth": "22nd May 1908 (probable)",
+    "place_of_birth": "Heathfield, Chryston (probable)",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Known as Mrs Long after her marriage; her maiden name was Katie Robertson (James Grant). Witnessed James Byrne #20 and Mary Cole #50's wedding on 28 December 1928, of 51 Heathfield Sq, Chryston. Probably Catherine, born 22 May 1908 at Heathfield, daughter of Catherine Kinney #121 and Andrew Ure Robertson #231.",
+    "mother": 121,
+    "father": 231,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "katie-robertson-283",
+    "residences": [
+      {
+        "year": "1928",
+        "address": "51 Heathfield Sq, Chryston",
+        "source": "Marriage of James Byrne and Mary Cole (witness)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Marriage of James Byrne and Mary Cole, 28 Dec 1928: witness Katie Robertson, 51 Heathfield Sq, Chryston",
+        "url": ""
+      }
+    ]
   }
 ]
