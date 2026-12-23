@@ -2375,7 +2375,7 @@
     "gender": "F",
     "first_name": "Sarah",
     "last_name": "McHugh",
-    "married_name": "",
+    "married_name": "O'Donnell",
     "date_of_birth": 1811,
     "place_of_birth": "Ireland",
     "baptism": "",
@@ -2389,7 +2389,7 @@
     "notes": "",
     "mother": "",
     "father": "",
-    "spouse": "",
+    "spouse": 189,
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "No",
@@ -2554,7 +2554,7 @@
     "notes": "",
     "mother": "",
     "father": "",
-    "spouse": "",
+    "spouse": 173,
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "No",
@@ -3337,6 +3337,10 @@
       {
         "label": "St Peter's Cemetery, Dalbeth, interments in common ground, September 1897 (Scottish Catholic Archives, CSP 1/4 p. 218) (William Byrne and Margaret McCusker folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Scotland Roman Catholic Parish Burials index (Findmypast): William Byrne, aged 1, buried 7 Sep 1897, St Peter's Dalbeth Cemetery, Glasgow (Scottish Catholic Archives, CSP)",
+        "url": "https://www.findmypast.co.uk/transcript?id=SCOT%2FRC%2FBUR%2F0217809"
       }
     ]
   },
@@ -6418,7 +6422,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "A Findmypast index of Scottish deaths lists a Mr James McCann who died in Glasgow (postcode sector G3 8) on 1 August 1996. This page gave his death as 12 June 1993 before that record was found. The index gives no age, so the 1996 entry is not yet confirmed as his.",
     "mother": "",
     "father": "",
     "spouse": 23,
@@ -6429,6 +6433,12 @@
     "slug": "james-mccann-147",
     "follow_up": [
       "Identify the people in the photos of his wedding to Margaret Byrne (1950s, a large group in a hall): IMG_0546 and IMG_0547 in the Photos from Ancestry folder."
+    ],
+    "sources": [
+      {
+        "label": "Scotland, Modern and Civil Deaths & Burials index (Findmypast): Mr James McCann, died 1 Aug 1996, Glasgow G3 8",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FD%2FMILLEN%2F006695584"
+      }
     ]
   },
   {
@@ -7538,14 +7548,20 @@
     "occupation": "",
     "death_informant": "",
     "notes": "",
-    "mother": "",
-    "father": "",
+    "mother": 173,
+    "father": 189,
     "spouse": "",
     "spouse_2": "One spouse only",
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "andrew-o-donnell-188"
+    "slug": "andrew-o-donnell-188",
+    "sources": [
+      {
+        "label": "Scotland, Modern and Civil Births index (Findmypast): Andrew O'Donnell, born 1857, Campsie, Stirlingshire; father John O'Donnell, mother Sarah Mc Hugh",
+        "url": "https://www.findmypast.co.uk/transcript?id=R_690851034"
+      }
+    ]
   },
   {
     "id": 190,
