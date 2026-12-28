@@ -10210,14 +10210,14 @@
       }
     ],
     "follow_up": [
-      "His father (a Reilly), dates, and Julia's maiden name."
+      "His father (a Reilly) and dates."
     ]
   },
   {
     "id": 280,
     "gender": "F",
     "first_name": "Julia",
-    "last_name": "",
+    "last_name": "Carberry",
     "married_name": "Reilly",
     "date_of_birth": "",
     "place_of_birth": "",
@@ -10229,7 +10229,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Wife of Terry Reilly #279; maiden name unknown (James Grant).",
+    "notes": "Wife of Terry Reilly #279; maiden name Carberry (James Grant).",
     "mother": "",
     "father": "",
     "spouse": 279,
