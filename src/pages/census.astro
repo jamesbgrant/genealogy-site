@@ -1,0 +1,108 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import seo from '../data/seo.json';
+import page from '../data/census.json';
+import people from '../data/people.json';
+import { displayName } from '../lib/people.js';
+
+const text = (v) => String(v ?? '').trim();
+const list = (v) => (Array.isArray(v) ? v : []);
+const byId = new Map(people.map((p) => [p.id, p]));
+
+// Members are person ids so names and links follow people.json; unknown ids are dropped.
+const families = list(page.families)
+  .map((f) => ({
+    name: text(f.name),
+    note: text(f.note),
+    households: list(f.households)
+      .map((h) => ({
+        ...h,
+        people: list(h.members).map((id) => byId.get(id)).filter(Boolean),
+        sources: list(h.sources).filter((s) => text(s?.label)),
+      }))
+      .sort((a, b) => text(a.year).localeCompare(text(b.year))),
+  }))
+  .filter((f) => f.households.length > 0);
+const gaps = list(page.gaps).map(text).filter(Boolean);
+---
+
+<Layout title={seo.census.title} description={seo.census.description}>
+  <Header />
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">{page.hero.eyebrow}</p>
+        <h1>{page.hero.heading}</h1>
+        <p class="lede">{page.hero.lede}</p>
+      </div>
+    </section>
+
+    {families.map((family, i) => (
+      <section class={i % 2 ? 'section section-alt' : 'section'}>
+        <div class="container narrow">
+          <h2>{family.name}</h2>
+          {family.note && <p class="cen-note">{family.note}</p>}
+          {family.households.map((h) => (
+            <div class="cen-house">
+              <h3>{h.year} · {h.address}</h3>
+              <p class="cen-meta">{h.country} census. Head: {h.head}</p>
+              <ul class="cen-people">
+                {h.people.map((p) => (
+                  <li><a href={`/people/${p.slug}`}>{displayName(p)} #{p.id}</a></li>
+                ))}
+              </ul>
+              {text(h.also) && <p class="cen-note">Also listed: {h.also}</p>}
+              {text(h.note) && <p class="cen-note">{h.note}</p>}
+              {h.sources.map((s) =>
+                text(s.url) ? (
+                  <p class="cen-source"><a href={s.url} target="_blank" rel="noopener">{s.label}</a></p>
+                ) : (
+                  <p class="cen-source">{s.label}</p>
+                )
+              )}
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    {gaps.length > 0 && (
+      <section class="section">
+        <div class="container narrow">
+          <h2>{page.gaps_heading}</h2>
+          <ul class="cen-people">
+            {gaps.map((g) => <li>{g}</li>)}
+          </ul>
+        </div>
+      </section>
+    )}
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .cen-house {
+    margin-top: 1.6em;
+  }
+  .cen-house h3 {
+    margin-bottom: 0.2em;
+  }
+  .cen-meta,
+  .cen-note,
+  .cen-source {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0.3em 0;
+  }
+  .cen-source {
+    color: #555;
+  }
+  .cen-people {
+    font-size: 17px;
+    line-height: 1.6;
+    padding-left: 1.2em;
+    margin: 0.4em 0;
+  }
+</style>
