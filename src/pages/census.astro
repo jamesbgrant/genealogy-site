@@ -48,12 +48,15 @@ const gaps = list(page.gaps).map(text).filter(Boolean);
             <div class="cen-house">
               <h3>{h.year} · {h.address}</h3>
               <p class="cen-meta">{h.country} census. Head: {h.head}</p>
-              <ul class="cen-people">
+              {h.people.length > 0 && (<ul class="cen-people">
                 {h.people.map((p) => (
-                  <li><a href={`/people/${p.slug}`}>{displayName(p)} #{p.id}</a></li>
+                  <li>
+                    <a href={`/people/${p.slug}`}>{displayName(p)} #{p.id}</a>
+                    {text(h.details?.[p.id]) && <span class="cen-detail">: {h.details[p.id]}</span>}
+                  </li>
                 ))}
-              </ul>
-              {text(h.also) && <p class="cen-note">Also listed: {h.also}</p>}
+              </ul>)}
+              {text(h.also) && <p class="cen-note">{h.people.length ? 'Also listed: ' : 'Listed: '}{h.also}</p>}
               {text(h.note) && <p class="cen-note">{h.note}</p>}
               {h.sources.map((s) =>
                 text(s.url) ? (
@@ -95,6 +98,9 @@ const gaps = list(page.gaps).map(text).filter(Boolean);
     font-size: 15px;
     line-height: 1.5;
     margin: 0.3em 0;
+  }
+  .cen-detail {
+    color: #555;
   }
   .cen-source {
     color: #555;

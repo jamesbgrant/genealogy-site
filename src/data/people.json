@@ -3811,6 +3811,11 @@
         "year": "1891",
         "address": "Low Row, Garnkirk",
         "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       }
     ],
     "sources": [
@@ -3861,6 +3866,11 @@
     ],
     "residences": [
       {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
+      },
+      {
         "year": "1930",
         "address": "109 Cumbernauld Road, Chryston",
         "source": "1930 marriage witness"
@@ -3902,6 +3912,13 @@
     "follow_up": [
       "Was McGinty a third husband (after Joseph Cahill, 1916, and Owen Reilly, 1930)?",
       "Should Joseph Cahill and Owen Reilly be added as people, or kept in her notes?"
+    ],
+    "residences": [
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
+      }
     ]
   },
   {
@@ -3918,7 +3935,7 @@
     "place_of_death": "33 Berryknowe Avenue, Muirhead, Lanarkshire",
     "cause_of_death": "Coronary thrombosis",
     "place_of_burial": "",
-    "occupation": "Miner (1925); Railway signalman (1950)",
+    "occupation": "Brick carrier (1901); Miner (1925); Railway signalman (1950)",
     "death_informant": "James Cole, son",
     "notes": "His 1950 death record describes him as married to Rose Fleming. The death was reported to the Procurator Fiscal, whose report of 18 April 1951 (Register of Corrected Entries, Cadder East, vol 4, page 96) confirmed coronary thrombosis.",
     "mother": 117,
@@ -3938,6 +3955,11 @@
         "year": "1891",
         "address": "Low Row, Garnkirk",
         "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       },
       {
         "year": "1925",
@@ -4002,6 +4024,11 @@
         "year": "1891",
         "address": "Low Row, Garnkirk",
         "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       }
     ],
     "sources": [
@@ -4039,7 +4066,14 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "thomas-cole-54"
+    "slug": "thomas-cole-54",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
+      }
+    ]
   },
   {
     "id": 42,
@@ -4096,6 +4130,13 @@
       {
         "label": "1901 Scotland census, Low Row, Garnkirk (household of James Cole) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ],
+    "residences": [
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       }
     ]
   },
@@ -5685,7 +5726,7 @@
       },
       {
         "year": "1901",
-        "address": "Heathfield Square, Chryston",
+        "address": "20 Heathfield Square, Chryston",
         "source": "1901 census"
       }
     ],
@@ -8504,7 +8545,7 @@
     "residences": [
       {
         "year": "1901",
-        "address": "Heathfield Square, Chryston",
+        "address": "20 Heathfield Square, Chryston",
         "source": "1901 census"
       }
     ],

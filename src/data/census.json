@@ -22,18 +22,31 @@
           "members": [
             131,
             116,
+            123,
             117,
-            120,
             121,
-            122,
-            123
+            120,
+            122
           ],
           "sources": [
             {
               "label": "1881 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
               "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
             }
-          ]
+          ],
+          "details": {
+            "131": "widow, 40, born Ireland",
+            "116": "son, 22, born Ireland",
+            "123": "son, 19, born Ireland",
+            "117": "daughter, 17, born Ireland",
+            "121": "daughter Kate, 12, born Ireland",
+            "120": "daughter, 8, born Ireland",
+            "122": "daughter, 4, born Cadder"
+          }
         },
         {
           "year": "1891",
@@ -42,27 +55,45 @@
           "head": "Ellen Malone (as Helen Kinney, widow)",
           "members": [
             131,
-            122,
-            123
+            123,
+            122
           ],
           "sources": [
             {
               "label": "1891 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
               "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
             }
-          ]
+          ],
+          "details": {
+            "131": "widow, 50, born Ireland",
+            "123": "son, 29, born Ireland",
+            "122": "daughter, 14, born Cadder"
+          }
         },
         {
           "year": "1901",
           "country": "Scotland",
-          "address": "Heathfield Square, Chryston",
+          "address": "20 Heathfield Square, Chryston",
           "head": "Andrew Ure Robertson",
           "members": [
             231,
             121
           ],
-          "note": "From the Kinney folder notes (Census data.xlsx).",
-          "sources": []
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "details": {
+            "231": "head, 39, assistant brickwork manager, born Cadder",
+            "121": "wife, 32, born Cadder"
+          },
+          "also": "Sons Andrew, 5, James, 3, and John, 2, and daughter Helen [May], 1 month, all born Cadder."
         }
       ],
       "note": "After her marriage in 1885, Ellen Kinney #117 is with the Cole family."
@@ -139,14 +170,37 @@
           "members": [
             45,
             117,
-            46
+            49,
+            41,
+            51,
+            46,
+            44,
+            43,
+            54
           ],
           "sources": [
             {
               "label": "1901 Scotland census, Low Row, Garnkirk (household of James Cole) (Kinney folder)",
               "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
             }
-          ]
+          ],
+          "details": {
+            "45": "head, 43, engine driver, born Cadder",
+            "117": "wife Helen Kinney, 38, born Ireland",
+            "49": "son, 14, brick carrier",
+            "41": "daughter, 13",
+            "51": "son Terrance, 11",
+            "46": "son, 8",
+            "44": "daughter Helen, 7",
+            "43": "daughter, 4",
+            "54": "son, 2"
+          },
+          "also": "Lodger Patrick Murray, 27, born Ireland.",
+          "note": "Census day 8 April 1901. The children were all born in Cadder."
         }
       ]
     },
@@ -212,8 +266,22 @@
             {
               "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
               "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
             }
-          ]
+          ],
+          "details": {
+            "164": "head, 64, brick labourer, born Ireland",
+            "208": "wife, 58, born Ireland",
+            "169": "daughter Maggie, 27, brick packer, born Ireland",
+            "166": "son, 25, clay miner, born Cadder",
+            "163": "daughter, 22, brick packer",
+            "171": "son Mick, 20, brick maker",
+            "168": "son, 16, brick maker",
+            "167": "daughter, 14, shop assistant"
+          }
         },
         {
           "year": "1891 and 1901",
@@ -242,9 +310,9 @@
             208,
             172,
             166,
-            163,
             171,
             168,
+            163,
             167,
             169,
             28
@@ -254,8 +322,24 @@
             {
               "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
               "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
             }
-          ]
+          ],
+          "details": {
+            "164": "73, brick worker, born Ireland",
+            "208": "67, born Ireland",
+            "172": "39, brick worker, born Ireland",
+            "166": "32, coal miner, born Cadder",
+            "171": "Mick, 29, brick worker",
+            "168": "26, brick worker",
+            "163": "31, brick worker",
+            "167": "24, shop assistant",
+            "169": "daughter Maggie Byrne, 38, born Ireland",
+            "28": "granddaughter Mary Byrne, 1"
+          }
         }
       ],
       "note": "Margaret McCusker #169 and her daughter Mary #28 are with the McCuskers in 1901."
@@ -447,6 +531,70 @@
             {
               "label": "1911 census, Kilsyth (483/1/3, p.3), 20 Parkfoot Street: Felix McCairney household (ScotlandsPeople) (James Grant and Annie McCairney folder)",
               "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Other households in the notes",
+      "note": "None of these people are on the site yet.",
+      "households": [
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "Ogilvie's Land, Chryston",
+          "head": "John Long",
+          "members": [],
+          "also": "John Long, head, 36, brick labourer, born Waterford, Ireland (died Garnkirk 5 Dec 1921); wife Mary Donnelly, 34, born Ireland; daughter Catherine, 7, born Ireland.",
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "note": "Possibly connected to Katie Robertson #283, \"Mrs Long\". Not established."
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "Heathfield Cottages",
+          "head": "John Robertson",
+          "members": [],
+          "also": "John Robertson, head, 46, brickworker, born Glasgow (died 1902 aged 47); wife Mary Russell, 46, born Falkirk; sons Andrew, 19, brickworker, born Dunfermline, David, 18, brickworker, John, 13, Peter, 9, William, 5, and George, 3; daughter Bethune, 1 month; children from David on born Cadder.",
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "33 Crow Row",
+          "head": "Helen Kinney, widow",
+          "members": [],
+          "also": "Helen Kinney, widow, 60, housekeeper, born Ireland.",
+          "note": "Marked \"?\" in the notes. Her age and occupation fit Ellen Malone #131 (40 in 1881, 50 in 1891, a housekeeper at Crow Row), but this is not confirmed.",
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "High Row, Garnkirk",
+          "head": "Hugh Fleming",
+          "members": [],
+          "also": "Hugh Fleming, head, widower, 60, labourer, born Ireland; lodger William Robertson, single, 38, labourer, born Cadder.",
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
             }
           ]
         }
