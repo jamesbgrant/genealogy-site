@@ -1695,7 +1695,7 @@
     "place_of_burial": "St Peter's, Dalbeth Cemetery",
     "occupation": "Bleacher",
     "death_informant": "",
-    "notes": "Maiden name written Kenny on her daughter Mary's 1928 marriage and 1990 death records; the 1990 record calls her Helen Cole. Baptised with the family living at Cornakinnegar; sponsors Ed. Malone and Rose Magibben. Findmypast's burial index gives section 16 for lair 99; the deed says section 3A. At her marriage on 31 December 1885 she was \"Helen Kenna\", 23, a domestic servant of Mossvale, Chryston, and signed with her mark. That record gives her parents as Charles Kenna, labourer (deceased), and Mary Kenna, maiden surname Malone. Her baptism names James Kinney and Ellen Malone, and Charles and Mary Kenna were James's parents (his 1878 death record), so the marriage record seems to have mixed the generations; the baptism is the better record.",
+    "notes": "Maiden name written Kenny on her daughter Mary's 1928 marriage and 1990 death records; the 1990 record calls her Helen Cole. Baptised with the family living at Cornakinnegar; sponsors Ed. Malone and Rose Magibben. Findmypast's burial index gives section 16 for lair 99; the deed says section 3A. At her marriage on 31 December 1885 she was \"Helen Kenna\", 23, a domestic servant of Mossvale, Chryston, and signed with her mark. That record gives her parents as Charles Kenna, labourer (deceased), and Mary Kenna, maiden surname Malone. Her baptism names James Kinney and Ellen Malone, and Charles and Mary Kenna were James's parents (his 1878 death record), so the marriage record seems to have mixed the generations; the baptism is the better record. In September 1885, aged 18, she was in service with W. Loudon at Mossvale on £1 a month (Cadder poor relief record).",
     "mother": 131,
     "father": 118,
     "spouse": 45,
@@ -1751,6 +1751,10 @@
       {
         "label": "1891 Scotland census, Low Row, Garnkirk, Cadder (626/A2 4, page 4) (Photos from Ancestry folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgCj_L25We9ZT7MOpvartTrCAeZyE2ystDJpfnAERMd4BNU?e=bTfO1r"
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ],
     "baptism_place": "Shankill RC parish, Lurgan, Co Armagh",
@@ -1957,9 +1961,9 @@
     "place_of_death": "",
     "cause_of_death": "Bronchitis",
     "place_of_burial": "St Peter's, Dalbeth Cemetery (common ground)",
-    "occupation": "Housekeeper; window washer (1885)",
+    "occupation": "Housekeeper; washerwoman (1885, earning 3s a week)",
     "death_informant": "",
-    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891, 60 in 1901), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk. Baptism sponsor: Ellen McVeigh. Married James Kinney in Ireland (family sheet).",
+    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891, 60 in 1901), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she applied for Cadder poor relief on 1 September 1885, a Roman Catholic widow and washerwoman earning 3s a week at Crow Row, Muirhead. She was offered the poorhouse and refused it, and as her family could assist she was struck off the roll on 1 October 1885. She was re-admitted on 29 September 1897 (again offered the poorhouse), struck off on 3 November 1897 after refusing it again, and re-admitted on 29 December 1897 with 3s a week, paid through her daughter Mrs James Cole of Low Row, Garnkirk. This rose to 4s a week on 5 February 1902; a further increase was refused on 6 February 1907. Baptism sponsor: Ellen McVeigh. Married James Kinney in Ireland (family sheet).",
     "mother": 151,
     "father": 132,
     "spouse": 118,
@@ -2015,6 +2019,10 @@
       },
       {
         "label": "Family sheet \"James Kinney married Helen Malone in Ireland\" (typed, with handwritten notes; James's photo, 31 Dec 2026)",
+        "url": ""
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
         "url": ""
       }
     ],
@@ -5662,7 +5670,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "",
+    "notes": "Aged 24 at her marriage. In September 1885 she was 12 and at school, living with her widowed mother at Crow Row, Muirhead (Cadder poor relief record).",
     "mother": 131,
     "father": 118,
     "spouse": 232,
@@ -5679,6 +5687,11 @@
         "year": "1881",
         "address": "Crow Row, Cadder",
         "source": "1881 census"
+      },
+      {
+        "year": "1885",
+        "address": "Crow Row, Muirhead (with her mother)",
+        "source": "Poor relief record"
       }
     ],
     "sources": [
@@ -5693,6 +5706,10 @@
       {
         "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
@@ -5712,7 +5729,7 @@
     "place_of_burial": "",
     "occupation": "Scholar",
     "death_informant": "",
-    "notes": "Children: Andrew (about 1896), James (about 1898), John (about 1899), Helen (1901) and Catherine (22 May 1908, Heathfield). The \"Katie Robertson, 51 Heathfield Sq\" who witnessed Mary Cole's 1928 marriage was probably her daughter, later Mrs Long: see #283.",
+    "notes": "Children: Andrew (about 1896), James (about 1898), John (about 1899), Helen (1901) and Catherine (22 May 1908, Heathfield). The \"Katie Robertson, 51 Heathfield Sq\" who witnessed Mary Cole's 1928 marriage was probably her daughter, later Mrs Long: see #283. At her marriage on 13 July 1894 she was 26, a spinster of Garnkirk; her father was given as James Kinney, labourer (deceased), and her mother as Ellen Kinney, maiden surname Malone. In 1885 she was 16, in service with W. Jackson at the Muirhead Inn on £1 a month (Cadder poor relief record).",
     "mother": 131,
     "father": 118,
     "spouse": 231,
@@ -5738,6 +5755,11 @@
         "source": "Poor relief record"
       },
       {
+        "year": "1894",
+        "address": "Garnkirk",
+        "source": "Marriage"
+      },
+      {
         "year": "1901",
         "address": "20 Heathfield Square, Chryston",
         "source": "1901 census"
@@ -5755,6 +5777,10 @@
       {
         "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
@@ -5774,7 +5800,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Aged 94 at death. Had an illegitimate son and lived in Carfin, Lanarkshire, in later life (handwritten notes on the family sheet; family knowledge, from James).",
+    "notes": "Aged 94 at death. Had an illegitimate son and lived in Carfin, Lanarkshire, in later life (handwritten notes on the family sheet; family knowledge, from James). A typed family note gives her as born 1876 (the family sheet says 1877, Cadder) and died 1971 aged 94; it names her father as James Kinney, brickworker (deceased), and her mother as Helen Kinney, maiden surname Malone (deceased), Glasgow. In September 1885 she was 9 and at school, living with her widowed mother at Crow Row, Muirhead (Cadder poor relief record). She witnessed her sister Jane's marriage in 1897.",
     "mother": 131,
     "father": 118,
     "spouse": 233,
@@ -5789,6 +5815,11 @@
         "year": "1881",
         "address": "Crow Row, Cadder",
         "source": "1881 census"
+      },
+      {
+        "year": "1885",
+        "address": "Crow Row, Muirhead (with her mother)",
+        "source": "Poor relief record"
       },
       {
         "year": "1891",
@@ -5821,6 +5852,10 @@
       {
         "label": "Family sheet \"James Kinney married Helen Malone in Ireland\" (typed, with handwritten notes; James's photo, 31 Dec 2026)",
         "url": ""
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ],
     "follow_up": [
@@ -5841,9 +5876,9 @@
     "place_of_death": "5 Crow Row, Garnkirk, Cadder, Lanarkshire, Scotland",
     "cause_of_death": "Acute bronchitis",
     "place_of_burial": "",
-    "occupation": "Brickmaker",
+    "occupation": "Labourer (1885); Brickmaker",
     "death_informant": "",
-    "notes": "Baptised with the family living at Cornakinnegar; sponsors Ed. Malone and Cath Magibbon. Aged 35 at death. The family sheet gives him at 5 Crow Row, Garnkirk, born Co Armagh 1862, died 4 Dec 1897 aged 35 of acute bronchitis.",
+    "notes": "Baptised with the family living at Cornakinnegar; sponsors Ed. Malone and Cath Magibbon. Aged 35 at death. The family sheet gives him at 5 Crow Row, Garnkirk, born Co Armagh 1862, died 4 Dec 1897 aged 35 of acute bronchitis. In September 1885 he was 22, single, a labourer living with his widowed mother at Crow Row, Muirhead; idle at the time, he earned 20s a week when working (Cadder poor relief record).",
     "mother": 131,
     "father": 118,
     "spouse": "",
@@ -5859,6 +5894,11 @@
         "year": "1881",
         "address": "Crow Row, Cadder",
         "source": "1881 census"
+      },
+      {
+        "year": "1885",
+        "address": "Crow Row, Muirhead (with his mother)",
+        "source": "Poor relief record"
       },
       {
         "year": "1891",
@@ -5891,6 +5931,10 @@
       {
         "label": "Family sheet \"James Kinney married Helen Malone in Ireland\" (typed, with handwritten notes; James's photo, 31 Dec 2026)",
         "url": ""
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
@@ -5910,7 +5954,7 @@
     "place_of_burial": "",
     "occupation": "Brickmaker; warehouse worker (1885)",
     "death_informant": "",
-    "notes": "Baptised with the family living at Cornakinnegar; sponsors Jas. Gallery and Mary Doyle. Married with three children by 1885. His son James died on 8 March 1889, aged 1, at 38 Rosemount Street, Garngad.",
+    "notes": "Baptised with the family living at Cornakinnegar; sponsors Jas. Gallery and Mary Doyle. Married with three children by 1885. His son James died on 8 March 1889, aged 1, at 38 Rosemount Street, Garngad. Aged 23 at his marriage, of 274 Garngadhill, Glasgow. In 1885 he was 24, a warehouse worker in Glasgow earning 16s a week (Cadder poor relief record).",
     "mother": 131,
     "father": 118,
     "spouse": 230,
@@ -5952,6 +5996,10 @@
       {
         "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
@@ -7204,7 +7252,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Born about 1858 in Ireland, after her parents' marriage at Fintona, Co Tyrone, in October 1857. She is not with the family in the 1881, 1891 or 1901 censuses. Possibly the Mary Doran, born about 1861 in Ireland, wife of Felix Doran, living in Store Row, Cadder in 1891 and 1901 (the row where the McCuskers lived), with children Rosan, Daniel, James, John, Maggie and Jane; Ancestry links her to an 1871 Mary McCusker. Not proven.",
+    "notes": "Born about 1858 in Ireland, after her parents' marriage at Fintona, Co Tyrone, in October 1857. She is not with the family in the 1881, 1891 or 1901 censuses. Possibly the Mary Doran, born about 1861 in Ireland, wife of Felix Doran, living in Store Row, Cadder in 1891 and 1901 (the row where the McCuskers lived), with children Rosan, Daniel, James, John, Maggie and Jane; Ancestry links her to an 1871 Mary McCusker. Not proven, but a handwritten family note (Cole info) says \"Felix Doran wife Mary McCusker\", with \"1901 census age 67\" written beside it (probably Felix's age). The same note says a Jim Doran, aged 45, married Ellen Robertson on 30 January 1931; their family was Annie Robertson (born 1922), Cath Robertson (born 1929), Mary Doran (born 1931), James and Marg. Jim is probably the son James of Felix and Mary Doran.",
     "mother": 208,
     "father": 164,
     "spouse": "",
@@ -7217,6 +7265,10 @@
       {
         "label": "Scotland census 1891 and 1901, Mary Doran, Store Row, Cadder (Ancestry) (Miscellaneous or Check, Byrne folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
@@ -8535,7 +8587,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Aged 26 at her marriage.",
+    "notes": "Aged 26 at her marriage. Mother of James Kinney junior, who died on 8 March 1889, aged 1, at 38 Rosemount Street, Garngad.",
     "mother": "",
     "father": "",
     "spouse": 116,
@@ -8550,6 +8602,10 @@
       {
         "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
@@ -8569,7 +8625,7 @@
     "place_of_burial": "",
     "occupation": "Brick Labourer (1894); brickwork under-manager (1901, 1908)",
     "death_informant": "",
-    "notes": "Aged 28 at his marriage; son of Andrew U. Robertson, brick labourer, Garnkirk, and Anne Gallagher.",
+    "notes": "Aged 28 at his marriage, a brick labourer of Garnkirk; son of Andrew U. Robertson, brick labourer, Garnkirk (deceased by 1894), and Anne Robertson, maiden surname Gallagher (written Gallacher).",
     "mother": "",
     "father": "",
     "spouse": 121,
@@ -8582,6 +8638,11 @@
     "marriage_witnesses": "John Keenan; Jane Kinney",
     "residences": [
       {
+        "year": "1894",
+        "address": "Garnkirk",
+        "source": "Marriage"
+      },
+      {
         "year": "1901",
         "address": "20 Heathfield Square, Chryston",
         "source": "1901 census"
@@ -8591,6 +8652,10 @@
       {
         "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
@@ -8610,7 +8675,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Aged 28 at his marriage.",
+    "notes": "Aged 28 at his marriage. He and Jane Kinney witnessed her sister Catherine's marriage to Andrew Ure Robertson on 13 July 1894, three years before their own wedding.",
     "mother": "",
     "father": "",
     "spouse": 120,
@@ -8625,6 +8690,10 @@
       {
         "label": "Kinney family marriages (family research, Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
