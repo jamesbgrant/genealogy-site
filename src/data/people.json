@@ -1801,7 +1801,7 @@
     "place_of_burial": "",
     "occupation": "Brickwork Labourer",
     "death_informant": "Helen Kenna, widow (her mark)",
-    "notes": "Aged 60 at death, married to Helen Malone. Death certified by a doctor at Chryston (name hard to read, possibly John Proctor).",
+    "notes": "Aged 60 at death, married to Helen Malone. Death certified by a doctor at Chryston (name hard to read, possibly John Proctor). Married Helen Malone in Ireland (family sheet).",
     "mother": 229,
     "father": 228,
     "spouse": 131,
@@ -1830,6 +1830,10 @@
       {
         "label": "Death of James Kenna, 17 Jan 1878, Cadder (Eastern district), County of Lanark (NRS statutory register 626/2, entry 3) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Family sheet \"James Kinney married Helen Malone in Ireland\" (typed, with handwritten notes; James's photo, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
@@ -1955,7 +1959,7 @@
     "place_of_burial": "St Peter's, Dalbeth Cemetery (common ground)",
     "occupation": "Housekeeper; window washer (1885)",
     "death_informant": "",
-    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891, 60 in 1901), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk. Baptism sponsor: Ellen McVeigh.",
+    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891, 60 in 1901), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk. Baptism sponsor: Ellen McVeigh. Married James Kinney in Ireland (family sheet).",
     "mother": 151,
     "father": 132,
     "spouse": 118,
@@ -2008,6 +2012,10 @@
       {
         "label": "Baptism of Ellen Malone, 28 Jul 1836, Shankill RC parish, Lurgan (NLI microfilm 05498/01, p. 52; Findmypast transcription) (Malone folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTcJUAAAAAAdsUTqJlxUAlrnD8i8bB3SY?e=cebyv9"
+      },
+      {
+        "label": "Family sheet \"James Kinney married Helen Malone in Ireland\" (typed, with handwritten notes; James's photo, 31 Dec 2026)",
+        "url": ""
       }
     ],
     "baptism_place": "Shankill RC parish, Lurgan, Co Armagh",
@@ -5766,7 +5774,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Aged 94 at death. Had an illegitimate son (family knowledge, from James). Lived in Carfin, Lanarkshire, in later life.",
+    "notes": "Aged 94 at death. Had an illegitimate son and lived in Carfin, Lanarkshire, in later life (handwritten notes on the family sheet; family knowledge, from James).",
     "mother": 131,
     "father": 118,
     "spouse": 233,
@@ -5790,7 +5798,7 @@
       {
         "year": "Later life",
         "address": "Carfin, Lanarkshire",
-        "source": "Family knowledge (James)"
+        "source": "Family sheet (handwritten note); family knowledge (James)"
       }
     ],
     "sources": [
@@ -5809,6 +5817,10 @@
       {
         "label": "Family research (Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Family sheet \"James Kinney married Helen Malone in Ireland\" (typed, with handwritten notes; James's photo, 31 Dec 2026)",
+        "url": ""
       }
     ],
     "follow_up": [
@@ -5822,16 +5834,16 @@
     "last_name": "Kinney",
     "married_name": "",
     "date_of_birth": 1862,
-    "place_of_birth": "Ireland",
+    "place_of_birth": "Co Armagh, Ireland",
     "baptism": "29th April 1861",
     "living": "Deceased",
     "date_of_death": "4th December 1897",
-    "place_of_death": "Co Armagh, Ireland",
+    "place_of_death": "5 Crow Row, Garnkirk, Cadder, Lanarkshire, Scotland",
     "cause_of_death": "Acute bronchitis",
     "place_of_burial": "",
     "occupation": "Brickmaker",
     "death_informant": "",
-    "notes": "Baptised with the family living at Cornakinnegar; sponsors Ed. Malone and Cath Magibbon. Aged 35 at death.",
+    "notes": "Baptised with the family living at Cornakinnegar; sponsors Ed. Malone and Cath Magibbon. Aged 35 at death. The family sheet gives him at 5 Crow Row, Garnkirk, born Co Armagh 1862, died 4 Dec 1897 aged 35 of acute bronchitis.",
     "mother": 131,
     "father": 118,
     "spouse": "",
@@ -5852,6 +5864,11 @@
         "year": "1891",
         "address": "Crow Row, Cadder",
         "source": "1891 census"
+      },
+      {
+        "year": "1897",
+        "address": "5 Crow Row, Garnkirk",
+        "source": "Family sheet"
       }
     ],
     "sources": [
@@ -5870,6 +5887,10 @@
       {
         "label": "1891 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      },
+      {
+        "label": "Family sheet \"James Kinney married Helen Malone in Ireland\" (typed, with handwritten notes; James's photo, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
