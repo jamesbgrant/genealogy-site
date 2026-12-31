@@ -10538,5 +10538,31 @@
         "url": ""
       }
     ]
+  },
+  {
+    "id": 284,
+    "gender": "F",
+    "first_name": "Kathleen",
+    "last_name": "Byrne",
+    "married_name": "",
+    "date_of_birth": "Between 1938 and 1945",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Daughter of Patrick Byrne #30 and Mary Heron #234, who married in 1935. Born between about 1938 and 1945; she never married (James Grant).",
+    "mother": 234,
+    "father": 30,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "kathleen-byrne-284"
   }
 ]
