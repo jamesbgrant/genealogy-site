@@ -10382,5 +10382,161 @@
         "url": ""
       }
     ]
+  },
+  {
+    "id": 285,
+    "gender": "M",
+    "first_name": "Andrew",
+    "last_name": "Robertson",
+    "married_name": "",
+    "date_of_birth": "About 1896 (aged 5 in 1901)",
+    "place_of_birth": "Cadder (1901 census)",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "In the 1901 census at 20 Heathfield Square, Chryston, with his parents Andrew Ure Robertson #231 and Catherine Kinney #121 (typed census notes).",
+    "mother": 121,
+    "father": 231,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "andrew-robertson-285",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "20 Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Scotland census, 20 Heathfield Square, Chryston (typed census notes, James's scan, 30 Dec 2026)",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": 286,
+    "gender": "M",
+    "first_name": "James",
+    "last_name": "Robertson",
+    "married_name": "",
+    "date_of_birth": "About 1898 (aged 3 in 1901)",
+    "place_of_birth": "Cadder (1901 census)",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "In the 1901 census at 20 Heathfield Square, Chryston, with his parents Andrew Ure Robertson #231 and Catherine Kinney #121 (typed census notes).",
+    "mother": 121,
+    "father": 231,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "james-robertson-286",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "20 Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Scotland census, 20 Heathfield Square, Chryston (typed census notes, James's scan, 30 Dec 2026)",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": 287,
+    "gender": "M",
+    "first_name": "John",
+    "last_name": "Robertson",
+    "married_name": "",
+    "date_of_birth": "About 1899 (aged 2 in 1901)",
+    "place_of_birth": "Cadder (1901 census)",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "In the 1901 census at 20 Heathfield Square, Chryston, with his parents Andrew Ure Robertson #231 and Catherine Kinney #121 (typed census notes).",
+    "mother": 121,
+    "father": 231,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "john-robertson-287",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "20 Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Scotland census, 20 Heathfield Square, Chryston (typed census notes, James's scan, 30 Dec 2026)",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": 288,
+    "gender": "F",
+    "first_name": "Helen May",
+    "last_name": "Robertson",
+    "married_name": "",
+    "date_of_birth": "About March 1901 (aged 1 month in 1901)",
+    "place_of_birth": "Cadder (1901 census)",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "In the 1901 census at 20 Heathfield Square, Chryston, aged 1 month, with her parents Andrew Ure Robertson #231 and Catherine Kinney #121; the name May is in brackets in the typed census notes.",
+    "mother": 121,
+    "father": 231,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "helen-may-robertson-288",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "20 Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Scotland census, 20 Heathfield Square, Chryston (typed census notes, James's scan, 30 Dec 2026)",
+        "url": ""
+      }
+    ]
   }
 ]

@@ -81,7 +81,11 @@
           "head": "Andrew Ure Robertson",
           "members": [
             231,
-            121
+            121,
+            285,
+            286,
+            287,
+            288
           ],
           "sources": [
             {
@@ -91,9 +95,12 @@
           ],
           "details": {
             "231": "head, 39, assistant brickwork manager, born Cadder",
-            "121": "wife, 32, born Cadder"
-          },
-          "also": "Sons Andrew, 5, James, 3, and John, 2, and daughter Helen [May], 1 month, all born Cadder."
+            "121": "wife, 32, born Cadder",
+            "285": "son, 5, born Cadder",
+            "286": "son, 3, born Cadder",
+            "287": "son, 2, born Cadder",
+            "288": "daughter Helen [May], 1 month, born Cadder"
+          }
         },
         {
           "year": "1901",
