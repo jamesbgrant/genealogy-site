@@ -1955,7 +1955,7 @@
     "place_of_burial": "St Peter's, Dalbeth Cemetery (common ground)",
     "occupation": "Housekeeper; window washer (1885)",
     "death_informant": "",
-    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk. Baptism sponsor: Ellen McVeigh.",
+    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891, 60 in 1901), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk. Baptism sponsor: Ellen McVeigh.",
     "mother": 151,
     "father": 132,
     "spouse": 118,
@@ -1981,6 +1981,11 @@
         "year": "1891",
         "address": "Crow Row, Cadder",
         "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "33 Crow Row, Cadder",
+        "source": "1901 census"
       }
     ],
     "sources": [
@@ -3811,6 +3816,11 @@
         "year": "1891",
         "address": "Low Row, Garnkirk",
         "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       }
     ],
     "sources": [
@@ -3861,6 +3871,11 @@
     ],
     "residences": [
       {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
+      },
+      {
         "year": "1930",
         "address": "109 Cumbernauld Road, Chryston",
         "source": "1930 marriage witness"
@@ -3902,6 +3917,13 @@
     "follow_up": [
       "Was McGinty a third husband (after Joseph Cahill, 1916, and Owen Reilly, 1930)?",
       "Should Joseph Cahill and Owen Reilly be added as people, or kept in her notes?"
+    ],
+    "residences": [
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
+      }
     ]
   },
   {
@@ -3918,7 +3940,7 @@
     "place_of_death": "33 Berryknowe Avenue, Muirhead, Lanarkshire",
     "cause_of_death": "Coronary thrombosis",
     "place_of_burial": "",
-    "occupation": "Miner (1925); Railway signalman (1950)",
+    "occupation": "Brick carrier (1901); Miner (1925); Railway signalman (1950)",
     "death_informant": "James Cole, son",
     "notes": "His 1950 death record describes him as married to Rose Fleming. The death was reported to the Procurator Fiscal, whose report of 18 April 1951 (Register of Corrected Entries, Cadder East, vol 4, page 96) confirmed coronary thrombosis.",
     "mother": 117,
@@ -3938,6 +3960,11 @@
         "year": "1891",
         "address": "Low Row, Garnkirk",
         "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       },
       {
         "year": "1925",
@@ -4002,6 +4029,11 @@
         "year": "1891",
         "address": "Low Row, Garnkirk",
         "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       }
     ],
     "sources": [
@@ -4039,7 +4071,14 @@
     "marriage_date": "",
     "outlier": "Yes",
     "photo": "",
-    "slug": "thomas-cole-54"
+    "slug": "thomas-cole-54",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
+      }
+    ]
   },
   {
     "id": 42,
@@ -4096,6 +4135,13 @@
       {
         "label": "1901 Scotland census, Low Row, Garnkirk (household of James Cole) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+      }
+    ],
+    "residences": [
+      {
+        "year": "1901",
+        "address": "Low Row, Garnkirk",
+        "source": "1901 census"
       }
     ]
   },
@@ -5685,7 +5731,7 @@
       },
       {
         "year": "1901",
-        "address": "Heathfield Square, Chryston",
+        "address": "20 Heathfield Square, Chryston",
         "source": "1901 census"
       }
     ],
@@ -8504,7 +8550,7 @@
     "residences": [
       {
         "year": "1901",
-        "address": "Heathfield Square, Chryston",
+        "address": "20 Heathfield Square, Chryston",
         "source": "1901 census"
       }
     ],
@@ -10333,6 +10379,162 @@
     "sources": [
       {
         "label": "Marriage of James Byrne and Mary Cole, 28 Dec 1928: witness Katie Robertson, 51 Heathfield Sq, Chryston",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": 285,
+    "gender": "M",
+    "first_name": "Andrew",
+    "last_name": "Robertson",
+    "married_name": "",
+    "date_of_birth": "About 1896 (aged 5 in 1901)",
+    "place_of_birth": "Cadder (1901 census)",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "In the 1901 census at 20 Heathfield Square, Chryston, with his parents Andrew Ure Robertson #231 and Catherine Kinney #121 (typed census notes).",
+    "mother": 121,
+    "father": 231,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "andrew-robertson-285",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "20 Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Scotland census, 20 Heathfield Square, Chryston (typed census notes, James's scan, 30 Dec 2026)",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": 286,
+    "gender": "M",
+    "first_name": "James",
+    "last_name": "Robertson",
+    "married_name": "",
+    "date_of_birth": "About 1898 (aged 3 in 1901)",
+    "place_of_birth": "Cadder (1901 census)",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "In the 1901 census at 20 Heathfield Square, Chryston, with his parents Andrew Ure Robertson #231 and Catherine Kinney #121 (typed census notes).",
+    "mother": 121,
+    "father": 231,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "james-robertson-286",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "20 Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Scotland census, 20 Heathfield Square, Chryston (typed census notes, James's scan, 30 Dec 2026)",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": 287,
+    "gender": "M",
+    "first_name": "John",
+    "last_name": "Robertson",
+    "married_name": "",
+    "date_of_birth": "About 1899 (aged 2 in 1901)",
+    "place_of_birth": "Cadder (1901 census)",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "In the 1901 census at 20 Heathfield Square, Chryston, with his parents Andrew Ure Robertson #231 and Catherine Kinney #121 (typed census notes).",
+    "mother": 121,
+    "father": 231,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "john-robertson-287",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "20 Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Scotland census, 20 Heathfield Square, Chryston (typed census notes, James's scan, 30 Dec 2026)",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": 288,
+    "gender": "F",
+    "first_name": "Helen May",
+    "last_name": "Robertson",
+    "married_name": "",
+    "date_of_birth": "About March 1901 (aged 1 month in 1901)",
+    "place_of_birth": "Cadder (1901 census)",
+    "baptism": "",
+    "living": "Unknown",
+    "date_of_death": "",
+    "place_of_death": "",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "In the 1901 census at 20 Heathfield Square, Chryston, aged 1 month, with her parents Andrew Ure Robertson #231 and Catherine Kinney #121; the name May is in brackets in the typed census notes.",
+    "mother": 121,
+    "father": 231,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "helen-may-robertson-288",
+    "residences": [
+      {
+        "year": "1901",
+        "address": "20 Heathfield Square, Chryston",
+        "source": "1901 census"
+      }
+    ],
+    "sources": [
+      {
+        "label": "1901 Scotland census, 20 Heathfield Square, Chryston (typed census notes, James's scan, 30 Dec 2026)",
         "url": ""
       }
     ]

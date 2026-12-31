@@ -1,0 +1,614 @@
+{
+  "hero": {
+    "eyebrow": "Research",
+    "heading": "Census households",
+    "lede": "Every census household found so far, grouped by family. Names link to each person's page; people not on the site are listed underneath."
+  },
+  "gaps_heading": "Not found yet",
+  "gaps": [
+    "Coles and Kinneys: no 1911 or 1921 census yet (ScotlandsPeople, paid).",
+    "McCairneys: no 1921 census yet (ScotlandsPeople, paid).",
+    "Ann Ferns, 1891: the first page of her household, with the head's line, has not been seen."
+  ],
+  "families": [
+    {
+      "name": "Kinney family",
+      "households": [
+        {
+          "year": "1881",
+          "country": "Scotland",
+          "address": "Crow Row, Cadder",
+          "head": "Ellen Malone (as Helen Kinney, widow)",
+          "members": [
+            131,
+            116,
+            123,
+            117,
+            121,
+            120,
+            122
+          ],
+          "sources": [
+            {
+              "label": "1881 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "details": {
+            "131": "widow, 40, born Ireland",
+            "116": "son, 22, born Ireland",
+            "123": "son, 19, born Ireland",
+            "117": "daughter, 17, born Ireland",
+            "121": "daughter Kate, 12, born Ireland",
+            "120": "daughter, 8, born Ireland",
+            "122": "daughter, 4, born Cadder"
+          }
+        },
+        {
+          "year": "1891",
+          "country": "Scotland",
+          "address": "Crow Row, Cadder",
+          "head": "Ellen Malone (as Helen Kinney, widow)",
+          "members": [
+            131,
+            123,
+            122
+          ],
+          "sources": [
+            {
+              "label": "1891 Scotland census, Crow Row, Cadder (household of Helen Kinney, widow) (Kinney folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "details": {
+            "131": "widow, 50, born Ireland",
+            "123": "son, 29, born Ireland",
+            "122": "daughter, 14, born Cadder"
+          }
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "20 Heathfield Square, Chryston",
+          "head": "Andrew Ure Robertson",
+          "members": [
+            231,
+            121,
+            285,
+            286,
+            287,
+            288
+          ],
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "details": {
+            "231": "head, 39, assistant brickwork manager, born Cadder",
+            "121": "wife, 32, born Cadder",
+            "285": "son, 5, born Cadder",
+            "286": "son, 3, born Cadder",
+            "287": "son, 2, born Cadder",
+            "288": "daughter Helen [May], 1 month, born Cadder"
+          }
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "33 Crow Row, Cadder",
+          "head": "Ellen Malone (as Helen Kinney, widow)",
+          "members": [
+            131
+          ],
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "details": {
+            "131": "widow, 60, housekeeper, born Ireland"
+          }
+        }
+      ],
+      "note": "After her marriage in 1885, Ellen Kinney #117 is with the Cole family."
+    },
+    {
+      "name": "Cole family",
+      "households": [
+        {
+          "year": "1881",
+          "country": "Scotland",
+          "address": "15 Low Row, Cadder",
+          "head": "Terence Cole",
+          "members": [
+            52,
+            57,
+            242,
+            243,
+            244,
+            45,
+            245,
+            53,
+            246,
+            247,
+            248
+          ],
+          "note": "Ann is named only as Ann Cole. Terrance, 12, is probably #53 but not confirmed.",
+          "sources": [
+            {
+              "label": "1881 Scotland census, 15 Low Row, Cadder (household of Terrance Cole) (Terrance Cole to Ann folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTe8UAAAAAAXMduaV0slSfycO_fuRTodU?e=agdBgS"
+            }
+          ]
+        },
+        {
+          "year": "1891",
+          "country": "Scotland",
+          "address": "Low Row, Garnkirk, Cadder",
+          "head": "James Cole",
+          "members": [
+            45,
+            117,
+            49,
+            41,
+            51
+          ],
+          "sources": [
+            {
+              "label": "1891 Scotland census, Low Row, Garnkirk, Cadder (626/A2 4, page 4) (Photos from Ancestry folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgCj_L25We9ZT7MOpvartTrCAeZyE2ystDJpfnAERMd4BNU?e=bTfO1r"
+            }
+          ]
+        },
+        {
+          "year": "1891",
+          "country": "Scotland",
+          "address": "Low Row, Garnkirk, Cadder (the household before James Cole's)",
+          "head": "Probably Ann Ferns, widow (her line is on a page not yet seen)",
+          "members": [
+            57
+          ],
+          "also": "Daughters Annie, about 16 (probably Mary Ann #247), and Margaret, 14 (probably #248); a widowed \"brother\", about 54, fire clay pipe maker born in Ireland, surname scored through but like Fer...; a boarder, Patrick Dignan.",
+          "sources": [
+            {
+              "label": "1891 Scotland census, Low Row, Garnkirk, Cadder (626/A2 4, page 4), page 2 of the household before James Cole's (Photos from Ancestry folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgCj_L25We9ZT7MOpvartTrCAeZyE2ystDJpfnAERMd4BNU?e=bTfO1r"
+            }
+          ]
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "Low Row, Garnkirk",
+          "head": "James Cole",
+          "members": [
+            45,
+            117,
+            49,
+            41,
+            51,
+            46,
+            44,
+            43,
+            54
+          ],
+          "sources": [
+            {
+              "label": "1901 Scotland census, Low Row, Garnkirk (household of James Cole) (Kinney folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "details": {
+            "45": "head, 43, engine driver, born Cadder",
+            "117": "wife Helen Kinney, 38, born Ireland",
+            "49": "son, 14, brick carrier",
+            "41": "daughter, 13",
+            "51": "son Terrance, 11",
+            "46": "son, 8",
+            "44": "daughter Helen, 7",
+            "43": "daughter, 4",
+            "54": "son, 2"
+          },
+          "also": "Lodger Patrick Murray, 27, born Ireland.",
+          "note": "Census day 8 April 1901. The children were all born in Cadder."
+        }
+      ]
+    },
+    {
+      "name": "McCusker family",
+      "households": [
+        {
+          "year": "1871",
+          "country": "Scotland",
+          "address": "Garnkirk Work Houses, Cadder",
+          "head": "James McCusker",
+          "members": [
+            164,
+            169
+          ],
+          "note": "Only Margaret's record has been seen.",
+          "sources": [
+            {
+              "label": "1871 census of Scotland, Garnkirk Work Houses, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+            }
+          ]
+        },
+        {
+          "year": "1881",
+          "country": "Scotland",
+          "address": "4 Store Row, Cadder",
+          "head": "James McCusker",
+          "members": [
+            164,
+            208,
+            169,
+            172,
+            166,
+            163,
+            171,
+            168,
+            167
+          ],
+          "sources": [
+            {
+              "label": "1881 census of Scotland, 4 Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+            }
+          ]
+        },
+        {
+          "year": "1891",
+          "country": "Scotland",
+          "address": "Store Row, Cadder",
+          "head": "James McCusker",
+          "members": [
+            164,
+            208,
+            169,
+            166,
+            163,
+            171,
+            168,
+            167
+          ],
+          "sources": [
+            {
+              "label": "1891 census of Scotland, Store Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "details": {
+            "164": "head, 64, brick labourer, born Ireland",
+            "208": "wife, 58, born Ireland",
+            "169": "daughter Maggie, 27, brick packer, born Ireland",
+            "166": "son, 25, clay miner, born Cadder",
+            "163": "daughter, 22, brick packer",
+            "171": "son Mick, 20, brick maker",
+            "168": "son, 16, brick maker",
+            "167": "daughter, 14, shop assistant"
+          }
+        },
+        {
+          "year": "1891 and 1901",
+          "country": "Scotland",
+          "address": "Store Row, Cadder",
+          "head": "Felix Doran",
+          "members": [
+            170
+          ],
+          "also": "Children Rosan, Daniel, James, John, Maggie and Jane.",
+          "note": "Mary Doran may be Mary McCusker #170. Not proven.",
+          "sources": [
+            {
+              "label": "Scotland census 1891 and 1901, Mary Doran, Store Row, Cadder (Ancestry) (Miscellaneous or Check, Byrne folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+            }
+          ]
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "Double Row, Cadder",
+          "head": "James McCusker",
+          "members": [
+            164,
+            208,
+            172,
+            166,
+            171,
+            168,
+            163,
+            167,
+            169,
+            28
+          ],
+          "note": "Margaret was staying with her parents with her daughter Mary.",
+          "sources": [
+            {
+              "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+            },
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "details": {
+            "164": "73, brick worker, born Ireland",
+            "208": "67, born Ireland",
+            "172": "39, brick worker, born Ireland",
+            "166": "32, coal miner, born Cadder",
+            "171": "Mick, 29, brick worker",
+            "168": "26, brick worker",
+            "163": "31, brick worker",
+            "167": "24, shop assistant",
+            "169": "daughter Maggie Byrne, 38, born Ireland",
+            "28": "granddaughter Mary Byrne, 1"
+          }
+        }
+      ],
+      "note": "Margaret McCusker #169 and her daughter Mary #28 are with the McCuskers in 1901."
+    },
+    {
+      "name": "Byrne family",
+      "households": [
+        {
+          "year": "1901",
+          "country": "Ireland",
+          "address": "House 1, Athgreany, Hollywood, Co Wicklow",
+          "head": "Peter Byrne",
+          "members": [
+            32,
+            26,
+            215
+          ],
+          "sources": [
+            {
+              "label": "1901 Census of Ireland, house 1, Athgreany, Hollywood, Co Wicklow (Peter Byrne and Mary Anne Dowling folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+            }
+          ]
+        },
+        {
+          "year": "1901",
+          "country": "Ireland",
+          "address": "House 3, Sandyhills, Tober, Co Wicklow",
+          "head": "Catherine Saunders (Catherine Nugent), widow",
+          "members": [
+            185,
+            239,
+            276
+          ],
+          "sources": [
+            {
+              "label": "1901 Census of Ireland, house 3, Sandyhills, Tober DED, Co Wicklow (household of Catherine Saunders)",
+              "url": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=8547092"
+            }
+          ]
+        },
+        {
+          "year": "1901",
+          "country": "Ireland",
+          "address": "House 25, Crehelp, Tober, Co Wicklow",
+          "head": "Teresa Leigh, widowed farmer",
+          "members": [
+            37
+          ],
+          "note": "William was a farm servant, aged 34, married.",
+          "sources": [
+            {
+              "label": "1901 Census of Ireland, house 25, Crehelp, Tober DED, Co Wicklow (household of Teresa Leigh)",
+              "url": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=8546839"
+            }
+          ]
+        },
+        {
+          "year": "1911",
+          "country": "Ireland",
+          "address": "House 2, Sandyhills, Tober, Co Wicklow",
+          "head": "Catherine Saunders (Catherine Nugent), widow",
+          "members": [
+            185,
+            32,
+            26,
+            215,
+            22,
+            216,
+            27,
+            10,
+            13
+          ],
+          "sources": [
+            {
+              "label": "1911 Census of Ireland, Sandyhills, Tober, Co Wicklow (household of Catherine Saunders)",
+              "url": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=4327675"
+            }
+          ]
+        },
+        {
+          "year": "1911",
+          "country": "Ireland",
+          "address": "House 3, Sandyhills, Tober, Co Wicklow",
+          "head": "James Byrne",
+          "members": [
+            239
+          ],
+          "also": "Wife Bridget, born Co Cavan, married 1 year.",
+          "note": "Probably James #239, though the age given (37) is a few years off.",
+          "sources": [
+            {
+              "label": "1911 Census of Ireland, household of James Byrne, house 3 (Byrne folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7EUAAAAAAbmUyILEvIvhCCux9N6lxFE?e=HCeApo"
+            }
+          ]
+        },
+        {
+          "year": "1911",
+          "country": "Ireland",
+          "address": "Dunlavin Lower, Co Wicklow",
+          "head": "William Byrne",
+          "members": [
+            37,
+            169,
+            28,
+            30,
+            20
+          ],
+          "sources": [
+            {
+              "label": "1911 Census of Ireland, Dunlavin Lower, Co Wicklow (household of William Byrne)",
+              "url": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=4325456"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grant family",
+      "households": [
+        {
+          "year": "1911",
+          "country": "Scotland",
+          "address": "47 Annathill Terrace, New Monkland",
+          "head": "James Grant",
+          "members": [
+            76,
+            99,
+            72,
+            79,
+            66,
+            96,
+            87,
+            86
+          ],
+          "sources": [
+            {
+              "label": "1911 census, 47 Annathill Terrace, New Monkland (651/56 p.18; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+            }
+          ]
+        },
+        {
+          "year": "1921",
+          "country": "Scotland",
+          "address": "48 Annathill, New Monkland",
+          "head": "James Grant",
+          "members": [
+            76,
+            99,
+            72,
+            79,
+            96,
+            87,
+            86,
+            93,
+            101,
+            68,
+            64
+          ],
+          "sources": [
+            {
+              "label": "1921 census, 48 Annathill, New Monkland (651/57 p.10; ScotlandsPeople) (James Grant and Mary Jane Boyle folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNZQAAAAAAWPD0wxmTjnYVkzqbQKL-e4?e=igt0og"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "McCairney family",
+      "households": [
+        {
+          "year": "1911",
+          "country": "Scotland",
+          "address": "20 Parkfoot Street, Kilsyth",
+          "head": "Felix McCairney",
+          "members": [
+            137,
+            109,
+            141,
+            143,
+            135,
+            133,
+            259
+          ],
+          "sources": [
+            {
+              "label": "1911 census, Kilsyth (483/1/3, p.3), 20 Parkfoot Street: Felix McCairney household (ScotlandsPeople) (James Grant and Annie McCairney folder)",
+              "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTNJQAAAAAAUYu8tn9a8U9MixgjAlY6xE?e=0k0Fj4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Other households in the notes",
+      "note": "None of these people are on the site yet.",
+      "households": [
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "Ogilvie's Land, Chryston",
+          "head": "John Long",
+          "members": [],
+          "also": "John Long, head, 36, brick labourer, born Waterford, Ireland (died Garnkirk 5 Dec 1921); wife Mary Donnelly, 34, born Ireland; daughter Catherine, 7, born Ireland.",
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "note": "Possibly connected to Katie Robertson #283, \"Mrs Long\". Not established."
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "Heathfield Cottages",
+          "head": "John Robertson",
+          "members": [],
+          "also": "John Robertson, head, 46, brickworker, born Glasgow (died 1902 aged 47); wife Mary Russell, 46, born Falkirk; sons Andrew, 19, brickworker, born Dunfermline, David, 18, brickworker, John, 13, Peter, 9, William, 5, and George, 3; daughter Bethune, 1 month; children from David on born Cadder.",
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "High Row, Garnkirk",
+          "head": "Hugh Fleming",
+          "members": [],
+          "also": "Hugh Fleming, head, widower, 60, labourer, born Ireland; lodger William Robertson, single, 38, labourer, born Cadder.",
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
