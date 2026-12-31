@@ -7294,7 +7294,7 @@
     "last_name": "McCusker",
     "married_name": "",
     "date_of_birth": "About 1862",
-    "place_of_birth": "Ireland",
+    "place_of_birth": "Co Tyrone, Ireland",
     "baptism": "",
     "living": "Deceased",
     "date_of_death": "29th June 1917",
@@ -7303,7 +7303,7 @@
     "place_of_burial": "",
     "occupation": "Fire clay block maker (1881); Brickwork labourer (1901); Brick moulder (retired, 1917)",
     "death_informant": "Joseph McCusker, brother (present)",
-    "notes": "Single. Died aged 56.",
+    "notes": "Single. Died aged 56 (death register). A typed family sheet gives him as aged 38, of New Row, Garnkirk, born Co Tyrone, single, a brick labourer, disabled with spinal disease, and son of James McCusker and Mary Sweeney; a handwritten note on it says he was aged 54 at death.",
     "mother": 208,
     "father": 164,
     "spouse": "",
@@ -7343,6 +7343,10 @@
       {
         "label": "1901 census of Scotland, Double Row, Cadder (findmypast transcript) (William Byrne and Margaret McCusker folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBT7UUAAAAAAcsW7gEsc4td5AWF7mRGPIc?e=mgFfT6"
+      },
+      {
+        "label": "Typed family sheet (James's photo, 31 Dec 2026)",
+        "url": ""
       }
     ]
   },
