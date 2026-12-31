@@ -1955,7 +1955,7 @@
     "place_of_burial": "St Peter's, Dalbeth Cemetery (common ground)",
     "occupation": "Housekeeper; window washer (1885)",
     "death_informant": "",
-    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk. Baptism sponsor: Ellen McVeigh.",
+    "notes": "Her birth year is uncertain: baptism 28 July 1836 here, 15 July 1833 in another family note, about 1841 from her census ages (40 in 1881, 50 in 1891, 60 in 1901), and 1845, Co Antrim, in the Cadder poor relief record. Widowed in 1878, she was on the Cadder poor roll from 1885 until her death; in 1897 her relief was paid through her daughter Mrs James Cole of Low Row, Garnkirk. Baptism sponsor: Ellen McVeigh.",
     "mother": 151,
     "father": 132,
     "spouse": 118,
@@ -1981,6 +1981,11 @@
         "year": "1891",
         "address": "Crow Row, Cadder",
         "source": "1891 census"
+      },
+      {
+        "year": "1901",
+        "address": "33 Crow Row, Cadder",
+        "source": "1901 census"
       }
     ],
     "sources": [

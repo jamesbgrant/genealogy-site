@@ -94,6 +94,24 @@
             "121": "wife, 32, born Cadder"
           },
           "also": "Sons Andrew, 5, James, 3, and John, 2, and daughter Helen [May], 1 month, all born Cadder."
+        },
+        {
+          "year": "1901",
+          "country": "Scotland",
+          "address": "33 Crow Row, Cadder",
+          "head": "Ellen Malone (as Helen Kinney, widow)",
+          "members": [
+            131
+          ],
+          "sources": [
+            {
+              "label": "Typed census notes (James's scan, 30 Dec 2026)",
+              "url": ""
+            }
+          ],
+          "details": {
+            "131": "widow, 60, housekeeper, born Ireland"
+          }
         }
       ],
       "note": "After her marriage in 1885, Ellen Kinney #117 is with the Cole family."
@@ -562,21 +580,6 @@
           "head": "John Robertson",
           "members": [],
           "also": "John Robertson, head, 46, brickworker, born Glasgow (died 1902 aged 47); wife Mary Russell, 46, born Falkirk; sons Andrew, 19, brickworker, born Dunfermline, David, 18, brickworker, John, 13, Peter, 9, William, 5, and George, 3; daughter Bethune, 1 month; children from David on born Cadder.",
-          "sources": [
-            {
-              "label": "Typed census notes (James's scan, 30 Dec 2026)",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "year": "1901",
-          "country": "Scotland",
-          "address": "33 Crow Row",
-          "head": "Helen Kinney, widow",
-          "members": [],
-          "also": "Helen Kinney, widow, 60, housekeeper, born Ireland.",
-          "note": "Marked \"?\" in the notes. Her age and occupation fit Ellen Malone #131 (40 in 1881, 50 in 1891, a housekeeper at Crow Row), but this is not confirmed.",
           "sources": [
             {
               "label": "Typed census notes (James's scan, 30 Dec 2026)",
