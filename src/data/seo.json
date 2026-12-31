@@ -14,5 +14,9 @@
   "follow_up": {
     "title": "Follow-up list | Genealogy Site",
     "description": "Research still to do on the Byrne and Grant families."
+  },
+  "census": {
+    "title": "Census households | Genealogy Site",
+    "description": "Every census household found for the Byrne, Grant, Cole, Kinney, McCusker and McCairney families."
   }
 }
