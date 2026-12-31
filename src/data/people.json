@@ -5766,7 +5766,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Aged 94 at death.",
+    "notes": "Aged 94 at death. Had an illegitimate son (family knowledge, from James). Lived in Carfin, Lanarkshire, in later life.",
     "mother": 131,
     "father": 118,
     "spouse": 233,
@@ -5786,6 +5786,11 @@
         "year": "1891",
         "address": "Crow Row, Cadder",
         "source": "1891 census"
+      },
+      {
+        "year": "Later life",
+        "address": "Carfin, Lanarkshire",
+        "source": "Family knowledge (James)"
       }
     ],
     "sources": [
@@ -5805,6 +5810,9 @@
         "label": "Family research (Census data.xlsx) (Kinney folder)",
         "url": "https://1drv.ms/f/c/53d864922557e561/IgBh5VclkmTYIIBTbJUAAAAAAddZLmuANDQT7wtHy5doJc4?e=OC4Yln"
       }
+    ],
+    "follow_up": [
+      "Her illegitimate son: James thinks he is in some of the photos still to be uploaded. Identify him there, and find his name and rough birth year so he can be added as her son."
     ]
   },
   {
