@@ -38,6 +38,12 @@ const children = people.filter(
     (p.mother !== '' && Number(p.mother) === person.id) ||
     (p.father !== '' && Number(p.father) === person.id)
 );
+// Optional stepchildren: [ids] — a spouse's children whose own father/mother isn't recorded,
+// listed on this person's page without claiming parentage.
+const stepchildren = (Array.isArray(person.stepchildren) ? person.stepchildren : [])
+  .map(findById)
+  .filter((c) => c && !children.includes(c));
+const stepLabel = (c) => (c.gender === 'F' ? 'stepdaughter' : c.gender === 'M' ? 'stepson' : 'stepchild');
 
 const name = displayName(person);
 const showMaidenName =
@@ -209,12 +215,15 @@ const sources = (Array.isArray(person.sources) ? person.sources : []).filter(
           )}
         </div>
 
-        {children.length > 0 && (
+        {children.length + stepchildren.length > 0 && (
           <div class="children-block">
             <p class="fact-label">Children</p>
             <ul class="children-list">
               {children.map((c) => (
                 <li><a href={`/people/${c.slug}`}>{displayName(c)}</a></li>
+              ))}
+              {stepchildren.map((c) => (
+                <li><a href={`/people/${c.slug}`}>{displayName(c)}</a> <span class="fact-sub">({stepLabel(c)})</span></li>
               ))}
             </ul>
           </div>
