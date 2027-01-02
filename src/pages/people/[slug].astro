@@ -28,6 +28,9 @@ function displayName(p) {
 
 const mother = findById(person.mother);
 const father = findById(person.father);
+// Parents known only by name (no record of their own) show as plain text, unlinked.
+const motherName = String(person.mother_name ?? '').trim();
+const fatherName = String(person.father_name ?? '').trim();
 const spouse = findById(person.spouse);
 const deathInformant = findById(person.death_informant);
 const children = people.filter(
@@ -172,6 +175,8 @@ const sources = (Array.isArray(person.sources) ? person.sources : []).filter(
             <p class="fact-label">Mother</p>
             {mother ? (
               <a href={`/people/${mother.slug}`}>{displayName(mother)}</a>
+            ) : motherName ? (
+              <p class="family-name">{motherName}</p>
             ) : (
               <p class="fact-sub">Unknown</p>
             )}
@@ -180,6 +185,8 @@ const sources = (Array.isArray(person.sources) ? person.sources : []).filter(
             <p class="fact-label">Father</p>
             {father ? (
               <a href={`/people/${father.slug}`}>{displayName(father)}</a>
+            ) : fatherName ? (
+              <p class="family-name">{fatherName}</p>
             ) : (
               <p class="fact-sub">Unknown</p>
             )}

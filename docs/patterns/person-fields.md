@@ -24,6 +24,11 @@ Added only to records that have something to say (like `sources`), so most recor
 | `also_known_as` | Additional records; also searched on the home page | `"Sister Bridie; Bridget Byrne"` |
 | `religion` | Additional records | `"Roman Catholic"` |
 | `residences` (array) | Residences list | `[{ "year": "1911", "address": "Dunlavin Lower, Co Wicklow", "source": "1911 census" }]` |
+| `mother_name`, `father_name` | Relations, as plain unlinked text, only when `mother`/`father` is blank | `"Mary Docherty"` |
 | `follow_up` (array of text) | "To follow up" list, after residences | `["Check the Tithe Applotment Books for Tober"]` |
 
 `marriage_*` fields live on both spouses' records (the data has no separate marriage table).
+
+## Parents without a record
+
+`mother`/`father` hold person ids. When a parent is known only by name (from a certificate) and has no record of their own, leave the id blank and put the name in `mother_name`/`father_name`; the page shows it as plain text instead of "Unknown". If a record is made later, set the id and drop the name field (the id wins anyway).
