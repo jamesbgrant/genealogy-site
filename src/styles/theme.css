@@ -716,7 +716,8 @@ img.fphoto {
   margin-top: 28px;
   text-align: center;
 }
-.family-item a {
+.family-item a,
+.family-item .family-name {
   font-family: Georgia, serif;
   font-weight: 700;
   font-size: 1rem;
