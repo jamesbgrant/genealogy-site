@@ -5956,7 +5956,7 @@
     "place_of_burial": "",
     "occupation": "Brickmaker; warehouse worker (1885)",
     "death_informant": "",
-    "notes": "Baptised with the family living at Cornakinnegar; sponsors Jas. Gallery and Mary Doyle. Married with three children by 1885. His son James died on 8 March 1889, aged 1, at 38 Rosemount Street, Garngad. Aged 23 at his marriage, of 274 Garngadhill, Glasgow. In 1885 he was 24, a warehouse worker in Glasgow earning 16s a week (Cadder poor relief record).",
+    "notes": "Baptised with the family living at Cornakinnegar; sponsors Jas. Gallery and Mary Doyle. Married with three children by 1885. His son James #306 died on 8 March 1889, aged 1, at 38 Rosemount Street, Garngad. Aged 23 at his marriage, of 274 Garngadhill, Glasgow. In 1885 he was 24, a warehouse worker in Glasgow earning 16s a week (Cadder poor relief record).",
     "mother": 131,
     "father": 118,
     "spouse": 230,
@@ -6001,6 +6001,10 @@
       },
       {
         "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
+      },
+      {
+        "label": "Typed family sheet: death of James Kinney junior, 8 Mar 1889 (James's photo, 2 Jan 2027)",
         "url": ""
       }
     ]
@@ -8592,7 +8596,7 @@
     "place_of_burial": "",
     "occupation": "",
     "death_informant": "",
-    "notes": "Aged 26 at her marriage. Mother of James Kinney junior, who died on 8 March 1889, aged 1, at 38 Rosemount Street, Garngad.",
+    "notes": "Aged 26 at her marriage. Mother of James Kinney junior #306, who died on 8 March 1889, aged 1, at 38 Rosemount Street, Garngad.",
     "mother": "",
     "father": "",
     "spouse": 116,
@@ -8610,6 +8614,10 @@
       },
       {
         "label": "Cole info: typed and handwritten family research notes, incl. Cadder poor relief records (James's scan, 31 Dec 2026)",
+        "url": ""
+      },
+      {
+        "label": "Typed family sheet: death of James Kinney junior, 8 Mar 1889 (James's photo, 2 Jan 2027)",
         "url": ""
       }
     ]
@@ -11306,5 +11314,44 @@
       }
     ],
     "also_known_as": "Marg Doran"
+  },
+  {
+    "id": 306,
+    "gender": "M",
+    "first_name": "James",
+    "last_name": "Kinney",
+    "married_name": "",
+    "date_of_birth": "About 1888 (aged 1 at death)",
+    "place_of_birth": "",
+    "baptism": "",
+    "living": "Deceased",
+    "date_of_death": "8th March 1889",
+    "place_of_death": "38 Rosemount Street, Garngad, Glasgow",
+    "cause_of_death": "",
+    "place_of_burial": "",
+    "occupation": "",
+    "death_informant": "",
+    "notes": "Called James Kinney junior on a typed family sheet, which gives his death on 8 March 1889 aged 1 year at 38 Rosemount Street, Garngad, Glasgow, with his father Charles Kinney and mother Eliz McClelland. Not the same person as James Kinney #119.",
+    "mother": 230,
+    "father": 116,
+    "spouse": "",
+    "spouse_2": "One spouse only",
+    "marriage_date": "",
+    "outlier": "Yes",
+    "photo": "",
+    "slug": "james-kinney-306",
+    "residences": [
+      {
+        "year": "1889",
+        "address": "38 Rosemount Street, Garngad, Glasgow",
+        "source": "Death"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Typed family sheet: death of James Kinney junior, 8 Mar 1889 (James's photo, 2 Jan 2027)",
+        "url": ""
+      }
+    ]
   }
 ]
